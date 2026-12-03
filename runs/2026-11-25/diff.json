@@ -1,0 +1,1421 @@
+{
+  "runDate": "2026-11-25",
+  "periodStart": "2026-11-16",
+  "periodEnd": "2026-11-25",
+  "baselineDays": 14,
+  "sources": [
+    {
+      "id": "intune-whats-new",
+      "vendor": "Microsoft Intune",
+      "kind": "html-sections",
+      "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+      "mdChars": 12000,
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+        "headings": 25
+      },
+      "counts": {
+        "total": 6,
+        "new": 0,
+        "changed": 1,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [
+        {
+          "key": "Week of November 16, 2026 (Service release 2611)",
+          "title": "Week of November 16, 2026 (Service release 2611)",
+          "date": "2026-11-16",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-16-2026-service-release-2611",
+          "text": "Microsoft Intune Suite\nShare device diagnostics during Remote Help sessions on Windows\nMicrosoft Intune Remote Help now supports sharing device diagnostics during attended Windows sessions. After the Sharer (end user) consents, helpdesk agents can review system details and resource usage to troubleshoot faster. End users can view the shared data and stop sharing at any time. Declining the request doesn't end the Remote Help session, so assistance can continue without sharing diagnostics. This feature is rolling out.\nFor more information, see Use diagnostic data reports in attended Windows sessions.\nApplies to:\nWindows\nApp management\nKeep work files in OneDrive for Business with Edge for Business on Windows\nMicrosoft Intune now supports controlling where Microsoft Edge for Business saves downloaded work files on Windows. In your Windows app protection policy, set Send org data to to Selected apps and select OneDrive for Business as the allowed destination. Downloads from the Edge work profile go to OneDrive for Business instead of the local disk. This capability requires Microsoft Edge version 158 or later.\nThe new setting is:\nAllowed data destinations: Select OneDrive for Business to allow work-file downloads to OneDrive for Business.\nFor more information, see Data transfer app protection policy settings for Windows.\nApplies to:\nWindows\nNewly available protected apps for Intune\nThe following protected apps are now available for Microsoft Intune:\nEnGlobe Mobile by Corporatek Inc. (iOS)\nEverbridge 360 by Everbridge, Inc. (iOS, Android)\nHypergate Files for Intune by Hypergate (Android)\nNewcode by Newcode.ai (iOS)\nRamp by Ramp Business Corporation (iOS)\nReliaquest GreyMatter by Reliaquest (iOS, Android)\nRogo AI by Rogo Technologies, Inc. (iOS)\nRogo AI (Intune Wrapped) by Rogo Technologies, Inc. (iOS)\nShareCRM by FORSHARE PTE. LTD. (iOS, Android)\nZoho Mail - Intune by Zoho Corporation (iOS, Android)\nFor more information about protected apps, see Microsoft Intune protected apps.\nDevice configuration\nNew and updated settings for Windows in the settings catalog\nMicrosoft Intune now includes updated Microsoft Edge and Google Chrome administrative templates and new Cloud PC device reset settings in the Windows settings catalog. You can configure these policies in a Windows settings catalog profile.\nThe Microsoft Edge template refresh includes these new settings:\nMicrosoft Edge 154: AutofillSettings\nMicrosoft Edge 156: Control Remix availability (RemixAvailability), available for devices and users\nMicrosoft Edge 157: AllHttpAuthSchemesAllowedForProxies\nMicrosoft Edge 157: BlueprintGWAAvailability\nMicrosoft Edge 157: CloudManagementEnrollmentToken\nMicrosoft Edge 155 updates existing policy text without adding settings. The Google Chrome templates are updated to version 153.0.8010.53.\nThe CloudPCDevice policy area includes two device-scoped reset settings:\nAllowAuthenticatedUserReset controls refresh or full reset for authenticated users.\nAllowAnyUserReset controls refresh or full reset without requiring authentication.\nFor more information, see Microsoft Edge policies, Create a policy using settings catalog, and CloudPCDevice Policy CSP.\nApplies to:\nWindows, subject to each setting's supported device and OS applicability\nAutomate tasks with local actions on Android Enterprise devices\nMicrosoft Intune now supports local actions for Android Enterprise fully managed and dedicated devices. You can automate tasks in response to device restarts, Managed Home Screen sign-in or sign-out, power connection changes, and scheduled times. Configure up to five actions for each event, such as launching an app activity, sending a broadcast intent, or signing out of Managed Home Screen.\nApplies to:\nAndroid Enterprise fully managed devices\nAndroid Enterprise dedicated devices\nNew settings for macOS in the settings catalog\nMicrosoft Intune now includes new settings for macOS in the settings catalog. You can manage Exchange Web Services (EWS) retirement alerts, configure Microsoft Edge browsing and Copilot experiences, and control AI agent runtime protection with Microsoft Defender for Endpoint. These additions help you tailor device configurations to your organization.\nDeclarative Device Management > Account > Account Settings (macOS 27.2 and later):\nAllow EWS Retirement Alerts\nMicrosoft Edge:\nEnable clipboard suggestions in the address bar\nAllow browsing with Copilot\nAllow socket pool size randomization for proxies\nUse KDC policy to delegate credentials\nAllow Back/Forward Cache for WebSockets\nEnforce Edge guest mode\nBrowsing with Copilot allowed URLs\nBrowsing with Copilot blocked URLs\nConfigure Discover/Work feed tab visibility\nEnable Copilot address bar suggestions\nAllow Cowork to take actions on your behalf\nEnable the Copilot new tab page\nEnable opaque origins for data URLs in Web Workers\nSet default download directory\nEnable service-based extraction for Reading Mode\nAllow sites to make network requests to the local device\nForce foreground priority for specific URLs\nEnable saving passkeys to the password manager\nBackground automatic relaunch when all browser windows are closed\nEnable strict MIME type checking for worker scripts\nAllow Local Fonts permission on specified sites\nEnable extended lifetime for SharedWorkers\nBlock sites from making requests to local network endpoints\nShow a warning before quitting\nEnable editing profile in settings\nAllow specified sites to access file URLs in the PDF Viewer\nForce foreground priority for all tabs\nBlock Local Fonts permission on specified sites\nSet default Copilot new tab feed to Work or Discover\nOverride IP address space mappings\nDefault Local Fonts permission\nAllow idle detection on specified sites\nAllow sites to make requests to local network endpoints\nSet IPv6 route-probe address for PAC scripts\nControl Microsoft Edge Safe Hosting Extension\nMake storage quota APIs return static values\nEnable standardized browser zoom behavior\nSet IPv4 route-probe address for PAC scripts\nEnable user web app installation from the browser\nAllow M365 authentication popups in work profiles\nEnable Edge sign-in using non-Microsoft accounts\nDefault idle detection permission\nControl availability of XSLT\nAllow Local Network Access in subframes without explicit delegation\nBlock idle detection on specified sites\nBlock sites from making network requests to the local device\nMicrosoft Defender:\nAI Agent Network Inspection\nAI Agent Protection\nApplies to:\nmacOS\nGroup exclusions and built-in group targeting for PowerShell scripts on Windows\nMicrosoft Intune now supports group exclusions and the built-in All Users and All Devices groups for PowerShell script assignments on Windows. You can target scripts broadly, then exclude selected groups to keep the assignment focused on the users or devices that need it. This brings script assignments in line with other Intune workloads and gives you more control over deployment scope.\nFor more information, see Use PowerShell scripts on Windows devices in Intune.\nApplies to:\nWindows\nDevice enrollment\nRequire Google Workspace authentication on Android Enterprise devices\nMicrosoft Intune supports requiring users to authenticate with a managed Google Account from your organization's Google Workspace domain on supported Android Enterprise devices. This gives users access to the Google apps and services assigned to their organizational account. The policy doesn't change the Microsoft Entra account associated with the Intune-managed device.\nThis capability was previously available for corporate-owned, fully managed devices and corporate-owned devices with a work profile. It now also supports personally owned devices with a work profile managed through the Android Management API.\nConfigure Require users to authenticate with a Google Workspace account in an Android Enterprise settings catalog policy and set it to True. You can assign the policy before enrollment or to devices that are already enrolled. Your organization must have a managed Google domain, a verified Google Workspace domain, and managed Google Accounts for the targeted users.\nFor more information, see Require Google Workspace authentication on Android Enterprise devices with Microsoft Intune.\nApplies to:\nAndroid Enterprise corporate-owned, fully managed devices\nAndroid Enterprise corporate-owned devices with a work profile\nAndroid Enterprise personally owned devices with a work profile managed through the Android Management API\nIncrease Intune management agent check-ins on macOS\nMicrosoft Intune now increases check-in frequency for the Intune management agent on newly enrolled macOS devices. During onboarding, the agent checks every three minutes for 15 minutes and then every 15 minutes for two hours. This helps apps, scripts, and related assignments reach devices sooner without admin or user action.\nAfter enrollment, the regular Intune management agent check-in cadence changes from about eight hours to one hour. Service-controlled hourly check-ins help deliver newly assigned apps, scripts, and dynamic-group updates sooner, without admin or user action.\nFor more information, see Common questions, answers, and scenarios with policies and profiles in Microsoft Intune.\nApplies to:\nmacOS\nDevice management\nMaintenance windows for operating system and driver updates on Windows\nMicrosoft Intune now supports maintenance windows for operating system and driver updates on Windows devices. You can choose which update operations run during a window and configure its start date, time, duration, and repeat schedule. To create a profile, go to Devices > Manage devices > Maintenance windows > Create profile. These controls help you schedule update activity during planned maintenance periods.\nFor more information, see Policy CSP - Update.\nApplies to:\nWindows\nConfigure evaluation frequency for custom compliance scripts on Windows and macOS\nMicrosoft Intune now supports configurable evaluation intervals for custom compliance scripts on managed Windows and macOS devices. You can choose intervals of 15 minutes, 30 minutes, or one to eight hours to match your compliance and operational requirements. This flexibility helps you balance compliance responsiveness with device resource use.\nApplies to:\nWindows\nmacOS\nManage Windows Server devices with Microsoft Intune (Insider preview)\nImportant\nWindows Server management in Microsoft Intune is for testing and evaluation in nonproduction environments only. Microsoft doesn't support production use of Windows Server management in Intune.\nMicrosoft Intune now includes management for eligible Windows Server Insider preview builds. Use familiar Intune workflows to manage Windows Server devices alongside Windows devices.\nNote\nOnly Windows Server Insider preview builds can be enrolled in Microsoft Intune. Server enrollment is not supported in production Intune environments.\nWindows Server management in Intune and the Windows Insider Program are available through opt-in. Follow the linked registration and download instructions, then register and sign in before downloading a build.\nThis is prerelease software. Windows Server Insider Preview builds may be substantially modified before they are commercially released. These builds are for testing purposes only, and not for production use. Microsoft is not obligated to provide any support services for this preview software.\nThis preview includes persistent physical servers and virtual machines (VMs) running Desktop Experience, including persistent single-session hosts. Server Core, multisession, ephemeral, and nonpersistent hosts aren't included.\nBefore enabling server enrollment, review existing Windows policy and app assignments. Use dedicated server pilot groups and assignment filters to separate servers from Windows devices.\nServer enrollment is blocked by default. To opt in, allow server devices in your enrollment restrictions profile. For details, see Blocking server devices.\nOn enrolled pilot servers, you can:\nApply supported device configuration and endpoint security policies, including settings catalog policies, custom configuration profiles, and administrative templates.\nEvaluate supported compliance policies and use device compliance with Microsoft Entra Conditional Access.\nDeploy and monitor Win32 apps.\nConfigure supported Windows Update ring settings.\nView device inventory and policy, app, and compliance status.\nUse supported remote device actions, such as sync, restart, BitLocker key rotation, and diagnostic collection.\nAzure and Azure Arc aren't required to manage Windows Server devices in Intune. Azure Arc provides complementary Azure governance, monitoring, automation, and hybrid or multicloud services.\nTo learn more about Windows Server management in Intune, see Get started with Windows Server management in Intune.\nHelp shape what's next: Tell us what works, what's missing, and which server-management scenarios matter most to you. Submit the Intune Server Management preview feedback form or visit the Windows Server Insiders community. For preview issues, use these feedback channels instead of contacting Microsoft support.\nApplies to:\nWindows Server\nDevice security\nCIS benchmark auditing for Windows 11 devices (public preview)\nMicrosoft Intune now supports auditing Windows 11 devices against the Center for Internet Security (CIS) Microsoft Intune for Windows 11 Benchmark in public preview. You can create and assign an audit profile, review per-setting results, and export findings to identify configuration gaps. This audit-only capability doesn't configure settings or remediate findings and requires Microsoft Intune Advanced Analytics.\nFor more information, see Audit Windows devices against CIS benchmarks.\nApplies to:\nWindows 11\nGet more remediation guidance in Windows Autopatch reports\nWindows Autopatch now provides additional reporting data, remediation guidance, and guardrails for configuration issues. Administrators can use the expanded information to understand configurations that need attention and determine an appropriate next step.\nApplies to:\nWindows",
+          "hash": "80c2dc2e8381d0a7b96e94f91bed1ed70eebaf9c3091089ceda7a66b32a42990",
+          "windows": "high",
+          "addedLines": [
+            "Microsoft Intune Suite",
+            "Share device diagnostics during Remote Help sessions on Windows",
+            "Microsoft Intune Remote Help now supports sharing device diagnostics during attended Windows sessions. After the Sharer (end user) consents, helpdesk agents can review system details and resource usage to troubleshoot faster. End users can view the shared data and stop sharing at any time. Declining the request doesn't end the Remote Help session, so assistance can continue without sharing diagnostics. This feature is rolling out.",
+            "For more information, see Use diagnostic data reports in attended Windows sessions.",
+            "Keep work files in OneDrive for Business with Edge for Business on Windows",
+            "Microsoft Intune now supports controlling where Microsoft Edge for Business saves downloaded work files on Windows. In your Windows app protection policy, set Send org data to to Selected apps and select OneDrive for Business as the allowed destination. Downloads from the Edge work profile go to OneDrive for Business instead of the local disk. This capability requires Microsoft Edge version 158 or later.",
+            "The new setting is:",
+            "Allowed data destinations: Select OneDrive for Business to allow work-file downloads to OneDrive for Business.",
+            "For more information, see Data transfer app protection policy settings for Windows.",
+            "New and updated settings for Windows in the settings catalog",
+            "Microsoft Intune now includes updated Microsoft Edge and Google Chrome administrative templates and new Cloud PC device reset settings in the Windows settings catalog. You can configure these policies in a Windows settings catalog profile.",
+            "The Microsoft Edge template refresh includes these new settings:",
+            "Microsoft Edge 154: AutofillSettings",
+            "Microsoft Edge 156: Control Remix availability (RemixAvailability), available for devices and users",
+            "Microsoft Edge 157: AllHttpAuthSchemesAllowedForProxies",
+            "Microsoft Edge 157: BlueprintGWAAvailability",
+            "Microsoft Edge 157: CloudManagementEnrollmentToken",
+            "Microsoft Edge 155 updates existing policy text without adding settings. The Google Chrome templates are updated to version 153.0.8010.53.",
+            "The CloudPCDevice policy area includes two device-scoped reset settings:",
+            "AllowAuthenticatedUserReset controls refresh or full reset for authenticated users.",
+            "AllowAnyUserReset controls refresh or full reset without requiring authentication.",
+            "For more information, see Microsoft Edge policies, Create a policy using settings catalog, and CloudPCDevice Policy CSP.",
+            "Windows, subject to each setting's supported device and OS applicability",
+            "Manage Windows Server devices with Microsoft Intune (Insider preview)",
+            "Important",
+            "Windows Server management in Microsoft Intune is for testing and evaluation in nonproduction environments only. Microsoft doesn't support production use of Windows Server management in Intune.",
+            "Microsoft Intune now includes management for eligible Windows Server Insider preview builds. Use familiar Intune workflows to manage Windows Server devices alongside Windows devices.",
+            "Note",
+            "Only Windows Server Insider preview builds can be enrolled in Microsoft Intune. Server enrollment is not supported in production Intune environments.",
+            "Windows Server management in Intune and the Windows Insider Program are available through opt-in. Follow the linked registration and download instructions, then register and sign in before downloading a build.",
+            "This is prerelease software. Windows Server Insider Preview builds may be substantially modified before they are commercially released. These builds are for testing purposes only, and not for production use. Microsoft is not obligated to provide any support services for this preview software.",
+            "This preview includes persistent physical servers and virtual machines (VMs) running Desktop Experience, including persistent single-session hosts. Server Core, multisession, ephemeral, and nonpersistent hosts aren't included.",
+            "Before enabling server enrollment, review existing Windows policy and app assignments. Use dedicated server pilot groups and assignment filters to separate servers from Windows devices.",
+            "Server enrollment is blocked by default. To opt in, allow server devices in your enrollment restrictions profile. For details, see Blocking server devices.",
+            "On enrolled pilot servers, you can:",
+            "Apply supported device configuration and endpoint security policies, including settings catalog policies, custom configuration profiles, and administrative templates.",
+            "Evaluate supported compliance policies and use device compliance with Microsoft Entra Conditional Access.",
+            "Deploy and monitor Win32 apps.",
+            "Configure supported Windows Update ring settings.",
+            "View device inventory and policy, app, and compliance status.",
+            "Use supported remote device actions, such as sync, restart, BitLocker key rotation, and diagnostic collection.",
+            "Azure and Azure Arc aren't required to manage Windows Server devices in Intune. Azure Arc provides complementary Azure governance, monitoring, automation, and hybrid or multicloud services.",
+            "To learn more about Windows Server management in Intune, see Get started with Windows Server management in Intune.",
+            "Help shape what's next: Tell us what works, what's missing, and which server-management scenarios matter most to you. Submit the Intune Server Management preview feedback form or visit the Windows Server Insiders community. For preview issues, use these feedback channels instead of contacting Microsoft support.",
+            "Windows Server",
+            "CIS benchmark auditing for Windows 11 devices (public preview)",
+            "Microsoft Intune now supports auditing Windows 11 devices against the Center for Internet Security (CIS) Microsoft Intune for Windows 11 Benchmark in public preview. You can create and assign an audit profile, review per-setting results, and export findings to identify configuration gaps. This audit-only capability doesn't configure settings or remediate findings and requires Microsoft Intune Advanced Analytics.",
+            "For more information, see Audit Windows devices against CIS benchmarks.",
+            "Windows 11"
+          ],
+          "removedLines": [],
+          "prevDate": "2026-11-16"
+        }
+      ],
+      "ms": 7265
+    },
+    {
+      "id": "intune-blog",
+      "vendor": "Microsoft Intune",
+      "kind": "rss",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftIntuneBlog",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftIntuneBlog",
+        "entries": 20
+      },
+      "counts": {
+        "total": 20,
+        "new": 2,
+        "changed": 0,
+        "removed": 2,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/intune-s-journey-to-faster-device-management/ba-p/4574234",
+          "title": "Intune’s journey to faster device management",
+          "date": "2026-11-18",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/intune-s-journey-to-faster-device-management/ba-p/4574234",
+          "text": "A new employee’s first morning should be about getting started, not waiting for their laptop to complete management tasks. Every day after that, apps and policy changes should reach the device with fewer unnecessary delays. IT needs timely information coming back to see what completed and where to focus next.\nResponsiveness has two parts: how quickly a change reaches the device and how quickly the result becomes visible in Microsoft Intune. Recent improvements address both, from initial provisioning to everyday management and troubleshooting.\nReduce the wait during device setup\nNewly enrolled devices check in more frequently to pick up configuration, and compliance policies, along with other assignments before settling into their normal cadence.\nBefore, finishing enrollment could still leave a device waiting for dynamic group membership processing before the right apps and policies became available. With enrollment time grouping, Intune can establish that targeting during enrollment, helping newly enrolled devices receive their assigned apps and policies sooner. By removing that intermediate wait, newly enrolled devices can get to work quickly on Windows, Apple and Android platforms.\nBut responsiveness continues beyond the initial device provisioning. Previously, reaching the desktop could leave remaining assignments waiting for another routine check. Now, completing the Enrollment Status Page or Windows Autopilot device preparation prompts an immediate check for remaining r…",
+          "hash": "0d27032439668c99c8029fc72a3f0b1219b9f04925ebd818b9ca6329d17eaf14",
+          "windows": "medium"
+        },
+        {
+          "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-at-microsoft-ignite/ba-p/4570003",
+          "title": "What’s new in Microsoft Intune at Microsoft Ignite",
+          "date": "2026-11-18",
+          "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-at-microsoft-ignite/ba-p/4570003",
+          "text": "The IT teams today are under pressure. As employees adopt AI tools and build their own agents to elevate productivity, IT must secure and govern where AI runs, what it can access, and what it can do. At the same time, AI-driven vulnerabilities expose security gaps at a rate that could outpace the best Security and IT teams. The challenge is no longer just enabling AI safely; it’s closing those gaps across a growing digital estate fast enough to stay ahead.\nThis week at Microsoft Ignite, we are unveiling new Microsoft Intune capabilities to help IT meet those challenges head-on. From securing the environments where AI runs to reducing exposure across the digital estate, these capabilities give administrators new ways to simplify management while protecting company data.\nGovern agent access and set execution boundaries\nAI is changing the physics of cybersecurity: agents are becoming a new class of insider threat actor. Attacks are becoming autonomous, and existing security gaps are amplified at machine speed. For IT, that means turning AI governance goals into practical controls for agent access, execution environments, and company resources.\nSecuring AI starts with visibility into the agents running in your environment, including those IT hasn’t approved. Microsoft Agent 365 brings together detection capabilities from Microsoft Defender, Microsoft Entra, and Intune to help identify those agents. With Intune's new software compliance policy, available in public preview, IT can…",
+          "hash": "3306ec0bc7267ea3bb109f2b9bd09468bfee3b1ff97118f9027722a554f6ac20",
+          "windows": "medium"
+        }
+      ],
+      "changed": [],
+      "ms": 8106
+    },
+    {
+      "id": "iru-updates",
+      "vendor": "Iru",
+      "kind": "rss",
+      "url": "https://www.iru.com/updates/rss.xml",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.iru.com/updates/rss.xml",
+        "entries": 50
+      },
+      "counts": {
+        "total": 50,
+        "new": 14,
+        "changed": 0,
+        "removed": 14,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.iru.com/updates/2026/11/20/whats-new-in-iru",
+          "title": "What's New in Iru | November 20th",
+          "date": "2026-11-20",
+          "url": "https://www.iru.com/updates/2026/11/20/whats-new-in-iru",
+          "text": "Highlights we cover this week in What's New in Iru:",
+          "hash": "9148ef5bc2ba454147625266ed3ad49a79a9e2128a95d4f89f12bdb95a3c0aa9",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/19/inbound-scim-google-workspace-group-sync/",
+          "title": "Inbound SCIM, Google Workspace Group Sync, and More",
+          "date": "2026-11-19",
+          "url": "https://www.iru.com/updates/2026/11/19/inbound-scim-google-workspace-group-sync/",
+          "text": "Workforce Identity now takes users and groups from any identity provider (IdP) that supports System for Cross-domain Identity Management (SCIM) 2.0 and syncs groups from Google Workspace. Log entries are more informative, and managing authentication policies is easier, too.",
+          "hash": "cff52aef19deffc9153f281ee4d717176803af381e916fb9498d9966ee7dcbcc",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/windows-auto-apps",
+          "title": "New Windows Auto Apps",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/windows-auto-apps",
+          "text": "New Windows Auto Apps have been added to the catalog and are now available for all Iru Endpoint customers.",
+          "hash": "2e830a941baa0643044d4b6ba75d39c65731438b6acd7bc6a0419846372c3bae",
+          "windows": "high"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-antigravity-ide",
+          "title": "New macOS Auto App: Antigravity IDE",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-antigravity-ide",
+          "text": "A new Auto App, Antigravity IDE, has been added to the catalog and is now available for all customers.",
+          "hash": "65e7d6b263bbd4bcbe11f5bbb24b37b4aabd85d3203815e7f48a08b0b2a82d00",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-balenaetcher",
+          "title": "New macOS Auto App: balenaEtcher",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-balenaetcher",
+          "text": "A new Auto App, balenaEtcher, has been added to the catalog and is now available for all customers.",
+          "hash": "cb2e811202c9f26463c42aa677c428c5e5063f2f9934b4aadef65254f97c33bc",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-cinema-4d-2026",
+          "title": "New macOS Auto App: Cinema 4D 2026",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-cinema-4d-2026",
+          "text": "A new Auto App, Cinema 4D 2026, has been added to the catalog and is now available for all customers.",
+          "hash": "4539148564a6ddb2c7abf345950880a41e48f374e1279a842e2ed6d54ea13cfe",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-kiro",
+          "title": "New macOS Auto App: Kiro",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-kiro",
+          "text": "A new Auto App, Kiro, has been added to the catalog and is now available for all customers.",
+          "hash": "5c9c68dd5ad5e28870873be65599459f814abe4684a970f1ac5be26227253690",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-parsec",
+          "title": "New macOS Auto App: Parsec",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-parsec",
+          "text": "A new Auto App, Parsec, has been added to the catalog and is now available for all customers.",
+          "hash": "ec314f98419598bf3386c51e4086188c366907c35c4deacbc34e0a1feb39c8e7",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-setapp",
+          "title": "New macOS Auto App: Setapp",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-setapp",
+          "text": "A new Auto App, Setapp, has been added to the catalog and is now available for all customers.",
+          "hash": "72646da3360b016965d4c9799eee657b81461aaa41329df25c64f5fe0b07c271",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-superwhisper",
+          "title": "New macOS Auto App: Superwhisper",
+          "date": "2026-11-18",
+          "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-superwhisper",
+          "text": "A new Auto App, Superwhisper, has been added to the catalog and is now available for all customers.",
+          "hash": "45cbe79d20a9ea1f63dd48b7766934e413e5ee197f300c6f18d36d2148f459fa",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/17/iru-agent-for-mac-release-5.2.9-5403",
+          "title": "Iru Agent for Mac Release 5.2.9 (5403)",
+          "date": "2026-11-17",
+          "url": "https://www.iru.com/updates/2026/11/17/iru-agent-for-mac-release-5.2.9-5403",
+          "text": "We’ve released Iru Agent for Mac 5.2.9 (5403). This update will roll out to all tenants over the coming days.",
+          "hash": "12ce4472c890e658bfecab219f6e6b905ccf2a93cb846c611e00148743ebabf3",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/13/whats-new-in-iru",
+          "title": "What’s New in Iru | November 13th",
+          "date": "2026-11-13",
+          "url": "https://www.iru.com/updates/2026/11/13/whats-new-in-iru",
+          "text": "Highlights we cover this week in What's New in Iru:",
+          "hash": "35666f7625903c8bc2e5f31db1f9628a310df88c0dd295df95d5eb870ce5f344",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/12/deploy-apple-declarations-with-custom-declarations",
+          "title": "Deploy Apple declarations with Custom Declarations",
+          "date": "2026-11-12",
+          "url": "https://www.iru.com/updates/2026/11/12/deploy-apple-declarations-with-custom-declarations",
+          "text": "Use Apple declarative device management (DDM) configurations right away, even before there’s a dedicated Library Item for them. Paste or upload your declaration JSON in the new Custom Declarations Library Item, and Iru checks each declaration against Apple’s schemas as you type, flagging issues on the exact line. If a built-in Library Item already covers what you’re configuring, Iru points you to it. Once the item is assigned, you see the status of every declaration on every device, with Apple’s error text when one fails. Available for macOS, iOS, iPadOS, tvOS, and visionOS.",
+          "hash": "ea6a886c42dc05ae7a2858d140f0b0f2b2c91ea95a4825b367dee7700f7630d5",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/11/windows-endpoint-agent-1-26-15",
+          "title": "Iru Agent for Windows Endpoint Agent 1.26.15",
+          "date": "2026-11-11",
+          "url": "https://www.iru.com/updates/2026/11/11/windows-endpoint-agent-1-26-15",
+          "text": "We've released Iru Agent for Windows Endpoint Agent 1.26.15",
+          "hash": "e6ac67060850f27bc4f376fe47fc48c45429d180a9206dcb5efdaabf68e461a7",
+          "windows": "high"
+        }
+      ],
+      "changed": [],
+      "ms": 7328
+    },
+    {
+      "id": "hexnode-whats-new",
+      "vendor": "Hexnode",
+      "kind": "next-data",
+      "url": "https://www.hexnode.com/whats-new/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.hexnode.com/whats-new/",
+        "found": 28
+      },
+      "counts": {
+        "total": 28,
+        "new": 3,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "Deployment Rings|2026-11-06",
+          "title": "Deployment Rings",
+          "date": "2026-11-06",
+          "url": "https://www.hexnode.com/forums/topic/introducing-deployment-rings-for-automations/",
+          "text": "Automates phased device rollouts using gate-controlled stages and success criteria to catch issues before a company-wide release.\nBadge: New Feature",
+          "hash": "0936a27a84735a907abae27bf447ef454c46f974f0be58daccffa5d3c21d6ca3",
+          "windows": "none"
+        },
+        {
+          "key": "Genie AI Discovery|2026-10-30",
+          "title": "Genie AI Discovery",
+          "date": "2026-10-30",
+          "url": "https://www.hexnode.com/forums/topic/macos-migration-with-genie-ai-discovery/",
+          "text": "An AI setup assistant that automates migrating Mac fleets from third-party MDMs with built-in zero-wipe data protections.\nBadge: New Feature\nPlatforms: macOS",
+          "hash": "0401a203128c8e7b3b676e79af084d4d870f7abd590d64e153a8980c74e6eeaf",
+          "windows": "none"
+        },
+        {
+          "key": "Assets Management|2026-10-13",
+          "title": "Assets Management",
+          "date": "2026-10-13",
+          "url": "https://www.hexnode.com/forums/topic/asset-management/",
+          "text": "A centralized IT inventory system to track hardware lifecycles, manage equipment checkouts, and conduct QR-based audits.\nBadge: New Feature",
+          "hash": "c41440e177e4afadf20ba44890e0ba175049c59d453547a5d8a4a5f7eeac85d8",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 6754
+    },
+    {
+      "id": "hexnode-blog",
+      "vendor": "Hexnode",
+      "kind": "rss",
+      "url": "https://www.hexnode.com/blogs/feed/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.hexnode.com/blogs/feed/",
+        "entries": 10
+      },
+      "counts": {
+        "total": 10,
+        "new": 10,
+        "changed": 0,
+        "removed": 10,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54034",
+          "title": "Lost rugged devices: Choosing remote lock, Lost Mode, or wipe",
+          "date": "2026-11-24",
+          "url": "https://www.hexnode.com/blogs/lost-rugged-device-response/",
+          "text": "Why Do Lost Rugged Devices Create a Unique Incident Response Dilemma for IT?\nMisplaced rugged endpoints require a tiered lost rugged device response rather than a binary lock-or-wipe reaction because they are high-value shared assets operating in dynamic field environments. Treating every missing unit as stolen triggers unnecessary factory resets and downtime, whereas passive monitoring leaves corporate sessions vulnerable.\nIn frontline environments—warehouses, logistics fleets, retail floors, and field service—rugged handhelds and tablets rotate across multiple shifts. Workers frequently leave shared devices on loading docks, in delivery vehicles, or at customer sites. Shared ownership creates accountability gaps that delay incident reporting.\nFactory-resetting a temporarily misplaced, high-value enterprise rugged device protects local storage, but wipes offline configurations and requires extensive manual re-provisioning once the unit is found. Conversely, under-reacting leaves corporate apps, cached inventory, and session tokens exposed.\nWhat Are the Business Risks of Choosing the Wrong Recovery Action on a Lost Rugged Device?\nMisjudging a lost rugged device response exposes organizations to two costly extremes: severe operational downtime from premature data destruction, or preventable data breaches from delayed containment.\nA premature full wipe carries immediate operational penalties. Wiping a misplaced unit strips device configurations, offline workflows, and Wi-Fi/VP…",
+          "hash": "d32ca49510c2744f0c2efb59473e248e76b96abb2bf4c582add8cfffc5ebd5c9",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=7000",
+          "title": "5 Reasons Why You Need Unified Endpoint Management in 2026",
+          "date": "2026-11-24",
+          "url": "https://www.hexnode.com/blogs/why-use-uem-solutions/",
+          "text": "IT teams are managing more devices across more locations than ever before. Organizations supporting hybrid work need to manage endpoints across office and remote locations.\nWhat is unified endpoint management?\nUnified endpoint management (UEM) is a software platform that helps IT teams enroll, configure, secure, monitor, and manage various endpoints from a centralized console.\nWhether you are supporting remote employees, on-field technicians, or frontline workers, a modern management strategy is essential. Here are five reasons why a UEM solution is critical for your organization in 2026.\n1. Centralized device and platform management\nElectronic devices like laptops, tablets, and rugged scanners power daily business operations. However, managing diverse operating systems across multiple locations can be a logistical challenge.\nUEM platforms streamline this process by providing a single console for all endpoint management tasks. IT admins can automate deployments through zero-touch enrollment methods and pre-approved provisioning.\nKey management capabilities include:\nCentralized application installation, removal, and automated patching.\nLocation tracking and geofencing for on-field devices.\nKiosk lockdown functionalities to restrict devices to specific apps or websites.\nAdvanced remote troubleshooting, such as Hexnode’s Live Terminal for Windows, which allows admins to run commands securely from the cloud.\n2. Advanced endpoint security and threat response\nDevice and data secur…",
+          "hash": "b8b61f628cf20f7c3ffec9b643c04d96739bab35825dfed4c60cbed6953d9462",
+          "windows": "high"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54006",
+          "title": "Designing MSP user roles around technician responsibilities",
+          "date": "2026-11-24",
+          "url": "https://www.hexnode.com/blogs/msp-technician-role-design/",
+          "text": "Why Do Flat Technician Permissions Fail Growing MSPs?\nFlat technician permissions fail growing Managed Service Providers (MSPs) because blanket administrative access scales risk exponentially with every new client tenant and staff hire. Without structured MSP technician role design, every engineer inherits unrestricted visibility and modification rights across all customer environments, turning routine ticket resolution into a multi-tenant liability.\nFor many MSP owners and IT service managers, flat permissions start as a practical shortcut. During rapid client onboarding or high-volume SLA crunches, assigning default “Super Admin” privileges unblocks ticket queues immediately without forcing leads to configure granular access policies upfront.\nAs client portfolios expand, however, undifferentiated access creates immediate operational friction across service tiers:\nL1 helpdesk technicians gain unrestricted access to destructive endpoint actions, global configuration profiles, and unrelated client portals.\nL2 and L3 escalation engineers must navigate cluttered, unsegmented tenant lists, slowing down incident response and increasing the chance of applying policy changes to the wrong customer.\nBilling and administrative staff receive unnecessary technical control over production endpoints simply to view license counts and subscription usage.\nWhat Happens When MSP User Roles and Permissions Are Over-Provisioned?\nMulti-tenant privilege creep occurs when MSP staff gradually accumu…",
+          "hash": "979f428c6410c0abac04631db30e08075ae1f253f0bdebf199862611c1311072",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=12319",
+          "title": "Top Microsoft Endpoint Manager alternatives to use in 2026",
+          "date": "2026-11-23",
+          "url": "https://www.hexnode.com/blogs/top-microsoft-endpoint-manager-alternatives-to-use/",
+          "text": "Microsoft Endpoint Manager alternatives give organizations more options for managing diverse enterprise device environments. Although Microsoft Intune provides cloud-based endpoint management, it may not address every organization’s operational requirements. Businesses must consider platform compatibility, application management, security controls, and deployment flexibility.\nMicrosoft formerly used the Microsoft Endpoint Manager name for its endpoint management portfolio. It now uses Microsoft Intune for cloud-based endpoint management and Microsoft Configuration Manager for traditional endpoint management. Configuration Manager supports internet-based management through its Cloud Management Gateway. It also integrates with Intune through co-management and tenant attach. The Intune admin center supports selected management functions for connected Configuration Manager devices.\nThe right alternative depends on your existing infrastructure, device fleet, and management priorities.\nWhat Should You Look for in Microsoft Endpoint Manager Alternatives?\nBefore choosing among Microsoft Endpoint Manager alternatives, prioritize operating system support, enrollment methods, application management, security controls, remote access, deployment options, and licensing.\nEvaluation factor\nWhat organizations should check\nOperating system support\nSupported platforms, OS versions, device types, and feature availability per platform.\nDevice enrollment\nAutomated provisioning, zero-touch enrollm…",
+          "hash": "49b9567b27915221605c283d6c5c189f1eeba9beccecd83c051f16581a2808a7",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=53999",
+          "title": "Testing Contextual MFA requirements for higher-risk actions in Hexnode IdP",
+          "date": "2026-11-20",
+          "url": "https://www.hexnode.com/blogs/contextual-mfa-testing/",
+          "text": "Why Do Static MFA Policies Fail During High-Risk Actions?\nStatic, login-only multi-factor authentication (MFA) verifies user identity solely at the start of a session, leaving active sessions exposed if session tokens are subsequently hijacked or leaving privileged workflows vulnerable if attackers establish new sessions using compromised credentials. Once an initial token is issued, static policies fail to re-evaluate risk when users initiate privileged or sensitive operations.\nThis architectural limitation forces IAM and IT administrators into an operational trade-off. Enforcing blanket MFA prompts on every routine sign-in creates MFA fatigue, conditioning employees to reflexively approve fraudulent push notifications during credential-stuffing attacks. Conversely, trusting an initial single sign-on (SSO) token across an entire workday allows attackers with a stolen session cookie to access sensitive workflows unchallenged.\nTo eliminate that blind spot, administrators configure step-up MFA rules triggered by changes in user, device, or network context. Yet writing a conditional rule does not guarantee enforcement under pressure. Without rigorous contextual MFA testing, teams frequently miss conflicting policy precedence, overly broad exclusion groups, or undetected endpoint posture changes—allowing high-risk actions to execute without secondary verification.\nWhat Happens When Contextual MFA Rules Are Deployed Without Testing?\nDeploying unverified contextual MFA policies cr…",
+          "hash": "4bdbcdebf7e711156a1074c0def00c320c6c7de96dbbdf68baada9c7e748280d",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54013",
+          "title": "Supporting multiple endpoints simultaneously with Hexnode Remote View",
+          "date": "2026-11-20",
+          "url": "https://www.hexnode.com/blogs/concurrent-remote-support-sessions/",
+          "text": "Why does troubleshooting one endpoint at a time slow down IT support?\nTroubleshooting one endpoint at a time slows IT support because technicians must finish or disconnect active remote sessions before addressing other devices, extending employee downtime and delaying incident resolution.\nConsider an IT technician handling overlapping requests—several remote employees reporting the same application crash after a software update, alongside a macOS connectivity issue and a frontline mobile device failing to access corporate resources. When a remote support tool permits only one active session, each endpoint must be investigated sequentially, forcing the technician to repeat diagnostic steps before identifying whether the issues share a common cause.\nAs endpoint inventories expand across Windows, macOS, and mobile platforms, sequential troubleshooting becomes difficult to scale and creates several operational bottlenecks:\nGrowing helpdesk backlogs: New support requests accumulate while technicians work through active sessions one by one.\nRepeated context switching: Disconnecting and reconnecting to devices interrupts troubleshooting workflows and increases technician workload.\nProlonged employee and frontline downtime: Users remain unable to access critical applications while awaiting support, stalling operations across remote offices, retail stores, or warehouses.\nLimited device comparison: Technicians cannot immediately inspect multiple affected endpoints in parallel or compa…",
+          "hash": "30e2ca6f132eb89ec5b033a429fa5cc23c4462f158f95910d3eda79947bdff42",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=53991",
+          "title": "Planning XDR agent updates and tamper protection together",
+          "date": "2026-11-20",
+          "url": "https://www.hexnode.com/blogs/xdr-agent-maintenance/",
+          "text": "Why Do XDR Agent Updates and Tamper Protection Conflict?\nEndpoint self-defense controls cannot distinguish legitimate XDR agent maintenance from malicious defense evasion. Consequently, tamper protection blocks agent updates unless upgrades carry explicit cryptographic authorization. During uncoordinated rollouts, anti-tamper mechanisms misidentify standard upgrade routines as active attacks. This immediately blocks the file and service modifications required to deploy updated sensor builds.\nOS-native self-defense mechanisms continuously guard core agent components. Windows leverages kernel-mode drivers and Protected Process Light (PPL), while macOS utilizes user-space System Extensions via the Endpoint Security framework. Externally initiated upgrades immediately trigger endpoint self-defense mechanisms. These controls flag binary replacements, daemon or service restarts, and protected configuration or registry edits as tampering. These defenses then immediately halt or roll back the installation.\nThis creates an operational dilemma for Security Admins and CISOs:\nDisabling tamper protection globally during maintenance windows opens an exploitable gap for adversaries who actively monitor for disabled defenses.\nEnforcing rigid self-defense locks without coordinated update rules stalls sensor upgrades across Windows and macOS fleets, leaving endpoints stuck on outdated builds.\nWhat Happens When XDR Agent Updates and Anti-Tamper Controls Are Misaligned?\nManaging XDR sensor upda…",
+          "hash": "69c26666d287038fb91193cf78bfab6b52512c1bd6207cfd2b6d637b9ec7d060",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54033",
+          "title": "Retiring outdated operational documents with Hexnode’s Remove File action",
+          "date": "2026-11-20",
+          "url": "https://www.hexnode.com/blogs/outdated-endpoint-document-removal/",
+          "text": "The Hidden Risk of Obsolete Files on Managed Devices\nFor IT and endpoint administrators managing distributed fleets, maintaining strict file hygiene is a critical operational challenge. Specifically, leaving deprecated price lists, service manuals, or legacy SOPs on frontline rugged devices creates immediate operational chaos. Consequently, accessing superseded documentation disrupts workflows, causes incorrect billing, and creates inconsistent service delivery across locations.\nFurthermore, in rapidly changing environments, relying on manual, localized file updates is physically impossible. For instance, IT teams cannot dispatch technicians to every endpoint across hundreds of sites just to delete old files. Ultimately, this manual approach scales poorly and leaves distributed workforces relying on inaccurate data. Therefore, without systematic outdated endpoint document removal, organizations face mounting administrative overhead and fragmented device consistency.\nWhy Unmanaged Operational Documents Lead to Compliance Nightmares\nBeyond administrative friction, leaving unmanaged files on corporate devices introduces severe business and regulatory risks. When frontline employees execute tasks based on deprecated safety or privacy protocols, the organization rapidly falls out of compliance. In heavily regulated sectors like healthcare, finance, or manufacturing, acting on an outdated data handling manual or legacy safety checklist can trigger immediate audit failures. Establi…",
+          "hash": "f1cc2ef607d909fd12b9ab673134d4aef8501e8a76601c7aa7e5b581ea222fca",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=53898",
+          "title": "Secure PIN printing on ChromeOS: Requirements and configuration with Hexnode",
+          "date": "2026-11-20",
+          "url": "https://www.hexnode.com/blogs/chromeos-secure-printing/",
+          "text": "Why is secure PIN printing necessary on shared ChromeOS devices?\nSecure PIN printing on ChromeOS prevents confidential documents from being released at shared printers until the user enters a PIN. This reduces the risk of sensitive information being exposed through unattended print jobs.\nConsider an employee printing confidential financial records from a managed Chromebook to a shared department printer. If distracted before picking it up, anyone passing the tray can read or remove the pages—a risk shared across schools, clinics, and enterprises.\nChromeOS secure printing addresses this exposure by holding print jobs on compatible printers until the user authenticates with a PIN at the device.\nHowever, enforcing this protection requires more than enabling a policy. IT administrators must verify supported ChromeOS versions, printer capabilities, connection protocols, and administrative configurations.\nWhat are the security and operational risks of printing without PIN protection?\nFor IT teams managing distributed ChromeOS environments, inconsistent printing configurations introduce additional challenges:\nUnsecured print output: Users submit sensitive documents without enabling available security controls.\nTray exposure: Payroll files, financial summaries, and client records left unattended violate privacy mandates like HIPAA, GDPR, or FERPA.\nConfiguration drift: Departments configure printers independently, leading to unpatched firmware or disparate security levels.\nAdministra…",
+          "hash": "c4a933baa3df7ff8adc02211ad48061d83e6459d0f2928007a3d6b9a06f5506d",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=53889",
+          "title": "Introducing Asset Management in Hexnode UEM: Track Hardware from Checkout to Repair",
+          "date": "2026-11-19",
+          "url": "https://www.hexnode.com/blogs/it-asset-management-hexnode-uem/",
+          "text": "Managing organizational hardware goes beyond maintaining an inventory. IT teams need to track asset assignments, monitor maintenance, verify physical locations, and manage equipment throughout its lifecycle.\nHexnode’s new Asset Management add-on brings inventory tracking, asset assignments, maintenance scheduling, and physical audits into a centralized system within Hexnode UEM. Integrated with managed endpoints and user directories, it provides visibility into organizational hardware, from individual devices and peripherals to bulk inventory and asset bundles.\nWhat’s New: Centralized IT Hardware Asset Management in Hexnode\nHexnode’s Asset Management module introduces a comprehensive IT Asset Management (ITAM) system for tracking and managing organizational hardware throughout its lifecycle.\nThe module supports four asset categories:\nTrackable Assets: Serialized hardware with individual records and lifecycle tracking.\nDetected Assets: Peripherals automatically discovered and logged through managed endpoint telemetry, including connected mice, USB printers, and Bluetooth devices.\nPool Assets: Bulk inventory, such as standard keyboards and mice, managed through quantity-based checkouts.\nAsset Kits: Assignable hardware bundles created using specific assets or asset-type templates.\nA centralized dashboard displays asset availability, assignments, repairs, pool units, and bundles. Administrators can also review recent activities, warranty alerts, asset status distributions, and a…",
+          "hash": "3d85b24bf2e74961e31982fb62dce0e6b0320850a789ccde0a186f49b29242ec",
+          "windows": "medium"
+        }
+      ],
+      "changed": [],
+      "ms": 161
+    },
+    {
+      "id": "miradore-releases",
+      "vendor": "Miradore",
+      "kind": "link-list",
+      "url": "https://www.miradore.com/knowledge/releases/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.miradore.com/knowledge/releases/",
+        "links": 376,
+        "fetched": 1
+      },
+      "counts": {
+        "total": 376,
+        "new": 1,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.miradore.com/knowledge/releases/patch-installation-on-macos-27-and-later-notification-service-address-change-android-wallpaper-change-fix-easy-access-to-customer-success-manager-contact-details-in-the-msp-portal/",
+          "title": "Patch installation on macOS 27 and later, notification service address change, Android wallpaper change fix, easy access to Customer Success Manager contact details in the MSP Portal",
+          "date": null,
+          "url": "https://www.miradore.com/knowledge/releases/patch-installation-on-macos-27-and-later-notification-service-address-change-android-wallpaper-change-fix-easy-access-to-customer-success-manager-contact-details-in-the-msp-portal/",
+          "text": "In this article\nToggle\nPatch installation on macOS 27 and later\nWe introduced patch management support for Mac devices running macOS 27 or later. Patch installation settings work the same as for earlier macOS versions, but OS updates are installed by a configured deadline. The devices must be supervised and DDM must be enabled for them. For more information, see Mac patch management.\nNotification service address change\nWe changed the address from where wake-up requests to managed Windows and Mac devices are sent from mdnotificationservice.azurewebsites.net to notificationservice.miradore.com. To ensure that device management is uninterrupted, create a firewall opening for notificationservice.miradore.com. For more information, see Firewall openings needed to manage devices with Miradore.\nAndroid wallpaper change fix\nWe fixed an issue where initiating the changing of the wallpaper on Android devices via the Set wallpaper action and the Wallpaper configuration profile was possible on devices enrolled with a work profile (Fully managed with work profile, Work profile). This option was incorrectly offered and deployment failed. With the fix, the wallpaper can only be changed on devices enrolled as Fully managed. For more information on changing the wallpaper on managed Android devices, see Set or change wallpaper on Android devices.\nEasy access to Customer Success Manager contact details in the MSP Portal\nYou can now easily access your Customer Success Manager's contact details through the MSP Portal. To do so, select the Help menu in the top-right corner and select Contact your Customer Success Manager.\nHave you already subscribed to our newsletter?\nFill in your email address to get the latest Miradore news and articles delivered directly to your inbox!\nTo view our Privacy Policy, click here",
+          "hash": "092c0198aa661560eae27a8ff71775ef94c95c4f6a2119fbcb8eef01fa41b5a8",
+          "windows": "medium"
+        }
+      ],
+      "changed": [],
+      "ms": 2136
+    },
+    {
+      "id": "42gears-press",
+      "vendor": "42Gears",
+      "kind": "link-list",
+      "url": "https://www.42gears.com/press-releases",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.42gears.com/press-releases/",
+        "links": 104,
+        "fetched": 1
+      },
+      "counts": {
+        "total": 104,
+        "new": 1,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.42gears.com/press-releases/42gears-achieves-iso-iec-420012023-certification-for-artificial-intelligence-management-systems/",
+          "title": "42Gears Achieves ISO/IEC 42001:2023 Certification for Artificial Intelligence Management Systems",
+          "date": "2026-11-12",
+          "url": "https://www.42gears.com/press-releases/42gears-achieves-iso-iec-420012023-certification-for-artificial-intelligence-management-systems/",
+          "text": "42Gears Achieves ISO/IEC 42001:2023 Certification for Artificial Intelligence Management Systems\nIndependent audit by BSI validates 42Gears' AI governance, risk management, and human oversight frameworks within its flagship SureMDM platform.\nBENGALURU, India — November 12, 2026 - 42Gears, a global leader in Unified Endpoint Management (UEM), today announced that it has achieved certification to ISO/IEC 42001:2023, the international standard for Artificial Intelligence Management Systems (AIMS). Following a rigorous independent audit conducted by the British Standards Institution (BSI), 42Gears is now recognized for establishing, implementing, maintaining, and continually improving structured governance across its AI-enabled enterprise capabilities.\nThe certification covers 42Gears' role as a producer, provider, and user of AI systems integrated within its flagship SureMDM platform. This includes the utilization of third-party large language models (LLMs) to deliver AI-powered unified endpoint management services across key global sectors - including Banking & Financial Services, Healthcare & Life Sciences, Industrial & Supply Chain Operations, and Consumer & Commercial Services.\nAchieving ISO/IEC 42001:2023 demonstrates that 42Gears embeds accountability, transparency, and human oversight across the AI lifecycle, while establishing robust governance frameworks for the responsible development, deployment, and use of AI technologies, including the adoption and use of Large Language Models (LLMs).\nKey Benefits for 42Gears Customers and Partners:\nIndependently Audited AI Governance: Provides verified assurance that SureMDM's AI management framework meets rigorous international compliance benchmarks.\nEnd-to-End Risk & Impact Assessment: Establishes a structured methodology for identifying, evaluating, and mitigating AI-related risks across the entire deployment lifecycle.\nTransparency & Human Oversight: Enforces clear accountability mechanisms and human oversight controls over AI-assisted decision-making and workflows.\nGoverned Third-Party LLM Integration: Ensures strict security, privacy, and vendor oversight protocols when leveraging external large language models.\nComprehensive Compliance Posture: Complements 42Gears' existing enterprise security and privacy portfolio - including ISO/IEC 27001, SOC 2 Type II, PCI DSS, and HIPAA compliance programs - offering heightened confidence for organizations operating in heavily regulated industries.\n\"Enterprise IT teams want the efficiency and intelligence of AI, but not at the expense of security, transparency, or regulatory compliance,\" said Mr. Onkar Singh, Co-founder & CEO. \"Achieving ISO/IEC 42001:2023 certification validates our commitment to responsible AI innovation. Our customers in banking, healthcare, and mission-critical operations can deploy SureMDM's AI capabilities knowing they are backed by internationally audited governance and strict human oversight.\"\nAbout 42Gears\n42Gears is a trusted authority in Unified Endpoint Management and Security, delivering one strategy to manage, secure, and empower diverse, complex technology environments. Going beyond traditional MDM and RMM, 42Gears enables IT teams and MSPs to start where they are and grow without switching, helping scale from endpoint management and Zero Trust security to identity and access management, automation, and self-healing technology. Available in cloud and on-premises deployments across all major mobile, desktop, and specialized operating systems, 42Gears products are used by 23,000+ customers across 170+ countries and are available through 1,000+ global partners. For more information, please visit https://www.42gears.com.\nMedia Contact:\n42Gears Marketing & Communications Team\npress@42gears.com",
+          "hash": "c1d11be083b90fad4c71116f6d6bdf447a30467589d7d88c9d472e8b17d80116",
+          "windows": "medium"
+        }
+      ],
+      "changed": [],
+      "ms": 2703
+    },
+    {
+      "id": "42gears-docs",
+      "vendor": "42Gears",
+      "kind": "sitemap",
+      "url": "https://docs.42gears.com/suremdm/sitemap.xml",
+      "reportInclude": "windows|win32|msi|bitlocker|autopilot|sureidp|identity|login|authentication|conditional-access|sso",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "urls": 970,
+        "fetched": 13,
+        "fetchCandidates": 13
+      },
+      "counts": {
+        "total": 970,
+        "new": 4,
+        "changed": 16,
+        "removed": 1,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/identity-providers/external-identity-providers/microsoft-entra-id/pingfederate-as-external-identity-provider",
+          "title": "pingfederate as external identity provider",
+          "date": "2026-11-24",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/identity-providers/external-identity-providers/microsoft-entra-id/pingfederate-as-external-identity-provider",
+          "text": "PingFederate as an External Identity Provider\nIntegrating PingFederate as an External Identity Provider (IdP) in SureIdP enables organizations to authenticate users across their existing PingFederate-connected identity repositories, directories, databases, and upstream authentication sources.\nThis integration allows administrators to:\nAuthenticate users through PingFederate during Shared Device Mode (SDM) sign-in.\nAutomatically create and synchronize user accounts in SureIdP using Just-in-Time (JIT) provisioning.\nEnforce SureIdP Authentication Policies and enable Application Single Sign-On (SSO).\nPrerequisites\nBefore configuring PingFederate in SureIdP, ensure the following requirements are met:\nVerified Domain in SureIdP: Your organization's custom email domain must be added and verified under Settings → Account Settings → Identity & Access Management → SureIdP → Domains before enabling JIT provisioning.\nPingFederate Environment Requirements:\nAdministrator access to the PingFederate Admin Console.\nA reachable HTTPS PingFederate runtime server URL secured with a valid TLS certificate.\nPart 1: Configure PingFederate\nComplete the following steps in your PingFederate Admin Console to set up directory authentication and create the OAuth/OIDC client required by SureIdP.\n(The steps below illustrate a standard LDAP/Active Directory setup using an HTML Form IdP Adapter, though any PingFederate-supported data store or authentication source can be used.)\nStep 1.1: Configure the Directory Data Store\nLog in to the PingFederate Admin Console.\nNavigate to System → Data Stores (or Server Configuration → Data Stores) and click Add New Data Store.\nSelect Directory (LDAP) as the data store type.\nConfigure the connection details for your Active Directory or LDAP server:\nHostname & Port: Enter the directory server hostname and port (for example, 389 for LDAP or 636 for LDAPS).\nLDAP Type: Select Active Directory or your applicable LDAP directory type.\nAuthentication Method: Select Simple and enter a least-privileged service account Bind DN / Username and password.\nTest the connection to verify PingFederate can reach the directory, then click Save.\nStep 1.2: Create an LDAP Password Credential Validator (PCV)\nNavigate to System → Password Credential Validators and click Create New Instance.\nEnter an Instance Name and Instance ID (for example, SureIDP_PCV), and select LDAP Username Password Credential Validator as the type.\nLink the validator to the LDAP Data Store created in Step 1.1.\nConfigure the directory lookup parameters:\nSearch Base: Enter the base DN where user accounts reside.\nSearch Filter: Enter a directory lookup filter that includes all identifiers used for user sign-in, including the Login Hint attribute stored on your NFC badges or QR codes (if SDM is configured)\nFor example, (|(sAMAccountName\\=$username)(userPrincipalName=${username})(mail=\\${username})(employeeID=\\${username})).\nClick Save.\nStep 1.3: Configure the HTML Form IdP Adapter\nNavigate to Authentication → Integration → IdP Adapters and click Create New Instance.\nEnter an Instance Name and Instance ID, and select HTML Form IdP Adapter as the type.\nUnder IdP Adapter, add the LDAP Password Credential Validator created in Step 1.2.\nVerify that the Adapter Contract exposes username along with the directory attributes required by SureIdP (email, given_name, family_name, and any custom Login Hint attribute such as employee_id).\nClick Save.\nStep 1.4: Configure OAuth / OIDC Settings and Client for SureIdP\nEnsure your PingFederate OAuth Authorization Server settings, OpenID Connect (OIDC) Policy, and IdP Adapter Grant Mappings are configured to issue standard user claims (openid, profile, email) from the HTML Form IdP Adapter.\nNavigate to Applications → OAuth → Clients and click Add Client.\nConfigure the following client parameters:\nClient ID: Enter a unique identifier (for example, sureidp-sdm-client).\nName: Enter a descriptive name (for example, SureIdP External IdP).\nClient Authen…",
+          "hash": "975cba650be3482915a56e3ffbc9ccaf6a1644e3d4d07043048eca2c95736e66",
+          "windows": "none"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/os-login-with-sureidp-authentication",
+          "title": "os login with sureidp authentication",
+          "date": "2026-11-20",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/os-login-with-sureidp-authentication",
+          "text": "Configure OS Login profile\nThe OS Login payload empowers IT administrators to customize the operating system login experience and enforce granular access control on devices enrolled with SureMDM Agent.\nThese settings allow administrators to enforce secure login via SureIdP, manage offline credential expiry, enable user account takeover, define platform login screen branding, device-to-user binding and apply conditional access based on location, Wi‑Fi SSID, IP, time, or compliance status.\nApplicable on Windows, macOS and Linux platforms.\nSteps to Configure OS Login Profile\nOn the SureMDM Web Console, navigate to: Profiles > Windows / macOS / Linux > Add > OS Login > Configure.\nEnter a Profile Name and click Add.\nIn the Configure OS Login screen, configure the required options under the available accordions.\n3.1 SureIdP Configuration\nSettingDescription\nEnable OS login using SureIdP\nEnforce OS login through SureIdP credentials by enabling this option. If a SureIdP Account is not present on the device, the user will see an \"Add SureIdP User\" button. Click the \"Add SureIdP User\" button. Log in using your SureIdP user credentials.\nSchedule for Offline Password Expiry (days)\nSet the duration after which credentials will expire when the device is offline. Users must reset their credentials upon reconnecting to SureIdP if their offline password has expired.\nNote: Even if credentials expire while the device is offline, users can still log in until the device reconnects to the network. However they will be required to update their credentials upon reconnecting.\nEnable Existing User Account Takeover\nEnable this setting to let SureIdP take over an existing local user account on the device during the user's first login. Specify the local account name when creating the user, or SureIdP will match the account using the first name and last name. This ensures seamless integration of the user's existing profile and data into the SureIdP-managed environment.\nAllow Device-to-User Binding\nWhen this option is enabled, only the devices bound to the user in the SureIDP Users section will be permitted to log in.\n3.2 Branding\nSettingDescription\nEnable Logo\nUpload a logo to prominently display your organization's branding on the login screen. Max Dimensions: 300*300, Supported file types: .png, .jpeg, .jpg\nUpload Logo\nChoose and upload the logo image from the local drive.\nEnable Wallpaper\nEnable this option to set a custom background image. Max Dimensions: 3840*2160, Supported file types: .png, .jpeg, .jpg. Note: This option is supported only for macOS profiles.\nUpload Wallpaper\nChoose and upload the background image from the local drive. Note: This option is supported only for macOS profiles.\nLogin Screen Message\nAdd a personalized or informative message for users, such as instructions or greetings.\n3.3 Login Controls\nSettingDescription\nShut Down\nAllows the user to shut down the device from the login screen.\nRestart\nAllows the user to restart the device from the login screen.\nSleep\nAllows the user to put the device into sleep mode from the login screen.\nEnable Wi-Fi\nAllows the user to enable or disable Wi-Fi from the login screen.\n3.4 Login Restrictions\nSettingDescription\nMaximum SureIdP Users Allowed to Login\nLimit the number of SureIdP users who can log in to the device.\nHide Local Users (Except Administrator Accounts)\nPrevent local (non-SureIdP) user accounts from showing up on the login screen. Leave unchecked if both SureIdP and local login should be allowed.\n3.5 Custom Hostname / Device Name Configuration\nSettingDescription\nEnable Custom Hostname Configuration\nAllow customization of hostnames shown at login.\nEnter Custom Hostname Pattern\nUse wildcards to define dynamic hostname formats. Click View Supported Wildcards to view the supported wildcard values and its description.\nMaximum Hostname Length\nEnforce a character limit for hostnames.\nnote\nHostname changes require a device reboot.\n3.6 Conditional Access\nConditional Access allows you to enforc…",
+          "hash": "bfad2a8577328936d7b3a9b3189d72cf73269088b20bd80e0c690aea6a9d5c2c",
+          "windows": "medium"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/pingfederate-sso-with-shared-device-mode",
+          "title": "pingfederate sso with shared device mode",
+          "date": "2026-11-24",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/system-settings/account-settings/sureidp/pingfederate-sso-with-shared-device-mode",
+          "text": "PingFederate SSO with Shared Device Mode\nOverview\nShared Device Mode (SDM) enables multiple employees to securely use the same Android device across shifts while maintaining individual user authentication and session isolation.\nFor organizations using PingFederate as their Identity Provider (IdP), this solution extends the shared-device experience to enterprise applications that are already federated with PingFederate. Users can authenticate to the shared device using NFC badges, QR codes, or FIDO2 credentials and seamlessly access their assigned applications using their existing corporate identities.\nThis approach allows organizations to retain their existing PingFederate and application federation setup while providing a consistent, seamless Single Sign-On (SSO) experience across shared Android devices, without requiring direct application federation with SureIdP.\nUse Cases\nSureIdP supports two deployment models for Application SSO with PingFederate in Shared Device Mode. Choose the model that aligns with your organization's federation architecture:\nApplication SSO with Federation in SureIdP\nUse this approach if your organization is willing to federate target applications directly with SureIdP using standard federation protocols (SAML 2.0 or OIDC).\nHow it works: PingFederate acts as the upstream External Identity Provider for user authentication, while SureIdP manages the authentication policy and access flow for the applications.\nHigh-level setup:\nConfigure PingFederate as an External Identity Provider in SureIdP.\nAdd and configure each target application under SureIdP → Applications.\nAssign the configured applications to the appropriate users or user groups in SureIdP.\nKeep Enable Key Injection for App SSO disabled (default), as authentication is handled natively through SAML/OIDC federation.\nApplication SSO Without Federation in SureIdP (Key Injection)\nSome organizations use PingFederate as their primary Identity Provider (IdP) and have already federated their enterprise applications with PingFederate.\nHowever, these organizations may not be willing to change their existing application federation setup or federate their applications directly with SureIdP.\nIn such scenarios, SureIdP can enable Application Single Sign-On (SSO) through Key Injection, without requiring any changes to the existing application federation.\nThe solution works as follows:\nThe organization continues using PingFederate as its primary IdP, and its enterprise applications remain federated with PingFederate.\nPingFederate is configured as an External Identity Provider in SureIdP to authenticate users and provide their identity and credential context.\nUsers authenticate to shared Android devices through SureIdP using NFC badges, QR codes, or FIDO2 security keys.\nOnce the user successfully signs in to the shared device, SureMDM uses an Automation Run Script to securely populate the user's PingFederate credentials on the application's login screen.\nThe application authenticates the user through the existing PingFederate authentication flow, providing a seamless SSO experience.\nThis approach bridges SureIdP's Shared Device Mode authentication with existing PingFederate-based application authentication, without requiring direct federation with SureIdP.\nApplication SSO Without Federation in SureIdP (Key Injection)\nFor configuring Key Injection, the following must be completed:\nConfigure PingFederate as an External Identity Provider in SureIdP: This establishes the connection between SureIdP and PingFederate, allowing SureIdP to authenticate users and retrieve the required user attributes and credential context. Follow the steps under Step 1: Add PingFederate as an External Identity Provider.\nConfigure the Shared Device Mode (SDM) Policy: Create an SDM policy in SureIdP with PingFederate selected as the Authentication Provider. Follow the steps under Step 3: Configure the Shared Device Mode Authentication Policy.\nConfigure SDM in SureLock: Apply the SureIdP S…",
+          "hash": "121a67f497e7a848a2c086319c63635ee2597df39ea37139b36bfc2224ef0eeb",
+          "windows": "none"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/things-device/things-manage/things-device-enrollment/epson-device-enrollment-via-android-host",
+          "title": "epson device enrollment via android host",
+          "date": "2026-11-20",
+          "url": "https://docs.42gears.com/suremdm/things-device/things-manage/things-device-enrollment/epson-device-enrollment-via-android-host",
+          "text": "Epson Printer Enrollment (via Android Host)\nSureMDM supports enrolling Epson printers through the Epson Printer Connector application installed on an Android host device. Users can add printers manually or discover available printers and add them to the connector for enrollment in the SureMDM Console.\nEnroll Epson Printer to SureMDM\nTo enroll the Epson Printers in SureMDM Console, follow these steps:\nPrerequisites\nEnable Things Gateway in the SureMDM Console.\nUse an Android host device running Android 7 to Android 14.\nEnsure that the Epson printer and Android host device are connected through a supported interface, i.e. USB, Wi-Fi, LAN, and Bluetooth.\nSteps\nDownload and install the Epson Printer Connector (.apk) application on the Android host device.\nLaunch the application.\nOn the Welcome screen, tap Get Started to begin the setup process.\nOn the Permission Checklist screen, review and enable all required permissions:\nRuntime Permissions: Allows the application to request permissions required for its operations.\nDisplay over other apps: Allows the application to display prompts and other UI elements over other applications.\nNotification Access: Allows the application to access notifications required for monitoring printer events and status updates.\nLocation Service: Allows the application to access location services when required for printer discovery.\nStorage Permissions: Allows the application to access storage for configuration files, logs, and application data.\nnote\nAll required permissions must be granted to proceed. The Next button remains disabled until the permissions are enabled.\nTap Next to open the Account Details screen.\nEnter the following details:\nAccount ID: Enter the Account ID of the SureMDM Console where the printer must be enrolled. Navigate to Settings in the top-right corner of the SureMDM console to get the Account ID.\nGateway Password: Enter the Things Gateway Password. The Gateway Password can be copied from the Enable Things Gateway section.\nServer Path: Enter the Server Path of the SureMDM Console where the printer must be enrolled.\nTap Next to authenticate the entered credentials and navigate to the Home screen.\nOn the Home screen, review the following details:\nDevice Name: Displays the Android host device name.\nEnrolled Printer Count: Displays the total number of printers connected through the connector.\nAdd Printer: Opens the Printer Devices screen.\nTap Add Printer to open the Printer Devices screen.\nTap Add New Printer. The Select Method dialog appears with the following options:\nAdd Manually: Allows you to select the printer model and configure its connection details.\nAdd via Printer Discovery: Allows you to discover available Epson printers through supported interfaces and select the printers to add.\nSelect the required method and tap Next to continue with one of the following cases.\nCase 1: Add Printer Manually\nOn the Add Model screen, configure the following details:\nSelect Model: Select the Epson printer model from the available dropdown list.\nInterface: Select the required connection interface: USB, Wi-Fi, LAN, or Bluetooth.\nIP Address: Enter the printer's IP address when Wi-Fi or LAN is selected. This field is disabled when USB is selected.\nClick Connect to establish a connection with the printer. Once the connection is successful, the printer appears on the Printer Devices screen and is enrolled in the SureMDM Console.\nnote\nMultiple printers can be added by repeating the same process. Only one printer can use the USB interface at a time. If USB is already assigned to another printer, a warning message is displayed asking you to disconnect the existing printer or change its interface before proceeding.\nCase 2: Add Printer via Printer Discovery\nOn the Discover Printers screen, tap Discover Printers to search for available printers.\nWait while the application searches for printers through supported interfaces, including network, USB, Bluetooth, and LAN.\nReview the discovered printers. Each…",
+          "hash": "77d2ec32917ae2ae3c79049c776f3e791ff456a2d26b107e8f59442daa282194",
+          "windows": "none"
+        }
+      ],
+      "changed": [
+        {
+          "key": "https://docs.42gears.com/suremdm/integrations/integration-guides/data-analytics/surelock-analytics",
+          "title": "surelock analytics",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/integrations/integration-guides/data-analytics/surelock-analytics",
+          "text": "",
+          "hash": "96e52d4b474cb67665e9173489cd9281a14250d35363a945e8072b5ff2b6ccec",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-09-11"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/integrations/integration-guides/samsung",
+          "title": "samsung",
+          "date": "2026-11-17",
+          "url": "https://docs.42gears.com/suremdm/integrations/integration-guides/samsung",
+          "text": "",
+          "hash": "5c0658e02c132f86cad27989ebbb1a6125614f671dfa7cab42e437be604b9eed",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-22"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/integrations/integration-guides/sso/entra-sso",
+          "title": "entra sso",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/integrations/integration-guides/sso/entra-sso",
+          "text": "Entra SSO\nSureMDM offers seamless integration with Microsoft Entra ID (formerly Azure Active Directory) Single Sign-On (SSO) using SAML 2.0, streamlining user access and strengthening security across your organization's device management environment. Users sign in to SureMDM with their existing Microsoft Entra credentials, which eliminates the need for separate login details and simplifies the sign-in experience.\nWhen a user signs in through Microsoft Entra SSO for the first time, SureMDM automatically creates the user in User Management with the permissions configured for the SSO setup under Dynamic Permission Assignment.\nPrerequisites\nA Microsoft Entra account with the Application Administrator or Cloud Application Administrator role (or higher).\nA SureMDM account with permission to change Account Settings. Only Account Administrators can configure SSO permissions that grant Super User privileges.\nYour SureMDM server path.\nThe configuration is done in three steps:\nCreate the enterprise application in Microsoft Entra\nConfigure SAML Single Sign-On in the SureMDM console\nUpdate Microsoft Entra with the SureMDM Assertion URL\nStep 1: Create the enterprise application in Microsoft Entra\nCreate the application\nSign in to the Microsoft Entra admin center (entra.microsoft.com).\nNavigate to Entra ID > Enterprise apps and click + New application.\nOn the Browse Microsoft Entra Gallery page, click + Create your own application.\nEnter a friendly name for the application (for example, SureMDM SSO), select Integrate any other application you don't find in the gallery (Non-gallery), and click Create.\nWhen the application's Overview page opens, either select Manage > Single sign-on from the left menu, or click Get started on the Set up single sign on card. Then select SAML.\nConfigure Basic SAML Configuration\nOn the SAML-based Sign-on page, click Edit on the Basic SAML Configuration box and enter the following values:\nFieldValue\nIdentifier (Entity ID)\nurn:42gears:suremdm:SAML2ServiceProvider\nReply URL (Assertion Consumer Service URL)\nhttps://<SureMDM Server Path>/console/ssoconsumer/<Encrypted Account ID>\nLeave Sign on URL, Relay State, and Logout URL empty.\nClick Save.\nnote\nIn the Reply URL, <SureMDM Server Path> is the SureMDM console URL and <Encrypted Account ID> is the encrypted Account ID.\nThe Encrypted Account ID is generated by SureMDM only after the SAML Single Sign-On settings are saved (Step 2). Microsoft Entra requires a Reply URL before Basic SAML Configuration can be saved, so for now enter a placeholder value in place of the Encrypted Account ID (for example, your Account ID). You will replace it with the actual URL in Step 3.\nCopy the Microsoft Entra values and download the certificate\nOn the same page, scroll down to the Set up \\<application name> box and copy the following values. You will paste them into SureMDM in Step 2.\nLogin URL\nMicrosoft Entra Identifier\nLogout URL\nIn the SAML Certificates box, download Certificate (Base64).\nnote\nThe certificate download links become available only after Basic SAML Configuration has been saved.\nAssign users and groups\nOnly users and groups assigned to the application can sign in to SureMDM through Microsoft Entra. Unassigned users receive error AADSTS50105.\nSelect Manage > Users and groups from the left menu (or click Assign users and groups on the application's Overview page), then click + Add user/group.\nUnder Users and groups, click None Selected, select the users and/or groups who should sign in to SureMDM, and click Select.\nClick Assign.\nVerification: The application is saved in Microsoft Entra, you have copied the Login URL, Microsoft Entra Identifier, and Logout URL, you have downloaded the Certificate (Base64), and users or groups are assigned.\nStep 2: Configure SAML Single Sign-On in the SureMDM console\nLog in to the SureMDM Web Console.\nNavigate to Settings (gear icon at the top right) > Account Settings > Enterprise Integrations > SAML Single Sign-On.\nClick Add.\nIn Select Id…",
+          "hash": "408f16b720690ea307949656c6b9434bee0156f28d9e4e7097e07e98b13bfa2e",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-11-11"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/integrations/integration-guides/sureaccess/sureaccess-profile-configuration/profile-windows",
+          "title": "profile windows",
+          "date": "2026-11-23",
+          "url": "https://docs.42gears.com/suremdm/integrations/integration-guides/sureaccess/sureaccess-profile-configuration/profile-windows",
+          "text": "SureAccess Configuration Guide for macOS and Windows\n1. Overview\nThe SureAccess payload in SureMDM combines Zero Trust Network Access (ZTNA) and Web & Data Protection within a single profile for macOS and Windows 11 devices.\nSureAccess (ZTNA): Provides users with secure access to tunneled resources through the SureAccess tunnel.\nWeb & Data Protection: Enables website filtering by category, blocking of specific URLs, and enforcement of Domain-Based and Application-Based Data Protection policies.\nnote\nWeb Content Filtering, Blocked URLs, and DLP policies operate independently of ZTNA. A SureAccess connection is not required for these protections to take effect\nSupported Agent Versions\nWeb Protection and Data Protection settings in SureAccess are supported on devices running the following minimum agent versions.\nPlatformMinimum Agent Version\nWindows\n2.7.0 or later\nmacOS\n3.0.9 or later\n2. Configuration Flow\nPreviously configured within the VPN Configuration payload, SureAccess is now available as a standalone payload in SureMDM. This decoupled architecture separates network tunneling from endpoint security into two independent sections within the same profile:\nSureAccess Configuration (ZTNA): Manages secure tunnel access and routing rules, including CIDR and FQDN configurations.\nWeb & Data Protection: Enforces category-based Web Content Filtering, Blocked URLs, Domain-Based upload control, and Application-Based DLP policies.\nnote\nThe SureAccess payload provides administrators with the flexibility to configure VPN Configuration and Web & Data Protections independently or together, depending on their requirements. Administrators can configure either one of these options or enable both within the same profile.\nFlexible Deployment Models\nDepending on your organization's requirements, you can deploy the SureAccess payload using any of the following configurations:\nDeployment ScenarioVPN ConfigurationWeb & Data ProtectionBehavior on Endpoint\nWeb & Data Protection Only\nDisabled\nEnabled\nEnforces the configured Web & Data Protection controls.\nSureAccess (VPN Configuration)\nEnabled\nDisabled\nEnforces the configured SureAccess (VPN Configuration) controls.\nSureAccess (VPN Configuration) + Web & Data Protection\nEnabled\nEnabled\nEnforces the configured controls for both SureAccess (VPN Configuration) and Web & Data Protection.\n3. Configure the SureAccess Payload\nStep 1: Open the Profile Configuration\nSign in to the SureMDM console.\nNavigate to Profiles.\nSelect the platform for which you want to configure SureAccess: macOS or Windows.\nSelect the Enrollment Type if macOS is selected\nLocate the SureAccess payload and click Configure.\nImportant for Windows: A VPN Configuration payload and a SureAccess payload cannot coexist within the same profile. If both are configured, please ensure to remove the conflicting payload before proceeding.\nStep 2: Configure VPN Settings\nIn the SureAccess payload, open the VPN section and configure the available settings according to your organization's requirements.\nSettingAdministrator Action\nEnable SureAccess\nWhen enabled, deploys the SureAccess agent and applies secure remote access settings. When disabled, removes the configuration.\nConnection Name\nEnter the name to identify the connection.\nAlways On\nKeeps the SureAccess connection active at all times.\nTunnelled CIDR List\nSelect the IP ranges (CIDR blocks) that should be accessed through SureAccess. DNS Resolutions are skipped for this IP range and are accessible over IP addresses only. The CIDR list will be populated based on the configuration added in the SureAccess Configuration tab in Account Settings.\nTunnelled FQDN List\nSelect the FQDNs that will be routed through the SureAccess tunnel. The FQDN list will be populated based on the configuration added in the SureAccess Configuration tab in Account Settings.\nEnable Authentication\nEnables user authentication during SureAccess setup.\nReview the connection settings before moving to Web & Data Protection.\n4. Conf…",
+          "hash": "18573b9f64aa063fe39de32bf6100491e600c564d4690c4dba9279d088032f65",
+          "windows": "high",
+          "addedLines": [
+            "The SureAccess payload in SureMDM combines Zero Trust Network Access (ZTNA) and Web & Data Protection within a single profile for macOS and Windows 11 devices.",
+            "SureAccess (ZTNA): Provides users with secure access to tunneled resources through the SureAccess tunnel.",
+            "Web & Data Protection: Enables website filtering by category, blocking of specific URLs, and enforcement of Domain-Based and Application-Based Data Protection policies.",
+            "note",
+            "Web Content Filtering, Blocked URLs, and DLP policies operate independently of ZTNA. A SureAccess connection is not required for these protections to take effect",
+            "Web Protection and Data Protection settings in SureAccess are supported on devices running the following minimum agent versions.",
+            "PlatformMinimum Agent Version",
+            "Windows",
+            "2.7.0 or later",
+            "macOS",
+            "3.0.9 or later",
+            "Previously configured within the VPN Configuration payload, SureAccess is now available as a standalone payload in SureMDM. This decoupled architecture separates network tunneling from endpoint security into two independent sections within the same profile:",
+            "SureAccess Configuration (ZTNA): Manages secure tunnel access and routing rules, including CIDR and FQDN configurations.",
+            "Web & Data Protection: Enforces category-based Web Content Filtering, Blocked URLs, Domain-Based upload control, and Application-Based DLP policies.",
+            "The SureAccess payload provides administrators with the flexibility to configure VPN Configuration and Web & Data Protections independently or together, depending on their requirements. Administrators can configure either one of these options or enable both within the same profile.",
+            "Flexible Deployment Models",
+            "Depending on your organization's requirements, you can deploy the SureAccess payload using any of the following configurations:",
+            "Deployment ScenarioVPN ConfigurationWeb & Data ProtectionBehavior on Endpoint",
+            "Web & Data Protection Only",
+            "Disabled",
+            "Enabled",
+            "Enforces the configured Web & Data Protection controls.",
+            "SureAccess (VPN Configuration)",
+            "Enforces the configured SureAccess (VPN Configuration) controls.",
+            "SureAccess (VPN Configuration) + Web & Data Protection",
+            "Enforces the configured controls for both SureAccess (VPN Configuration) and Web & Data Protection.",
+            "Important for Windows: A VPN Configuration payload and a SureAccess payload cannot coexist within the same profile. If both are configured, please ensure to remove the conflicting payload before proceeding.",
+            "Select the IP ranges (CIDR blocks) that should be accessed through SureAccess. DNS Resolutions are skipped for this IP range and are accessible over IP addresses only. The CIDR list will be populated based on the configuration added in the SureAccess Configuration tab in Account Settings.",
+            "Select the FQDNs that will be routed through the SureAccess tunnel. The FQDN list will be populated based on the configuration added in the SureAccess Configuration tab in Account Settings.",
+            "4. Conf…"
+          ],
+          "removedLines": [
+            "Use this guide to configure SureAccess in SureMDM for macOS and Windows devices. You can configure the VPN connection, control website access, block specific URLs, and manage data uploads through Domain-Based and Application-Based DLP policies.",
+            "Web Protection and Data Protection settings in SureAccess are supported on devices running the following minimum agent versions. Ensure that the installed agent meets or exceeds the specified version to access and use these settings.",
+            "Windows: Agent version 2.6.3 or later",
+            "macOS: Agent version 3.0.9 or later",
+            "Important for Windows: A profile containing a VPN Configuration payload cannot also be configured with the SureAccess payload. Remove the conflicting payload before proceeding, if required.",
+            "Select the IP ranges (CIDR blocks) that should be accessed through SureAccess. DNS Resolutions are skipped for this IP range and are accessible over IP addresses only.",
+            "Select the FQDNs that will be routed through the SureAccess tunnel.",
+            "4. Configure Web & Data Protection",
+            "Expand Web & Data Protection in the SureAccess payload.",
+            "Enable Enable Protection Policies.",
+            "Configure the required protection modules:",
+            "Web Content Filtering",
+            "Blocked URLs",
+            "DLP Configuration",
+            "5. Configure Web Content Filtering",
+            "Use Web Content Filtering to control website access based on website categories.",
+            "Steps",
+            "Under Web & Data Protection, open Web Content Filtering.",
+            "Enable Enable Protection Policies, if it is not already enabled.",
+            "Select the required Filtering Mode:",
+            "Allow Websites — allow websites in the selected categories and restrict others.",
+            "Block Websites — block websites in the selected categories.",
+            "Select the required categories, such as:",
+            "Online Ads",
+            "Pornography / Sexually Explicit / Adult Content",
+            "Social Networking",
+            "Popup Ads",
+            "Unknown",
+            "If you need to identify a website's category, use the AskDeepthought lookup option, where available.",
+            "Review the selected mode and categories.",
+            "Note: Select the filtering mode carefully. The selected mode determines how the category selection is applied.",
+            "6. Configure Blocked URLs",
+            "Use this section to block specific websites or domains regardless of the category-filtering configuration.",
+            "Expand Blocked URLs.",
+            "Click Add.",
+            "Select the required input method:",
+            "Enter Manually — enter the URLs or domains to block.",
+            "Choose from FQDN List — select entries from the available FQDN resources.",
+            "Import CSV — import a supported file containing the URLs.",
+            "Enter or select the required entries, or upload the file.",
+            "Review the entries and resolve any invalid or duplicate values as indicated by the console.",
+            "Save the entries.",
+            "To maintain the list later, use the available Edit, Delete, and Search options. Multiple entries can be selected for deletion.",
+            "To manage reusable FQDN resources, navigate to:",
+            "Settings → Account Settings → Enterprise Integration → SureAccess → SureAccess Configurations → FQDN Resources",
+            "Important: Blocked URLs take precedence over the other configured filtering ru…"
+          ],
+          "prevDate": "2026-11-11"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/ios-device/ios-device-manage/enroll-ios-devices/enrollment-methods-types/apple-business-manager/link-abm",
+          "title": "link abm",
+          "date": "2026-11-16",
+          "url": "https://docs.42gears.com/suremdm/ios-device/ios-device-manage/enroll-ios-devices/enrollment-methods-types/apple-business-manager/link-abm",
+          "text": "Link ABM with SureMDM\nIn order to perform MDM functions on enrolled iPads, iPhones and Mac OS, the ABM account has to be linked with SureMDM. For linking, a certificate is required which ensures a secure and trusted relationship between ABM and SureMDM. The following are the steps to get successful ABM linking:\nADE Profile and Server Creation\n1. Navigate to SureMDM Settings > Account Settings > Apple Platform Management > ADE > ADE Profiles > Add.\n2. Click Add. The ADE Profile creation popup screen appears.\nProfile creation is categorized into three steps\nProfile Details\nSetup Assistant Configurations\nOther Configurations\n2.1 Profile Details\nIn the Profile Details section, configure the below options and click Next\nSettingsDescription\nProfile Name\nEnter the name of the ADE profile\nPlatform\nSelect the platform as iOS/iPadOS\nSupervision\nEnable this option to enforce supervision during ADE enrollment. For iOS 13.0 and later, devices are supervised by default, so disabling this option will have no effect.\nMDM Profile Removable\nDisable to ensure that end users cannot remove the MDM profile installed on the device. Users can always remove the MDM profile for up to 30 days on devices enrolled in ABM, via Apple Configurator setting, regardless of this setting.\nMDM Profile Mandatory\nEnable this option to enforce user to apply MDM profile. On iOS 13.0 and above, devices enforce enrollment by default, so disabling this option will have no effect.\nWait for Configuration to Complete\nIf enabled, keeps the device in Setup Assistant mode until all resources are deployed from the SureMDM server.\nEnable Shared iPad\nIf enabled, shared iPad configurations are available to manage.\nShared iPad Property\nSelect the required Shared iPad Property to configure.\n- Number of Users: Enter the maximum number of users’ data that can be stored in a Shared iPad.\n- Storage (in Megabytes): Enter the storage space, in megabytes, to be allocated for each user in a Shared iPad.\nDo not use ADE Profile from Backup\nIf enabled, the device does not use the profile when it restores a backup, reading the current profile from the server instead. Applicable from iOS 26 and later.\nMinimum OS version\nConfigure the minimum OS version which should be enforced during the ADE Enrollment.\n- Not Configured: No Enforcement will be made during enrollment.\n- Latest Major Version: Devices will be updated to the latest available major OS version. If the latest major OS version is not compatible with the device, enforcement will be skipped.\n- Latest Minimum Version: Devices will be updated to the latest available minimum OS version. If the latest minimum OS version is not compatible with the device, enforcement will be skipped.\n- Latest Version based on device eligibility: Device will be updated to the latest OS version released for the desired devices.\nSelect Group\nSelect the desired group in which the device should get enrolled.\n2.2 Setup Assistant Configurations\nIn the Setup Assistant Configurations section, select the necessary setup assistant keys and click Next\nSetup Assistant KeysDescription\nSkip Passcode Setup\nIf disabled, iOS Setup Assistant prompts user to set a passcode during enrollment. Available in iOS 7 and later.\nSkip Location Services Setup\nIf disabled, iOS Setup Assistant prompts the user to enable or disable Location Services during enrollment. Available in iOS 7 and later.\nSkip Restoring From Backup Pane\nIf disabled, iOS Setup Assistant prompts user to restore from backup during enrollment. Available in iOS 7 and later.\nSkip Login with Apple ID & iCloud\nIf disabled, iOS Setup Assistant prompt user to sign in with an Apple ID and iCloud account during enrollment.\nSkip Terms & Conditions Pane\nIf disabled, iOS Setup Assistant prompts user to read and accept the Terms of Use and Conditions during enrollment. Available in iOS 7 and later.\nSkip TouchID Setup\nIf disabled, iOS Setup Assistant prompts user to set up an TouchID/FaceID during enrollment. Available for Touch ID…",
+          "hash": "3fc014ce976547846f5ef7bb74d830eaa9fd028d4f589320453f5c81fa2b6db3",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-11-06"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/ios-jobs-and-profiles/jobs-for-ios/ios-static-jobs/static-jobs",
+          "title": "static jobs",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/ios-jobs-and-profiles/jobs-for-ios/ios-static-jobs/static-jobs",
+          "text": "",
+          "hash": "b95ec39495d090f7b1408ce0abc204faa7e40f449ecd525c3b385a8a1738c795",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2025-09-28"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/mac-os-device/mac-os-manage/mac-os-enrollment/apple-business-manager-macos/link-abm",
+          "title": "link abm",
+          "date": "2026-11-16",
+          "url": "https://docs.42gears.com/suremdm/mac-os-device/mac-os-manage/mac-os-enrollment/apple-business-manager-macos/link-abm",
+          "text": "Link ABM with SureMDM\nIn order to perform MDM functions on enrolled iPads, iPhones and Mac OS, the ABM account has to be linked with SureMDM. For linking, a certificate is required which ensures a secure and trusted relationship between ABM and SureMDM. The following are the steps to get successful ABM linking:\nADE Profile and Server Creation\n1. Navigate to SureMDM Settings > Account Settings > Apple Platform Management > ADE > ADE Profiles > Add.\nClick Add. The ADE Profile creation popup screen appears.\nProfile creation is categorized into three steps:\nEnrollment Setup\nSetup Assistant Configurations\nPost Enrollment Configurations\n2.1 Enrollment Setup\nIn the Profile Details section, configure the below options and click Next\nSettingsDescription\nProfile Name\nEnter the name of the ADE profile\nPlatform\nSelect the platform as macOS\nSupervision\nEnable this option to enforce supervision during ADE enrollment. For macOS 10.15 and later, devices are supervised by default, so disabling this option will have no effect.\nMDM Profile Removable\nDisable to ensure that end users cannot remove the MDM profile installed on the device. Users can always remove the MDM profile for up to 30 days on devices enrolled in ABM, via Apple Configurator setting, regardless of this setting.\nMDM Profile Mandatory\nEnable this option to enforce user to apply MDM profile.\nWait for Configuration to Complete\nIf enabled, keeps the device in Setup Assistant mode until all resources are deployed from the SureMDM server.\nEnable Platform SSO prior to enrollment\nSelect a macOS profile to configure Platform SSO. Only profiles with the Microsoft Entra configuration will be available for selection.\nSelect Profile\nSelect a macOS profile that contains an Extensible SSO payload with Platform SSO Configuration enabled and Enable Registration During Setup enabled. Only profiles meeting these requirements will be available for selection and applied during device setup for Platform Single Sign-On registration. [Applicable only if Enable Platform SSO During Setup is enabled]\nForce enable FileVault\nIf enabled, FileVault will be enabled on the device.\nShow Personal Recovery Key\nIf enabled, personal key would be displayed.\nMinimum OS version\nConfigure the minimum OS version which should be enforced during the ADE Enrollment.\n- Not Configured: No Enforcement will be made during enrollment.\n- Latest Major Version: Devices will be updated to the latest available major OS version. If the latest major OS version is not compatible with the device, enforcement will be skipped.\n- Latest Minimum Version: Devices will be updated to the latest available minimum OS version. If the latest minimum OS version is not compatible with the device, enforcement will be skipped.\n- Latest Version based on device eligibility: Device will be updated to the latest OS version released for the desired devices\nSelect Group\nSelect the desired group in which the device should get enrolled.\n2.2 Setup Assistant Configurations\nIn the Setup Assistant Configurations section, select the necessary setup assistant keys and click Next\nSetup Assistant KeysDescription\nSkip Location Services Setup\nIf disabled, macOS Setup Assistant prompts the user to enable or disable Location Services during enrollment. Available in macOS 10.11 and later.\nSkip Restoring From Backup Pane\nIf disabled, macOS Setup Assistant prompts user to restore from backup during enrollment. Available in macOS 10.9 and later.\nSkip Login with Apple ID & iCloud\nIf disabled, macOS Setup Assistant prompt user to sign in with an Apple ID and iCloud account during enrollment.\nSkip Terms & Conditions Pane\nIf disabled, macOS Setup Assistant prompts user to read and accept the Terms of Use and Conditions during enrollment. Available in macOS 10.9 and later.\nSkip TouchID Setup\nIf disabled, macOS Setup Assistant prompts user to configure Touch ID during enrollment. Available in macOS 10.12.4 and later.\nSkip Apple Pay Setup\nIf disabled, macOS Setup Assistant prompts…",
+          "hash": "f2b2d228b752a067fd15a1e919ad7cc2cb861ebefd662369b5b72115154bb2df",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-11-06"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/macos-jobs-and-profiles/macos-jobs-profiles-manage/jobs-for-macos/dynamic-jobs-macos",
+          "title": "dynamic jobs macos",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/macos-jobs-and-profiles/macos-jobs-profiles-manage/jobs-for-macos/dynamic-jobs-macos",
+          "text": "",
+          "hash": "7be44b479635ac333e836e5fd8642f5861807dd83396c72ad9100d745d09d476",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-07-23"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/mobile-threat-defense/mtd/initiate-scan-on-individual-devices/overview",
+          "title": "overview",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/mobile-threat-defense/mtd/initiate-scan-on-individual-devices/overview",
+          "text": "",
+          "hash": "42b7c172382db233cefa40d85534fdc77c3e29b5ad714c80f957a40264e0a613",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-09-18"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/mobile-threat-defense/mtd/overview",
+          "title": "overview",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/mobile-threat-defense/mtd/overview",
+          "text": "",
+          "hash": "42b7c172382db233cefa40d85534fdc77c3e29b5ad714c80f957a40264e0a613",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-09-18"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/quick-help/options/communication",
+          "title": "communication",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/quick-help/options/communication",
+          "text": "",
+          "hash": "efa7f94b32200bdcee5545eb401909ee17cf421edf1cb1461f609b77a5733af5",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-11-13"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/",
+          "title": "sureidp",
+          "date": "2026-11-24",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/",
+          "text": "Introduction to SureIdP\nSureIdP is an in-house Identity Provider (IdP) solution integrated within the SureMDM platform. As enterprises increasingly demand flexibility, security, and seamless authentication, SureIdP offers a robust solution for in-house identity management. This solution enhances control over authentication processes and improves the experience for both administrators and end-users by offering tighter integration across all SureMDM features. Additionally, SureIdP helps reduce costs and simplifies the onboarding process.np\nWith SureIdP, administrators can easily create a directory by defining a domain and adding users either manually or by bulk-importing them through a .csv file. This enables the seamless onboarding of multiple users simultaneously.\nOnce users are set up, SureIdP plays a critical role during the device enrollment process. When users attempt to enroll their devices, SureIdP authenticates their credentials, ensuring that only authorized users complete the enrollment. Furthermore, the enrolled device is automatically linked to the authenticated user, streamlining and securing user-device associations.\nSureIdP is offered as an add-on to the Premium and Enterprise packages.\nFollow the links below for detailed instructions on each aspect of SureIdP:\nConfiguring SureIdP Directory\nEnroll Devices with SureIdP Authentication\nOS Login with SureIdP Authentication",
+          "hash": "c121e12258086795a2087197915280fe5561350992d09e49de8c15a6d8ce95e0",
+          "windows": "none",
+          "addedLines": [
+            "Introduction to SureIdP",
+            "SureIdP is an in-house Identity Provider (IdP) solution integrated within the SureMDM platform. As enterprises increasingly demand flexibility, security, and seamless authentication, SureIdP offers a robust solution for in-house identity management. This solution enhances control over authentication processes and improves the experience for both administrators and end-users by offering tighter integration across all SureMDM features. Additionally, SureIdP helps reduce costs and simplifies the onboarding process.np",
+            "With SureIdP, administrators can easily create a directory by defining a domain and adding users either manually or by bulk-importing them through a .csv file. This enables the seamless onboarding of multiple users simultaneously.",
+            "Once users are set up, SureIdP plays a critical role during the device enrollment process. When users attempt to enroll their devices, SureIdP authenticates their credentials, ensuring that only authorized users complete the enrollment. Furthermore, the enrolled device is automatically linked to the authenticated user, streamlining and securing user-device associations.",
+            "SureIdP is offered as an add-on to the Premium and Enterprise packages.",
+            "Follow the links below for detailed instructions on each aspect of SureIdP:",
+            "Configuring SureIdP Directory",
+            "Enroll Devices with SureIdP Authentication",
+            "OS Login with SureIdP Authentication"
+          ],
+          "removedLines": [],
+          "prevDate": "2026-09-16"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/identity-providers/external-identity-providers/microsoft-entra-id/",
+          "title": "microsoft entra id",
+          "date": "2026-11-20",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/identity-providers/external-identity-providers/microsoft-entra-id/",
+          "text": "Microsoft Entra ID as an External Identity Provider\nMicrosoft Entra ID can be configured as an External Identity Provider (IdP) in SureIdP. This allows organizations to use Microsoft Entra ID to authenticate users while SureIdP manages the authentication policy and access flow for applications and supported SureIdP features.\nSureIdP acts as the SAML Service Provider (SP), while Microsoft Entra ID acts as the Identity Provider (IdP). When a user authenticates through this configuration, SureIdP redirects the user to Microsoft Entra ID for authentication. After successful authentication, Microsoft Entra sends a SAML response containing a SAML assertion. SureIdP validates the assertion, identifies the user, and applies the applicable SureIdP authentication and access policies.\nThis integration allows organizations to:\nUse Microsoft Entra ID to authenticate users.\nApply SureIdP Authentication Policies after External IdP authentication.\nEnforce applicable SureIdP authentication and access controls.\nUse Microsoft Entra authentication in supported Shared Device Mode authentication flows.\nAutomatically create SureIdP users through Just-in-Time (JIT) provisioning.\nSureIdP supports Microsoft Entra ID as an External Identity Provider using SAML 2.0.\nPrerequisites\nBefore configuring Microsoft Entra ID as an External Identity Provider, ensure that the following requirements are met:\nYou have administrator access to the Microsoft Entra admin center with sufficient permissions to create and configure Enterprise Applications and SAML-based single sign-on.\nThe users who need to authenticate are available in Microsoft Entra ID.\nThe required domain is added and verified in SureIdP if JIT Provisioning is enabled.\nThe target application or service is configured to use a SureIdP Authentication Policy.\nIf JIT Provisioning is disabled, the required users should exist in SureIdP.\nimportant\nAvoid configuring an authentication flow in which the Microsoft Entra application redirects authentication back to SureIdP while the same SureIdP authentication flow redirects the user to that Microsoft Entra application. Such a circular configuration can result in an authentication loop.\nConfigure Microsoft Entra as an External Identity Provider\nStep 1: Add Microsoft Entra as an External Identity Provider\nIn the SureMDM Web Console, navigate to:\nAccount Settings → Identity & Access Management → SureIdP → Identity Providers → External Identity Providers\nClick + Add, select Microsoft Entra (SAML 2.0) and click Next.\nStep 2: Configure Provider Details\nThe Provider Information page is displayed.\nEnter the following:\nProvider Name\nEnter a unique name to identify the Microsoft Entra Identity Provider.\nFor example: Microsoft Entra\nThe provider name is displayed in the External Identity Providers list and when selecting an Authentication Provider in an Authentication Policy.\nDescription\nEnter a description for the External Identity Provider.\nFor example: Microsoft Entra SAML Identity Provider\nClick Next.\nStep 3: Configure SAML Settings\nThe SAML Configuration page contains two sections:\nSureIdP – Service Provider Details\nEntra – Identity Provider Details.\nSureIdP – Service Provider Details\nSureIdP provides the SAML information that must be configured in the Microsoft Entra Enterprise Application.\nOption 1: Download Metadata\nClick Download Metadata to download the SureIdP SAML metadata file.\nThe metadata contains the Service Provider information required to configure SAML in Microsoft Entra.\nYou can use this option to simplify the configuration where supported.\nOption 2: Configure Manually\nAlternatively, configure the Microsoft Entra SAML settings manually using the values displayed in SureIdP.\nEntity ID: The unique SAML identifier for SureIdP.\nCopy this value and configure it as the Identifier (Entity ID) in the Microsoft Entra Enterprise Application.\nACS URL: The SAML response endpoint for SureIdP.\nCopy this value and configure it as the Reply URL (Assertion Consumer Serv…",
+          "hash": "126cc00233dc9b17b8c2fcab012fef59550718d0377ce7f0f3747e2843daf768",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-09-24"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/shared-device-nfc-qr-auth",
+          "title": "shared device nfc qr auth",
+          "date": "2026-11-20",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/shared-device-nfc-qr-auth",
+          "text": "Shared Device Mode with NFC/QR Code Authentication\nShared Device Mode with SureIdP enables users to securely access shared Android devices using NFC badges or QR codes. Users authenticate through a configured Identity Provider during their first login and set a 6-digit PIN for faster subsequent access, while user-specific device profiles and SSO-enabled applications are automatically applied.\nOverview\nShared Device Mode (SDM) allows multiple users to securely share an Android device while maintaining a personalized user session. Each user can access the applications and device configuration assigned to their profile without requiring a separate device.\nWith SureIdP integration, users can identify themselves on the shared device using an NFC badge or QR code and authenticate using a configured Identity Provider. After the initial authentication, users need to use a 6-digit PIN for faster subsequent logins.\nSureIdP can also provide the authentication context required for SSO-enabled applications, allowing applications to sign in automatically after the user successfully logs in to Shared Device Mode. The SDM policy can also use user attributes to dynamically switch the device profile based on the user's configured attributes.\nPrerequisites\nBefore configuring Shared Device Mode with SureIdP, ensure the following:\nSureIdP is configured as the Authentication method in SureLock settings.\nThe required users are available in SureIdP and can be identified through the configured External Identity Provider.\nEach user's NFC badge or QR code contains a unique identifier that can be mapped to a user attribute.\nThe corresponding identifier is available in SureIdP as Username, Email, or Unique User ID.\nIf Unique User ID is used, ensure that the value is populated for the relevant users. Unique User ID can be populated through user synchronization, JIT provisioning, manual entry, CSV import, or supported APIs.\nFor SSO, the required applications and their authentication configuration should already be set up.\nThe Android device should have Shared Device Mode configured in SureLock.\nConfigure a Shared Device Mode Policy in SureIdP\nShared Device Mode policies are managed from:\nSureMDM Console → SureIdP → Authentication Policies → Shared Device Mode\nThe Shared Device Mode page displays the configured policies along with their Policy Name, Description, and Last Updated information. Administrators can Add SDM Policy, Edit, or Delete a policy.\nStep 1: Configure Policy Details\nNavigate to SureIdP → Authentication Policies → Shared Device Mode.\nClick + Add SDM Policy.\nUnder Policy Details, enter:\nPolicy Name – Enter a unique name for the policy.\nDescription – Enter a brief description of the policy.\nClick Next.\nThe policy name is used to identify the policy when selecting it later in SureLock.\nStep 2: Configure User Invocation\nThe User Invocation section determines how users identify themselves and initiate login on the shared device.\nSelect one of the following:\nNFC Tap: Select this option if users will identify themselves using an NFC badge.\nWhen selected, the device waits for an NFC tap and displays the NFC login interface.\nQR Scan: Select this option if users will identify themselves using a QR code.\nWhen selected, the device displays the QR scanning interface.\nOnly one invocation method can be selected for a policy.\nConfigure Data Mapping\nAfter selecting NFC Tap or QR Scan, configure the Data Mapping settings.\nUser ID Key: Select the user attribute that matches the value stored in the NFC badge or the QR code.\nAvailable options:\nUsername\nEmail\nUnique User ID\nFor example, if the QR code contains an employee ID that is stored in the user's Unique User ID field in SureIdP, select Unique User ID.\nThe scanned value is used to identify the corresponding user account.\nProfile Switch Meta Tag: Select the user attribute that SureLock should use to dynamically determine the user's device profile.\nAvailable options include:\nUsername\nEmail\nFirst Name\nLast Na…",
+          "hash": "568aba695d573d9c8e255a18b46ac3b7e6deeacf0726d44f1bc7c8357ebde8d9",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-09-18"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/windows-desktop/windows-desktop-manage/shared-device-mode/sdm-profile-creation",
+          "title": "sdm profile creation",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/windows-desktop/windows-desktop-manage/shared-device-mode/sdm-profile-creation",
+          "text": "Shared Device Mode Profiles Creation\nWindows Shared Device Mode (SDM) introduces specialized profile scopes with controlled payload availability to maintain system security while enabling dynamic user-session switching.\ninfo\nThe option to create Shared Device Mode profiles is locked by default. Administrators must enable and save the configuration under Account Settings > Shared Device Mode > Windows to unlock the option.\nProfile Scopes & Creation Types\nWhen navigating to Profiles > Windows > + New Profile, choose between two primary profile scopes:\nDevice Management Profile: Creates a management profile with access to all available Windows payload for configuring and managing devices.\nShared Device Mode Profile: Specialized profile optimized for shared device architecture.\nWithin the Shared Device Mode Profile section, use the SDM - Device Profile toggle switch to define the payload target scope:\nToggle ON (Windows Profile (SDM - Device Profile)): Enforces global system baseline policies that persist on the device regardless of sign-in status (e.g., logged-out, or transition states).\nToggle OFF (Windows Profile (SDM - User Profile)): Configures session-specific policies that dynamically apply when a matching user signs in and are automatically stripped upon user log-out.\nAvailable Payloads\nPayloads are strictly partitioned between Device and User profile types to guarantee policy stability across session changes.\nPayload ScopeTarget Profile TypeAvailable Payloads\nUser Profile Payloads (Dynamic / Session-Specific)\nWindows Profile (SDM - User Profile)\n• Restriction Policy\n• VPN\n• Certificate Management (Wildcards and CA server retrieval are not supported; only manual certificate upload is supported)\n• Custom Settings\n• USB Media Control\n• Kiosk Profile\n• Custom ADMX\n• Browser Management\n• App Locker\nDevice Profile Payloads (Baseline / Persistent)\nWindows Profile (SDM - Device Profile)\n• Password Policy\n• Application Policy\n• Branding Configuration\n• Wi-Fi Configuration\n• File Sharing Policy\n• App Uninstall Policy\n• Windows Hello\n• Firewall Policy\n• Defender Profile\n• Licensing Profile",
+          "hash": "e5bbdc9cba767a5d49c71bdd1deb1e710c983092bda441eae042498ec9eb7ff9",
+          "windows": "high",
+          "addedLines": [
+            "Available Payloads"
+          ],
+          "removedLines": [
+            "Payload Scope Distribution Matrix"
+          ],
+          "prevDate": "2026-11-12"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/windows-server-jobs-and-profiles/jobs-for-windows-server/windows-static-jobs/static-jobs",
+          "title": "static jobs",
+          "date": "2026-11-19",
+          "url": "https://docs.42gears.com/suremdm/windows-server-jobs-and-profiles/jobs-for-windows-server/windows-static-jobs/static-jobs",
+          "text": "Static Jobs for Windows Server\nUsing static jobs in SureMDM, you are able to create and deploy individual or multiple tasks and deploy them to either specific devices or a group of devices. To create Windows Server jobs, you can navigate to the following path: SureMDM Console > Jobs > New Job > Windows Server.\nAvailable Static Jobs\nJobDescription\nInstall Application\nRemotely install or upgrade applications on enrolled devices.\nFile Transfer\nTransfer files to enrolled devices from the SureMDM console.\nBitLocker Management\nManage drive encryption, recovery key rotation, and decryption on Windows Server devices.\nRun Script\nExecute customized scripts on enrolled devices remotely.\nExecute Program\nRemotely initiate execution of files on enrolled devices.\nDevice Actions\nExecute device management actions such as Reboot, Shut Down, and Lock.\nText Message\nSend text or broadcast messages to enrolled devices remotely.\nAlert Message\nTransmit emergency notifications with personalized images or videos to enrolled devices.\nComposite Job\nDeploy a combination of multiple job types with a single click.\nProxy Settings\nConfigure proxy settings on enrolled devices remotely.\nSureMDM Agent Upgrade\nUpgrade the SureMDM Agent on enrolled devices without user interaction.\nCompliance Job\nIdentify device risks and take proactive actions when compliance rules are violated.\nApp Uninstall\nRemotely uninstall applications from enrolled devices.\nUser Account Management\nAdd, delete, modify, and manage user accounts on Windows Server devices remotely.\nCausal Job\nDeploy a combination of jobs or profiles with custom properties in a single click.\nDeploy Google Chrome\nSilently install Google Chrome on managed Windows Server devices.\nSureMDM Agent Settings\nConfigure SureMDM Agent settings on enrolled devices remotely.\nSureMDM LAPS\nAutomate and manage local administrator passwords on Windows Server devices.",
+          "hash": "cb8bae86d2b8cf657a5b581f0d2fbd201884dd0794198f957213ae43b4a1cd70",
+          "windows": "high",
+          "addedLines": [
+            "Static Jobs for Windows Server",
+            "Using static jobs in SureMDM, you are able to create and deploy individual or multiple tasks and deploy them to either specific devices or a group of devices. To create Windows Server jobs, you can navigate to the following path: SureMDM Console > Jobs > New Job > Windows Server.",
+            "Available Static Jobs",
+            "JobDescription",
+            "Install Application",
+            "Remotely install or upgrade applications on enrolled devices.",
+            "File Transfer",
+            "Transfer files to enrolled devices from the SureMDM console.",
+            "BitLocker Management",
+            "Manage drive encryption, recovery key rotation, and decryption on Windows Server devices.",
+            "Run Script",
+            "Execute customized scripts on enrolled devices remotely.",
+            "Execute Program",
+            "Remotely initiate execution of files on enrolled devices.",
+            "Device Actions",
+            "Execute device management actions such as Reboot, Shut Down, and Lock.",
+            "Text Message",
+            "Send text or broadcast messages to enrolled devices remotely.",
+            "Alert Message",
+            "Transmit emergency notifications with personalized images or videos to enrolled devices.",
+            "Composite Job",
+            "Deploy a combination of multiple job types with a single click.",
+            "Proxy Settings",
+            "Configure proxy settings on enrolled devices remotely.",
+            "SureMDM Agent Upgrade",
+            "Upgrade the SureMDM Agent on enrolled devices without user interaction.",
+            "Compliance Job",
+            "Identify device risks and take proactive actions when compliance rules are violated.",
+            "App Uninstall",
+            "Remotely uninstall applications from enrolled devices.",
+            "User Account Management",
+            "Add, delete, modify, and manage user accounts on Windows Server devices remotely.",
+            "Causal Job",
+            "Deploy a combination of jobs or profiles with custom properties in a single click.",
+            "Deploy Google Chrome",
+            "Silently install Google Chrome on managed Windows Server devices.",
+            "SureMDM Agent Settings",
+            "Configure SureMDM Agent settings on enrolled devices remotely.",
+            "SureMDM LAPS",
+            "Automate and manage local administrator passwords on Windows Server devices."
+          ],
+          "removedLines": [],
+          "prevDate": "2026-06-29"
+        }
+      ],
+      "ms": 4554
+    },
+    {
+      "id": "jamf-pro-release-notes",
+      "vendor": "Jamf",
+      "kind": "jamf-khub",
+      "url": "https://learn.jamf.com",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "map": "Jamf Pro Release Notes 11.34.1",
+        "version": "11.34.1",
+        "topics": 2
+      },
+      "counts": {
+        "total": 2,
+        "new": 2,
+        "changed": 0,
+        "removed": 14,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "11.34.1 :: New Features and Enhancements > Resolved Issues",
+          "title": "New Features and Enhancements > Resolved Issues — Jamf Pro 11.34.1",
+          "date": null,
+          "url": "https://learn.jamf.com/r/en-US/jamf-pro-release-notes-11.34.1/Resolved_Issues",
+          "text": "Jamf Pro Server: Security Issues\nJamf provides the CVE-ID for security issues with high or critical severity when possible.\n[PI-2780] Fixed: A security issue caused by issues with request validation.\n[PI-2881] Fixed: A security issue caused by issues with input handling.\n[PI250021] Fixed: A vulnerability in a third-party library (CVE-2026-111751).\n[PI250022] Fixed: A vulnerability in a third-party library (CVE-2026-111752).\nJamf Pro Server\n[PI-2789] Fixed: After upgrading from Jamf Pro 11.33.0 to 11.34.0, managed software updates plans created before the upgrade may stop progressing and continue to display their last known state, preventing new plans from being scoped to affected devices.\n[PI-3034] Fixed: Mobile devices intermittently lose their reported supervision status, causing scoped profiles and apps to be removed until the next inventory update restores them.",
+          "hash": "5d6dbd488fd001a62eeb30002ed2e8c3cc5cc0a3314e386cd0fa5592d2507a04",
+          "windows": "none"
+        },
+        {
+          "key": "11.34.1 :: New Features and Enhancements > Additional Information",
+          "title": "New Features and Enhancements > Additional Information — Jamf Pro 11.34.1",
+          "date": null,
+          "url": "https://learn.jamf.com/r/en-US/jamf-pro-release-notes-11.34.1/Additional_Information",
+          "text": "For information on new features and other resolved issues, use the version picker at the top of the page to view previous Jamf Pro release notes.",
+          "hash": "3f2f4969a4f05b2f646ab584693dd40eca2f862a49a04335c56b493d80fdc000",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 5811
+    },
+    {
+      "id": "scalefusion-release-notes",
+      "vendor": "Scalefusion",
+      "kind": "d360-index",
+      "url": "https://help.scalefusion.com/docs/latest-release-notes-year-{year}",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://help.scalefusion.com/docs/latest-release-notes-year-2026",
+        "articleModifiedAt": "2026-11-25T03:35:35.0612764Z",
+        "articleTitle": "Latest Release Notes: Year 2026",
+        "fetched": 0
+      },
+      "counts": {
+        "total": 31,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 731
+    },
+    {
+      "id": "scalefusion-product-updates",
+      "vendor": "Scalefusion",
+      "kind": "rss",
+      "url": "https://blog.scalefusion.com/category/product-updates/feed/",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://blog.scalefusion.com/category/product-updates/feed/",
+        "entries": 10
+      },
+      "counts": {
+        "total": 10,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 936
+    },
+    {
+      "id": "ivanti-quarterly-releases",
+      "vendor": "Ivanti",
+      "kind": "html-blocks",
+      "url": "https://www.ivanti.com/releases",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "pages": [
+          "https://www.ivanti.com/releases/2026/q4",
+          "https://www.ivanti.com/releases/2026/q3"
+        ]
+      },
+      "counts": {
+        "total": 51,
+        "new": 24,
+        "changed": 0,
+        "removed": 40,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "2026 Q4 :: GA — MCP (Model Context Protocol) Server access",
+          "title": "GA — MCP (Model Context Protocol) Server access (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Expands customer access to MCP through admin-controlled activation. Grounded in the Ivanti Neurons System of Record, MCP provides a governed connection between AI experiences and trusted operational information across the platform, enabling more contextual, relevant, and actionable AI interactions. Customers entitled to the Ivanti Neurons Platform can now enable read-only MCP Server access to begin securely exploring trusted operational data with AI and see MCP Server in action.",
+          "hash": "d3e5fc548552ce3dbff9d25358ccab9ffdd7e2de406a248aa0d792bc99007504",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Tech Preview — AI Insights & Recommendations",
+          "title": "Tech Preview — AI Insights & Recommendations (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "AI Insights & Recommendations uses trusted operational data from the Ivanti Neurons System of Record to surface prioritized issues and recommended next steps across devices, vulnerabilities, the software estate, and other operational areas. The initial experience helps administrators focus on what matters most but does not automatically execute recommended actions.\nAI Insights & Reccomendations: Prioritize IT and Security Rsks with AI Insights and Recommendations",
+          "hash": "8be8fd5ec8c3d1f542de84cc2fe34b802cff617d0cbb5de388e8ec12551107cb",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Tech Preview — Conversational AI Reporting (Tier 2)",
+          "title": "Tech Preview — Conversational AI Reporting (Tier 2) (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Create reports through natural-language interactions and generate reporting outputs directly through a conversational experience. Powered by trusted operational data from the Ivanti Neurons Platform System of Record, Conversational AI Reporting reduces manual report creation and simplifies access to operational insights.\nAI Reporting: Turn IT and Security Data Into Actionable AI Reporting",
+          "hash": "d844dbf43f55cb69b07c16d572cbbcf637281236a7791ee2d355b536c98ae60c",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Autonomous Patch Management",
+          "title": "Autonomous Patch Management (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Get straight to what matters most—AI-generated insights surface your top three patch deployment statuses, prioritized by impact, so you can act fast instead of digging through dense data (currently in tech preview).",
+          "hash": "05872b9bc4f7782f40b5ebe6df95d932bdaeeee782ccd924f7a6ed56df843fc0",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Digital Experience Management",
+          "title": "Digital Experience Management (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Improved governance of Bot ownership and and secure collaboration among shared Bots\nEnhanced variable outputs for orchestration, APIs enables more sophisticated automation and cleaner integrations\nAI JavaScripts enable increased reusability, accelerate developments, and improve automation consistency",
+          "hash": "c990aec3c035423b68e1807008062043cdc04116c635650e1c7d122270d0c752",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Predictive Remediation",
+          "title": "Predictive Remediation (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "A tighter remediation loop with stage-then-activate control in Patch Groups, plus ownership-aware visibility and sharing. Smarter, lower-effort prioritization as business criticality auto-imports from three more scanners, normalized to 1–5 with a Medium default. And a more enterprise-ready platform: scope-aware access control, honest scope messaging, sortable grids, and architecture built to scale.",
+          "hash": "17f87677d9971735023eb47116347d4c58904bbaf20b4ec9df75c7e73d273fd9",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Unified Endpoint Management",
+          "title": "Unified Endpoint Management (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Linux support delivers on customer requested expansion of platform coverage, and supports patch management initiatives\nFoundational work on End User Workspace lays groundwork for delivering new workspace capabilities through a unified experience\nEnhancements for security, governance and enterprise readiness: Enables administrative delegation, supports supports security and enterprise governance requirements, and assists customers migrating from on-premises environments\nUpdates to auditing capabilities for improved compliance, traceability, and operational governance\nApple Warranty connector increases visibility into hardware lifecycle and warranty status\nChip-to-Cloud bulk enrollment significantly reduces deployment effort and improves adoption of remote management capabilities\nNon-Persistent VDI support improves management of virtual desktop environments, keeps reporting accurate, and provides a stronger migration path from on-premises solutions",
+          "hash": "cb6296b8eca4da40c8791aca4b91cc87fe26f2918393cfec99a3ff46d323c469",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Mobile Device Management",
+          "title": "Mobile Device Management (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Administration/Platform:\nWipe/Retire Protection – approval before device wipe/retire\nRestricting device registration by OS platform\nAudit logs for device enroll/unenroll within a Space\nDevice OS type as a filter criteria in Device Cleanup Settings.\nPhased rollout of Android in-house apps, allowing more control over deployment to a large number of devices.\nImproved tracking and reporting of DDM app management status across devices\nApple:\nApple OS 27 ongoing rollout of features\nLockdown Mode status enables fleetwide reporting on device lockdowns\nEnhanced logging feature speeding device logs export to Apple Care\niOS/macOS 27 admin control over Safari privacy defaults across device fleet\nMacOS app control to prevent unauthorized applications running on your macOS fleet\nNew Safari minimum version check for BYOD device enrollment\nAndroid:\nSimplify device provisioning with support for self-signed certificates in Ivanti Go\nProtect sensitive information with notification redaction on locked devices' screen\nAvoid user disruption with safe updates for in-house applications\nGain visibility into eSIM management status to enforce carrier policies\nAccelerate shared kiosk sign-in with alternate username for LDAP Users\nMaintain uninterrupted kiosk experiences during configuration changes\nStrengthen security with automatic device lock outside trusted networks\nReduce downtime with battery health insights for Unitech devices",
+          "hash": "63b0e18893da195d3dfb425c3ad57911faeadab019f078619260e157a352949c",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Application Control & Privilege Management",
+          "title": "Application Control & Privilege Management (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Scope-based app controls improves administrative security, governance, and alignment with enterprise access controls, including:\nCloud asset information\nAdditional device ownership, lifecycle, and classification data\nExpanded support relationship context\nImproved onboarding through global tenant orchestration\nInsight & Recommendations\nAI Reporting Agent\nPatch Insights\nAI Diagnostics Agent",
+          "hash": "da4c3596f010249ca1e024b42572ef597d7003ec2203ba3e8c966f36e7a0add0",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Endpoint Manager",
+          "title": "Endpoint Manager (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Support for Ubuntu 26\nWindows 11 26H2 support",
+          "hash": "8ff385ca34468982def2e24e992e90fc2ace2661eeaf41c851e10cf05b256419",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Endpoint Manager Mobile (EPMM)",
+          "title": "Endpoint Manager Mobile (EPMM) (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Administration/Platform:\nVPP v2 support\nApple:\nVisibility to device component health for iOS/iPadOS 27\nNew device details reported status for iOS/macOS 27\nAndroid:\nTunnel VPN integration into Mobile@Work client",
+          "hash": "ee14373592aa57ee0d6b2e5118a3fd8a5578e7a60f552cba36f4e05d684ef3b2",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Advanced Mobility Capabilities",
+          "title": "Advanced Mobility Capabilities (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Secure Productivity Apps\nEmail+ for Android: Font type selection gives users more control when composing emails. External sender highlighting helps users identify messages originating outside their organization. Android 17 support and bug fixes\nEmail+ for iOS: Apple platform compatibility updates, including iOS 27 support; Persistent token support to reduce re-enrollment prompts; and a New administrator configuration option for Secure HTML Mode.\nSentry\nSecurity enhancements\nTLS 1.3 support\nMigration to Oracle Linux 9.7\nSupport for Microsoft Hyper-V 2025\nAccess\nSupport for One Ivanti login across MDM and Neurons platform\nMicrosoft Entra External Authentication Methods support to provide customers conditional access for Entra ID within the Ivanti platform.",
+          "hash": "ff118edc4e7635811fcd40be2b2e964238f15048cabe8c7186f2d93357b63a28",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Patch Content Catalog",
+          "title": "Patch Content Catalog (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "New products and major versions are added to the patch content catalog regularly and your input helps shape what's next. Submit and vote on priorities in Aha! to guide our roadmap.",
+          "hash": "0c68e0e1dce866ef98fae5fec11bc360e92f9a27c1a1c44cd3cf6095529d9e2c",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Risk-based Vulnerability Management (RBVM)/Application Security Posture Management (ASPM)",
+          "title": "Risk-based Vulnerability Management (RBVM)/Application Security Posture Management (ASPM) (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "We've strengthened risk data with CVE-level findings from Cortex Xpanse and richer CMDB context from ITSM, so you get fewer false signals and more accurate prioritization. Analysts spend less time on repetitive configuration thanks to bulk column and group selection in Playbook. And SLA management gets sharper with visibility into newly-overdue findings, not just the ones already 30+ days late, so you can catch problems before they escalate.",
+          "hash": "f99be56ac6ba1bcb2b2b0de35f34a8f691448947c307a08781987d2cb87158cf",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Packaging",
+          "title": "Packaging (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "New packaging for Ivanti’s ITSM product and solution family supports your critical journey from core service and asset management to full enterprise service management as well as your evolution from manual service management operations to agentic AI-driven workflows and fully autonomous operations. The previous packaging structure that included standalone products, various bundling options, and solution packages, is now streamlined into two solutions delivered on the Ivanti Neurons Platform:\nIvanti ITSM — Delivers all core IT service and asset management capabilities, plus AI Analyst Assist for ITSM, Asset Discovery, and Discovery from the Ivanti Neurons Platform.\nIvanti ITSM Premium — Extends the portfolio with intelligent automation, Agentic AI for self-service, and support for a range of Enterprise Service Management workflows, including HR, Facilities, and others.\nThese solutions interoperate flawlessly with Ivanti’s Autonomous Endpoint Management solution, providing a clear path to intelligent, autonomous operations built on authoritative data.",
+          "hash": "4e051da757d4cadeec6982bd472b7cad7c4c97a843d372740d201f1e4d593b7e",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Agentic AI",
+          "title": "Agentic AI (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "This release brings the AI Self-Service Agent to general availability, making Agentic AI in ITSM easier to access, more governed, and more measurable.\nKey capabilities:\nWebChat access — Eligible self-service users can interact with Agentic AI through a web-based chat interface in Ivanti ITSM, without requiring Microsoft Teams. The interface supports live agent transfer.\nGoverned incident template selection — The Incident creation agent matches only templates configured under SelfService Templates, giving administrators a controlled template pool for AI-assisted incident creation.\nRicher incident context with AI attribution — For AI-created incidents, the template description is preserved, a timestamped AI-generated conversation summary is appended and the Source is consistently set to Agentic AI.\nClearer service request next steps — After a service request form is selected, users can confirm they're all set, start a new query or transfer to a live agent.\nExpanded service request analytics — New metrics track deeplinks opened, deeplink engagement rate and conversations with no deeplink opened.\nGlobal outcome analytics — A new consolidated metric tracks incidents created plus service request forms opened through AI agent–provided deeplinks.\nSharePoint as an external knowledge source for the Knowledge Base Agent — administrators can connect SharePoint sites to support AI-powered knowledge searches and responses.\nMultilingual Agentic AI conversations — users can interact in their preferred supported language and receive responses in the same language.",
+          "hash": "696aac979447b6990933449cb61f926b9c64bd772f0f129a857c9312aa32508c",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Connect Secure",
+          "title": "Connect Secure (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Ivanti Connect Secure (ICS) 25.1.4.0 advances secure access security, operational resilience, and platform modernization through post-quantum cryptography readiness, enhanced authentication and authorization controls, and expanded cloud-managed security capabilities. New support for large-scale OAuth group-based role mapping, RSA 8.8 migrations, authentication service fallback, TOTP reliability enhancements, extended HTTP/2 support for egress rewriter use cases, and secure-by-default browser protections strengthen security, performance, and availability. Extended cloud-managed controls delivered through Ivanti Neurons for Secure Access also enable organizations and managed service providers to more effectively manage features and services across deployments.\nRelease Notes",
+          "hash": "3658de03de4f3dd739af4c53182926f918b325666a226f5195e8e2a72a5c239f",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Ivanti Secure Access",
+          "title": "Ivanti Secure Access (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Ivanti Secure Access expands centralized security operations with automated license monitoring, IOC-based threat detection through Integrity Monitor, WAF blacklist capabilities to detect or block threats, modular patching, OS-specific ISAC desktop packages, and selective toggling of L3, L4, and L7 features, including Web Access (Rewriter), Secure Application Manager (SAM), and Network-Level VPN Access. These capabilities help organizations and managed service providers reduce risk, respond more rapidly to emerging threats, simplify large-scale gateway operations, and maintain resilient, business-critical access services.\nRelease Notes",
+          "hash": "cecd8254b042f95f1c66abe47ff3ea91e0a121c79b1b1198fada126d3098aa8f",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: ZTA",
+          "title": "ZTA (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Zero Trust Access expands deployment flexibility, scalability, and service continuity for modern Zero Trust environments. New capabilities include server-initiated connections, expanded resource access support, enhanced DNS gateway handling, and offline-access functionality designed to improve availability during controller outages. Together, these updates broaden customer deployment options while improving resiliency and user experience.\nRelease Notes",
+          "hash": "066eb989a50c4466008b493570becd9dea2e5b1d6d2cdd62cf97389b4fead1b2",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Secure Access Client",
+          "title": "Secure Access Client (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "ISAC Desktop:\nIvanti Secure Access Client (ISAC) Desktop enhances endpoint access reliability, operating system readiness, and troubleshooting capabilities across Windows and macOS environments. Day Zero readiness for Windows 11 26H2 and macOS 27 enables customers to upgrade to new operating systems with confidence, while standardized ISAC 25.x versioning with ICS and IPS improves release consistency, interoperability, and lifecycle management. Post-quantum cryptography (PQC) readiness helps organizations prepare for future quantum-based threats, while fallback support for Windows Hello for Business, expanded proxy configuration capacity, and enhanced diagnostic tooling simplify deployment and administration. New Zero Trust Access capabilities including packet capture, simultaneous VPN and ZTA connectivity, DNS gateway enhancements, and offline-access support improve visibility, flexibility, and user experience.\nRelease Notes\nISAC Mobile:\nIvanti Secure Access Client (ISAC) Mobile delivers stronger mobile access security and platform readiness through expanded multi-factor authentication support, post-quantum cryptography enhancements, and operating system compatibility updates. Support for MFA with VPN On Demand and Per-App VPN strengthens authentication for mobile users, while PQC capabilities help safeguard sensitive communications against future cryptographic threats. Day Zero support for iOS 27 ensures ongoing platform compatibility, and new in-app feedback capabilities provide a streamlined channel for end-user input and continuous product improvement.\nISAC Mobile for iOS Release Notes\nISAC Mobile for Android Release Notes",
+          "hash": "092a30d85830b61ccc4a8e3444f4bba68528fe7e5e8130156ef067e736853a02",
+          "windows": "medium"
+        },
+        {
+          "key": "2026 Q4 :: Application Delivery Controller (vADC)",
+          "title": "Application Delivery Controller (vADC) (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Ivanti Application Delivery Controller (vADC) enhances security, certificate lifecycle management, and administrative efficiency across application delivery environments. New capabilities include FIPS support for Services Director, multi-site cluster API enhancements, centralized SSL certificate management, automated Let's Encrypt certificate renewal, and streamlined web application firewall rule updates. Together, these improvements simplify operations while helping organizations maintain secure, modern application delivery infrastructures.\nRelease Notes",
+          "hash": "388624ff66d18e25f35d1290ebdb896f1ec0233135e8bbe69fa7da4f9e560aba",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Policy Secure",
+          "title": "Policy Secure (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Policy Secure & Profiler network access control (NAC) extends support for the IPS 25.x software release to existing ISA6000 and ISA8000 hardware appliances, enabling customers to migrate from 22.x to 25.x and take advantage of updated security, functionality, and ongoing software support while planning their transition to new ISA appliances. This provides a more flexible modernization path that helps organizations streamline upgrades, extend the value of existing infrastructure, and maintain a consistent operational experience across their network access control environment.\nRelease Notes",
+          "hash": "06ba04514cbd551a95ed960f8ff8bb4b8f51a323bc54390257f8f0df2c90399b",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Velocity Platform",
+          "title": "Velocity Platform (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "The Velocity Console can now import a Velocity deployment file (.wldep) to help recover if a full Velocity Console Project is lost.\nEnhanced screen rotation settings offer better control for device orientation.",
+          "hash": "1f03f32006f6bcb5e405e632ed0aaa5be47cd995a950c38ab90221444573a465",
+          "windows": "none"
+        },
+        {
+          "key": "2026 Q4 :: Velocity Forms",
+          "title": "Velocity Forms (2026 Q4)",
+          "date": null,
+          "url": "https://www.ivanti.com/releases/2026/q4",
+          "text": "Store-and-forward capabilities are now available for Forms! Forms can be downloaded to a device for completion even when a network connection isn’t available. Completed Forms can be transmitted once the device reconnects to the network and authenticates to the Ivanti cloud.\nDuplicate an existing Form in the Forms Editor, and you're easily able to get started creating additional Forms for different processes. Say goodbye to creating common data fields over and over again for different Forms.",
+          "hash": "d33b2df642cb8cbd016bfdfbbaf245a7cfd22af3f0f2094f1f9f6094d13c3583",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 1482
+    },
+    {
+      "id": "jumpcloud-release-notes",
+      "vendor": "JumpCloud",
+      "kind": "html-sections",
+      "url": "https://jumpcloud.com/support/release-notes-{year}",
+      "mdChars": 6000,
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://jumpcloud.com/support/release-notes-2026",
+        "headings": 82
+      },
+      "counts": {
+        "total": 12,
+        "new": 5,
+        "changed": 0,
+        "removed": 5,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "November 23rd, 2026",
+          "title": "November 23rd, 2026",
+          "date": "2026-11-23",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-23rd-2026",
+          "text": "Enhancement: App Catalog Updates\nFeature: Software Management\nWe've added the following apps to the JumpCloud App Catalog since November 9, 2026.\nmacOS\nDeepL\nElevate24\nFathom\nLogi Tune\nLucidLink\nMattermost\nUTM\nWacom Tablet\nYubico Authenticator\nZen Browser\nWindows\n.NET Desktop Runtime 9\nEverything\nexacqVision Client\nFoxit PDF Editor\nGCompris Educational Software\nLucidLink\nMattermost\nWacom Tablet\nYubico Authenticator\nSee JumpCloud App Catalog Applications for macOS and JumpCloud App Catalog Applications for Windows to learn more.",
+          "hash": "60aece38cee43781b643094747567398b7fa1b6151f55ba1dacc1c35dd8ccf63",
+          "windows": "medium"
+        },
+        {
+          "key": "November 20th, 2026",
+          "title": "November 20th, 2026",
+          "date": "2026-11-20",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-20th-2026",
+          "text": "Enhancement: Separate Enforcement Settings for Major and Minor macOS Updates\nFeature: Patch Management\nThe declarative device management (DDM) policy for Automatic macOS Updates now lets you configure enforcement for major OS upgrades and minor OS updates separately.\nIndependent enforcement: Enable or disable automatic enforcement separately for major OS upgrades and minor OS updates.\nSeparate grace periods and enforcement times: Set a grace period and local enforcement time for each update type.\nFlexible rollout: Keep enforcing minor OS updates while you delay automatic enforcement of a major OS upgrade.\nIf automatic enforcement was enabled in an existing policy, both update types will be enforced using that policy's existing grace period and enforcement time. If automatic enforcement was disabled, both options will be disabled.\nSee Create a DDM-Based macOS Patch Policy to learn more.",
+          "hash": "252d7b66be8385bb38cb894d9831ed4581ffb78c779e803a6e5ce20f3805b2ef",
+          "windows": "none"
+        },
+        {
+          "key": "November 19th, 2026",
+          "title": "November 19th, 2026",
+          "date": "2026-11-19",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-19th-2026",
+          "text": "New: Apple Restrictions Policy for macOS and iOS/iPadOS Devices\nFeature: Policy Management\nStreamline Apple device management by configuring restrictions for macOS or iOS/iPadOS through a single, unified policy. You can now effortlessly customize controls across system settings, privacy and security, biometrics, iCloud, and Apple Intelligence & Siri, conveniently from one central place.\nConsolidated policy: Manage restrictions in one Restrictions policy under Device Management > Policy Management.\nGranular controls: Expands coverage across system configuration, privacy, biometrics, iCloud, Apple Intelligence & Siri, and more.\nMDM requirement: Requires Apple MDM enrollment. Availability depends on OS version, enrollment type, and supervision.\nAvoid conflicts: Do not manage the same restriction across multiple policies to prevent unexpected behavior.\nSee Create a Mac Restrictions Policy and Create an iOS/iPadOS Restrictions Policy to learn more.",
+          "hash": "3b6724caa0c065c3b45723ee2bd99dbc3abf6c620a4beb01fff56dc9ae9f69bf",
+          "windows": "none"
+        },
+        {
+          "key": "November 16th, 2026",
+          "title": "November 16th, 2026",
+          "date": "2026-11-16",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-16th-2026",
+          "text": "Enhancement: Notification Channels, Service Accounts, and Connectors tabs in Settings\nFeature: Admin Portal\nThe Notification Channels, Service Accounts, and Connectors tabs in Settings have a refreshed look with minor copy updates. Your settings work exactly as before.\nSee Settings in the Admin Portal to learn more.",
+          "hash": "5caa28518ef8f08b96988a9dfb851b515d4102686362df603f11803b8b46a7ce",
+          "windows": "none"
+        },
+        {
+          "key": "November 11th, 2026",
+          "title": "November 11th, 2026",
+          "date": "2026-11-11",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-11th-2026",
+          "text": "Enhancement: App Catalog Updates\nFeature: Software Management\nWe've added the following apps to the JumpCloud App Catalog since October 7, 2026.\nmacOS\nAffinity\nCleanShot X\nClip2Net\nClockify\nGhostty\nGitKraken\nIINA\nKeka\nKeybase\nLens\nMaccy\nMozilla SeaMonkey\nNitro PDF Pro\nOpenWhispr\npgAdmin\nRancher Desktop\nRectangle\nRingCentral\nSizeUp\nSplashtopStreamer\nTeamViewer\nTigerVNC\nUniFi Endpoint\nVysor\nWispr Flow\nZoom Rooms\nWindows\n.NET Desktop Runtime 8\nAffinity\nAltova XMLSpy\nASP.NET Core Runtime 9\nAutoIt\nBandicam\nBandicut\nBeyond Compare\nBIMvision\nBitvise SSH Client\nBloomberg Terminal\nBlueGriffon\nChatGPT (Unified)\nClip2Net\nClockify\nKeybase\nLens\nMozilla SeaMonkey\nPDFsam Basic\nTeamViewer\nTigerVNC\nTightVNC\nWireGuard\nZoom Rooms\nSee JumpCloud App Catalog Applications for macOS and JumpCloud App Catalog Applications for Windows to learn more.",
+          "hash": "24a2fd68f8f26b118b1eee08a0ab174a06f9b66869c078cfc614f7e541895121",
+          "windows": "medium"
+        }
+      ],
+      "changed": [],
+      "ms": 1445
+    },
+    {
+      "id": "manageengine-endpoint-central",
+      "vendor": "ManageEngine",
+      "kind": "csv",
+      "url": "https://www.manageengine.com/sites/meweb/images/ems/readme/largenl_readme.csv",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.manageengine.com/sites/meweb/images/ems/readme/largenl_readme.csv",
+        "rows": 4699,
+        "kept": 400
+      },
+      "counts": {
+        "total": 399,
+        "new": 11,
+        "changed": 0,
+        "removed": 11,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "11.5.2627.72|685e2b20399b",
+          "title": "11.5.2627.72 · BugFixes · ALL",
+          "date": "2026-11-19",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue that prevented Distribution Servers from completing replication with the Central Server due to TLS failures and HTTP 401 Unauthorized responses.\nType: BugFixes; Products: ALL",
+          "hash": "dfaae272a715918961a35ac12fab1d8089695efc0e8366cdb2207159fe4b0939",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.71|41a93cf0ed26",
+          "title": "11.5.2627.71 · Enhancements · All",
+          "date": "2026-11-19",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Enhanced Active Directory authentication during login for domains configured with a custom LDAPS port.\nType: Enhancements; Products: All",
+          "hash": "df8511ca065ef3571b50b1b9fe1f383c15ac2ccae18d8dc28c9f532ceb0c8b4b",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.70|43b7f653bfaa",
+          "title": "11.5.2627.70 · BugFixes · ALL",
+          "date": "2026-11-18",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Applied the emergency security fixes released by NGINX to address the vulnerabilities identified as applicable to the product.\nType: BugFixes; Products: ALL",
+          "hash": "3b87357ab4d968f8175995c0b7da947b5dd30f9dec09ba95c933380c75ce24e9",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|1e3384215463",
+          "title": "11.5.2627.69 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue affecting the accuracy of user logon history mapping.\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "f9320990990dca02c4004c7edfa3c94ca642a05092e0b90b1a96b9ab2ec09628",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|e1017e3a6bc0",
+          "title": "11.5.2627.69 · BugFixes · ALL",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Tomcat has been upgraded from 9.0.122 to 9.0.123.\nType: BugFixes; Products: ALL",
+          "hash": "bce5e9984f72b208ebced021d26fd57379b60170ae181d2a54d0e51aa156ae17",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|2177e7a3ebbb",
+          "title": "11.5.2627.69 · BugFixes · DC:ACP:SS:MSP",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where applications were not elevated when their policy matching depended on environment variable-based folder path rules.\nType: BugFixes; Products: DC:ACP:SS:MSP",
+          "hash": "306398b8edd6a7f13ff9e43bcf85ec3ed81217d3a3636dbe915883c890686fb0",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|428d30a9ad49",
+          "title": "11.5.2627.69 · BugFixes · DC:MSP:SS",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed Android device enrollment issues occurring with QR Code enrollment using the default QR Manual template in MDM.\nType: BugFixes; Products: DC:MSP:SS",
+          "hash": "b350403f173ba291f354a56286ca98f694de3af25a21bdb38b36cb1b162c3d84",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|1d22881b0b83",
+          "title": "11.5.2627.69 · BugFixes · DC:MSP:SS",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed recovery key generation issues for Android devices in MDM.\nType: BugFixes; Products: DC:MSP:SS",
+          "hash": "310f0bf322bb4c0388c60662d588335bcecfa5862bafe0819e0c46c42a2135f1",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.69|c0b75b7deb00",
+          "title": "11.5.2627.69 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where each modification of a Quarantine Policy with email notifications enabled caused duplicate alert emails to be sent.\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "c095aae2e436cc8a41afdf0ed1e0a5fea723e78be5dfdfe949437c54338b16b0",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.68|2714157640fb",
+          "title": "11.5.2627.68 · Enhancements · DC:MSP:BSP",
+          "date": "2026-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced the Allow Intranet Sites option in Web Filter.\nType: Enhancements; Products: DC:MSP:BSP",
+          "hash": "511c053212d8611f247958ef409dcb6487dca3dac81c1751d223cf4edb25cec7",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.67|951d120b5b3a",
+          "title": "11.5.2627.67 · Enhancements · DC:SS",
+          "date": "2026-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The Summary Server now notifies administrators when a new service pack is available for download.\nType: Enhancements; Products: DC:SS",
+          "hash": "3359a9738b10f87b9e5c6a10a99c7cf06abb6fde9ec7d96af8a76e8f53178cee",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 1578
+    }
+  ]
+}

@@ -2,12 +2,30 @@
  "id": "intune-blog",
  "vendor": "Microsoft Intune",
  "kind": "rss",
- "fetchedAt": "2026-11-16T04:30:07.695Z",
+ "fetchedAt": "2026-12-01T03:22:45.912Z",
  "meta": {
   "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftIntuneBlog",
   "entries": 20
  },
  "items": [
+  {
+   "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/intune-s-journey-to-faster-device-management/ba-p/4574234",
+   "title": "Intune’s journey to faster device management",
+   "date": "2026-11-18",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/intune-s-journey-to-faster-device-management/ba-p/4574234",
+   "text": "A new employee’s first morning should be about getting started, not waiting for their laptop to complete management tasks. Every day after that, apps and policy changes should reach the device with fewer unnecessary delays. IT needs timely information coming back to see what completed and where to focus next.\nResponsiveness has two parts: how quickly a change reaches the device and how quickly the result becomes visible in Microsoft Intune. Recent improvements address both, from initial provisioning to everyday management and troubleshooting.\nReduce the wait during device setup\nNewly enrolled devices check in more frequently to pick up configuration, and compliance policies, along with other assignments before settling into their normal cadence.\nBefore, finishing enrollment could still leave a device waiting for dynamic group membership processing before the right apps and policies became available. With enrollment time grouping, Intune can establish that targeting during enrollment, helping newly enrolled devices receive their assigned apps and policies sooner. By removing that intermediate wait, newly enrolled devices can get to work quickly on Windows, Apple and Android platforms.\nBut responsiveness continues beyond the initial device provisioning. Previously, reaching the desktop could leave remaining assignments waiting for another routine check. Now, completing the Enrollment Status Page or Windows Autopilot device preparation prompts an immediate check for remaining r…",
+   "hash": "0d27032439668c99c8029fc72a3f0b1219b9f04925ebd818b9ca6329d17eaf14",
+   "windows": "medium"
+  },
+  {
+   "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-at-microsoft-ignite/ba-p/4570003",
+   "title": "What’s new in Microsoft Intune at Microsoft Ignite",
+   "date": "2026-11-18",
+   "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-at-microsoft-ignite/ba-p/4570003",
+   "text": "The IT teams today are under pressure. As employees adopt AI tools and build their own agents to elevate productivity, IT must secure and govern where AI runs, what it can access, and what it can do. At the same time, AI-driven vulnerabilities expose security gaps at a rate that could outpace the best Security and IT teams. The challenge is no longer just enabling AI safely; it’s closing those gaps across a growing digital estate fast enough to stay ahead.\nThis week at Microsoft Ignite, we are unveiling new Microsoft Intune capabilities to help IT meet those challenges head-on. From securing the environments where AI runs to reducing exposure across the digital estate, these capabilities give administrators new ways to simplify management while protecting company data.\nGovern agent access and set execution boundaries\nAI is changing the physics of cybersecurity: agents are becoming a new class of insider threat actor. Attacks are becoming autonomous, and existing security gaps are amplified at machine speed. For IT, that means turning AI governance goals into practical controls for agent access, execution environments, and company resources.\nSecuring AI starts with visibility into the agents running in your environment, including those IT hasn’t approved. Microsoft Agent 365 brings together detection capabilities from Microsoft Defender, Microsoft Entra, and Intune to help identify those agents. With Intune's new software compliance policy, available in public preview, IT can…",
+   "hash": "3306ec0bc7267ea3bb109f2b9bd09468bfee3b1ff97118f9027722a554f6ac20",
+   "windows": "medium"
+  },
   {
    "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-october/ba-p/4537396",
    "title": "What’s new in Microsoft Intune – October",
@@ -168,24 +186,6 @@
    "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-new-in-microsoft-intune-january-2026/ba-p/4476487",
    "text": "When trees lose their leaves, you see the structure beneath. The branches you couldn’t see. The shape that was always there.\nJanuary is like that for IT admins. You get a fresh view of your endpoint management landscape, such as where elevation can get sharper, where application deployment process can be improved, and where admin tasks could be made more efficient.\nThe same is true for Intune. January isn’t just about celebrating what we’ve accomplished in the past year, but it’s also about looking forward to what new challenges we will face and new ways we can help IT admins be more productive. In this blog post, I’ll highlight the recent capabilities that I’m personally excited about.\nAccelerate deployment with PowerShell script installers for Win32 apps\nToday, many organizations customize app deployments outside Intune using PowerShell scripts to handle prerequisite checks, post-install steps, dependencies, and registry updates. Previously, each time the script changed, the entire app binary needed to be repackaged and re-uploaded. That friction often can add hours to deployment cycles and kept critical work outside the admin center.\nThis month, that changes that. When creating a Win32 app in Intune, admins can now upload a PowerShell script that acts as the app installer, rather than specifying a command line. The script runs natively. Intune packages it with app content and runs it in the same context as the installer. Installation results show in the admin center as 's…",
    "hash": "47fc73efe970bd52b93310789586f0f6aa146f6676b4e3c3836eaae69f3a023d",
-   "windows": "medium"
-  },
-  {
-   "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/admin-tasks-in-microsoft-intune-centralized-control-today-ai/ba-p/4489448",
-   "title": "Admin tasks in Microsoft Intune: Centralized control today, AI-ready for tomorrow",
-   "date": "2026-02-03",
-   "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/admin-tasks-in-microsoft-intune-centralized-control-today-ai/ba-p/4489448",
-   "text": "IT admins make daily, quiet decisions that determine whether an organization stays secure, compliant, and productive. They review privilege requests, security remediation actions, and high-impact configuration changes across multiple consoles. Given the growing breadth of their daily responsibilities, scattered decision points could lead to slower response times, increased risks, and make audit readiness harder to maintain.\nMicrosoft Intune already consolidates endpoint management into one place. And now with the general availability (GA) of admin tasks it aggregates high-impact approvals and remediation workflows, into a single, prioritized queue, giving admins a unified view of what needs action right now. Introduced at Microsoft Ignite, admin tasks brings together three essential decision points: Endpoint Privilege Management (EPM) elevation requests, Microsoft Defender for Endpoint (MDE) security tasks, and Multi Admin Approval (MAA) requests. And now, admin tasks also incorporates actions from the Device Offboarding Agent (part of Microsoft Security Copilot), currently in public preview, extending centralized decision-making to device lifecycle cleanup.\nAs organizations adopt Zero Trust principles and prepare for AI-assisted operations, IT teams need more automation without sacrificing oversight. As Intune expands automated and AI-assisted capabilities, admin tasks adds an oversight layer that helps ensure AI-driven recommendations remain under administrator control. Ov…",
-   "hash": "e592a036dcf39231f15be597162ff9dc4fd4dcaa2ed33541f15047dfbe1f3220",
-   "windows": "medium"
-  },
-  {
-   "key": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-in-store-for-intune-at-microsoft-technical-takeoff-2026/ba-p/4489457",
-   "title": "What's in store for Intune at Microsoft Technical Takeoff 2026",
-   "date": "2026-02-02",
-   "url": "https://techcommunity.microsoft.com/t5/microsoft-intune-blog/what-s-in-store-for-intune-at-microsoft-technical-takeoff-2026/ba-p/4489457",
-   "text": "It’s almost time for Microsoft Technical Takeoff, our month‑long digital skilling event designed to help IT admins and technical decision-makers go deeper with Windows, Microsoft Intune, and Windows 365. Every Monday in March, you’ll get fresh technical content, hands‑on guidance, and direct engagement with the engineering teams who build the products you use every day.\nThis year’s event brings together technical deep dives, Ask Microsoft Anything (AMA) sessions, and feedback‑gathering sessions—all streamed live on the Microsoft Tech Community. Expect deep, scenario‑driven guidance spanning security, automation, cloud management, and cross‑platform device administration. You’ll also be able to engage directly with the product engineering teams with live Q&A during the sessions.\nStart your Technical Takeoff experience right\nAs you explore the full agenda, make sure you tune in to our annual kickoff panel, Let’s Talk Windows & Intune, Monday, March 2 at 7:00 AM PT. Engineering leaders Sangeetha Visweswaran, John Cable, and Bhavya Chopra will share what they’re learning from IT admins around the world, as well as what’s shaping the future of device management, security, and cloud‑powered productivity.\nExplore Intune sessions at Technical Takeoff\nYou can bookmark and watch the full event at https://aka.ms/TechnicalTakeoff. All the sessions are also listed day-by-day below. From each session page, you can:\n“Add to Calendar” to save the date.\nClick “Attend” to hold your spot and r…",
-   "hash": "398a6620a419bb7d03d03ef46ee430ac52c8c8b152efe971ae1c7417479dad05",
    "windows": "medium"
   }
  ]

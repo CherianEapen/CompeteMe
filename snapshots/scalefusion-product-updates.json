@@ -2,12 +2,21 @@
  "id": "scalefusion-product-updates",
  "vendor": "Scalefusion",
  "kind": "rss",
- "fetchedAt": "2026-11-16T04:30:09.411Z",
+ "fetchedAt": "2026-12-01T03:22:48.410Z",
  "meta": {
   "url": "https://blog.scalefusion.com/category/product-updates/feed/",
   "entries": 10
  },
  "items": [
+  {
+   "key": "https://blog.scalefusion.com/?p=44212",
+   "title": "Introducing Scalefusion OneIdP Cloud RADIUS for corporate Wi-Fi and VPN authentication.",
+   "date": "2026-11-30",
+   "url": "https://blog.scalefusion.com/introducing-scalefusion-oneidp-cloud-radius/",
+   "text": "Network authentication has a fundamental identity problem. Knowing the right password or presenting a valid certificate is not the same as knowing who or what should be allowed to connect.\nShared Wi-Fi credentials make this obvious. Everyone with the password gets the same access, regardless of whether they’re an employee, a contractor, or someone who left the organization months ago.\nVPN authentication can create a similar problem when credentials are managed separately from the identities you already maintain. That is another set of credentials to keep up to date.\nMoving away from shared passwords solves one problem. But even when networks use individual credentials or certificates, another question remains: does the credential still belong to a user or device that should be allowed to connect?\nThat is why we’re introducing Scalefusion OneIdP Cloud RADIUS.\nRADIUS is the service your Wi-Fi access points and VPN gateways ask to authenticate a connection. Traditionally, teams have had to run and maintain their own RADIUS infrastructure. OneIdP provides a hosted alternative, using the identities and groups you already manage to make network authentication decisions.\nWhy network authentication belongs in identity management\nNetwork access is another part of the enterprise access landscape. Yet Wi-Fi and VPN authentication often operate separately from the identity and device management systems that govern workforce access.\nFor IT teams, this creates a gap between managing who h…",
+   "hash": "811b50e1c8935ae29c110ddc6206568e7a9084cd8d24c94e468f75652b3aa569",
+   "windows": "none"
+  },
   {
    "key": "https://blog.scalefusion.com/?p=42227",
    "title": "Introducing Veltar Vulnerability Management: From vulnerability detection to remediation",
@@ -87,15 +96,6 @@
    "url": "https://blog.scalefusion.com/introducing-extended-access-policies-and-new-updates-to-oneidp/",
    "text": "With OneIdP, our vision has always been simple: to make identity the backbone of unified management. Over the last few months, we’ve expanded its capabilities to close gaps, simplify admin workflows, and bring identity, devices, and apps even closer together. The latest updates build on this foundation, introducing enhancements that are not just new features, but answers to the real challenges IT teams face every day.\nIntroducing Extended Access Policies (XAP)\nTraditional SSO stops at identity: if the credentials check out, access is granted. Extended Access Policies change that equation. Every login is evaluated not only by who the user is but also by how, where, and from what environment the access attempt originates. Compliance signals from the device, its location, reported IP, and application posture are all verified in real time. This authentication adapts to context, closes blind spots, and ensures access is both seamless and uncompromisingly secure.\nThat’s why we are excited to announce Extended Access Policies (XAP) with OneIdP.\nThis release strengthens the convergence of identity and compliance.\nWith Extended Access Policies, IT teams can now enforce access conditions not just by user credentials, but also by:\nDevice compliance signals from Veltar\nDevice location\nReported IP address\nInstallation status of required applications\nAs we strengthened controls with XAP, we also saw an opportunity on the other side of the spectrum, where trust is already assured. Managed…",
    "hash": "a2e0cb5731a490d4f45bdef6a698a098d1a61e41238a835875b67c004be8d412",
-   "windows": "none"
-  },
-  {
-   "key": "https://blog.scalefusion.com/?p=30269",
-   "title": "Day zero support for Apple: Scalefusion is ready for iOS 26, iPadOS 26 & macOS 26",
-   "date": "2025-09-15",
-   "url": "https://blog.scalefusion.com/day-zero-support-for-ios26-ipados26-macos26/",
-   "text": "With iOS 26, iPadOS 26, and macOS 26, Apple delivers updates that redefine how organizations manage devices, protect data, and empower users. From enhanced restrictions to updates in OS patching and compliance, these releases mark another step forward in Apple’s enterprise ecosystem.\nAt Scalefusion, we’ve worked to ensure your devices are ready from day zero. Our latest updates equip IT teams to manage these changes seamlessly, minimizing disruption, strengthening compliance, and keeping your Apple fleet optimized from the moment the new OS goes live.\nScalefusion applications\nAll Scalefusion applications have been tested extensively on iOS 26, iPadOS 26, and macOS 26. Updates have been applied to guarantee smooth functionality, ensuring enterprises experience uninterrupted device and policy management.\nNew restrictions\nmacOS 26\nYou can now configure:\nAllow call recording – Decide whether call recording is enabled.\nAllow live voicemail – Manage access to live voicemail.\nAllow Safari history clearing – Manage whether browsing history can be cleared.\nAllow Safari private browsing – Restrict or allow private browsing in Safari.\niOS/iPadOS 26\nAdditional restrictions include:\nApp exception list for camera use – Specify apps exempt from the “Allow camera” restriction.\nAllow live voicemail – Manage use of live voicemail.\nAllow Safari history clearing – Decide whether users can clear Safari history.\nAllow Safari private browsing – Configure access to Safari’s private browsing.\nDenied…",
-   "hash": "1c21bd8d3746d79b62695b9699a1ba487d4a1242f88e2b2b0f976e99c6257503",
    "windows": "none"
   }
  ]

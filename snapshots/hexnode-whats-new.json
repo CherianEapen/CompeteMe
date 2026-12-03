@@ -2,12 +2,39 @@
  "id": "hexnode-whats-new",
  "vendor": "Hexnode",
  "kind": "next-data",
- "fetchedAt": "2026-11-16T04:30:07.374Z",
+ "fetchedAt": "2026-12-01T03:22:45.061Z",
  "meta": {
   "url": "https://www.hexnode.com/whats-new/",
-  "found": 25
+  "found": 28
  },
  "items": [
+  {
+   "key": "Deployment Rings|2026-11-06",
+   "title": "Deployment Rings",
+   "date": "2026-11-06",
+   "url": "https://www.hexnode.com/forums/topic/introducing-deployment-rings-for-automations/",
+   "text": "Automates phased device rollouts using gate-controlled stages and success criteria to catch issues before a company-wide release.\nBadge: New Feature",
+   "hash": "0936a27a84735a907abae27bf447ef454c46f974f0be58daccffa5d3c21d6ca3",
+   "windows": "none"
+  },
+  {
+   "key": "Genie AI Discovery|2026-10-30",
+   "title": "Genie AI Discovery",
+   "date": "2026-10-30",
+   "url": "https://www.hexnode.com/forums/topic/macos-migration-with-genie-ai-discovery/",
+   "text": "An AI setup assistant that automates migrating Mac fleets from third-party MDMs with built-in zero-wipe data protections.\nBadge: New Feature\nPlatforms: macOS",
+   "hash": "0401a203128c8e7b3b676e79af084d4d870f7abd590d64e153a8980c74e6eeaf",
+   "windows": "none"
+  },
+  {
+   "key": "Assets Management|2026-10-13",
+   "title": "Assets Management",
+   "date": "2026-10-13",
+   "url": "https://www.hexnode.com/forums/topic/asset-management/",
+   "text": "A centralized IT inventory system to track hardware lifecycles, manage equipment checkouts, and conduct QR-based audits.\nBadge: New Feature",
+   "hash": "c41440e177e4afadf20ba44890e0ba175049c59d453547a5d8a4a5f7eeac85d8",
+   "windows": "none"
+  },
   {
    "key": "Linux Patch Management|2026-10-05",
    "title": "Linux Patch Management",

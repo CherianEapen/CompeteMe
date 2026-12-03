@@ -2,12 +2,129 @@
  "id": "iru-updates",
  "vendor": "Iru",
  "kind": "rss",
- "fetchedAt": "2026-11-16T04:30:07.138Z",
+ "fetchedAt": "2026-12-01T03:22:45.571Z",
  "meta": {
   "url": "https://www.iru.com/updates/rss.xml",
   "entries": 50
  },
  "items": [
+  {
+   "key": "https://www.iru.com/updates/2026/11/30/300-sso-app-templates",
+   "title": "Iru Workforce Identity Supports More Than 300 Application Templates",
+   "date": "2026-11-30",
+   "url": "https://www.iru.com/updates/2026/11/30/300-sso-app-templates",
+   "text": "Single Sign-On (SSO) pre-configuration templates are now available for 303 commonly used web applications, including Slack, Zoom, Google Workspace, Salesforce, AWS, and more! The templates guide Identity administrators through the steps needed to set up SAML or OIDC single sign-on and can also assist with SCIM user provisioning configuration. Iru is continuously adding new templates upon request, so stay tuned for more.",
+   "hash": "2c278884eb375d569b90ad44e3474027a2ee76b4ec02ea35af2bdfc31254fb7a",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+   "title": "What's New in Iru | AI Governance and Essential Eight",
+   "date": "2026-11-27",
+   "url": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+   "text": "Highlights we cover this week in What's New in Iru:",
+   "hash": "503c16df8734716a99bd825d3c32c00d3f7dbd99918b287b80fb68c07ec9145a",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/20/whats-new-in-iru",
+   "title": "What's New in Iru | November 20th",
+   "date": "2026-11-20",
+   "url": "https://www.iru.com/updates/2026/11/20/whats-new-in-iru",
+   "text": "Highlights we cover this week in What's New in Iru:",
+   "hash": "9148ef5bc2ba454147625266ed3ad49a79a9e2128a95d4f89f12bdb95a3c0aa9",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/19/inbound-scim-google-workspace-group-sync/",
+   "title": "Inbound SCIM, Google Workspace Group Sync, and More",
+   "date": "2026-11-19",
+   "url": "https://www.iru.com/updates/2026/11/19/inbound-scim-google-workspace-group-sync/",
+   "text": "Workforce Identity now takes users and groups from any identity provider (IdP) that supports System for Cross-domain Identity Management (SCIM) 2.0 and syncs groups from Google Workspace. Log entries are more informative, and managing authentication policies is easier, too.",
+   "hash": "cff52aef19deffc9153f281ee4d717176803af381e916fb9498d9966ee7dcbcc",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/windows-auto-apps",
+   "title": "New Windows Auto Apps",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/windows-auto-apps",
+   "text": "New Windows Auto Apps have been added to the catalog and are now available for all Iru Endpoint customers.",
+   "hash": "2e830a941baa0643044d4b6ba75d39c65731438b6acd7bc6a0419846372c3bae",
+   "windows": "high"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-antigravity-ide",
+   "title": "New macOS Auto App: Antigravity IDE",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-antigravity-ide",
+   "text": "A new Auto App, Antigravity IDE, has been added to the catalog and is now available for all customers.",
+   "hash": "65e7d6b263bbd4bcbe11f5bbb24b37b4aabd85d3203815e7f48a08b0b2a82d00",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-balenaetcher",
+   "title": "New macOS Auto App: balenaEtcher",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-balenaetcher",
+   "text": "A new Auto App, balenaEtcher, has been added to the catalog and is now available for all customers.",
+   "hash": "cb2e811202c9f26463c42aa677c428c5e5063f2f9934b4aadef65254f97c33bc",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-cinema-4d-2026",
+   "title": "New macOS Auto App: Cinema 4D 2026",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-cinema-4d-2026",
+   "text": "A new Auto App, Cinema 4D 2026, has been added to the catalog and is now available for all customers.",
+   "hash": "4539148564a6ddb2c7abf345950880a41e48f374e1279a842e2ed6d54ea13cfe",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-kiro",
+   "title": "New macOS Auto App: Kiro",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-kiro",
+   "text": "A new Auto App, Kiro, has been added to the catalog and is now available for all customers.",
+   "hash": "5c9c68dd5ad5e28870873be65599459f814abe4684a970f1ac5be26227253690",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-parsec",
+   "title": "New macOS Auto App: Parsec",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-parsec",
+   "text": "A new Auto App, Parsec, has been added to the catalog and is now available for all customers.",
+   "hash": "ec314f98419598bf3386c51e4086188c366907c35c4deacbc34e0a1feb39c8e7",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-setapp",
+   "title": "New macOS Auto App: Setapp",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-setapp",
+   "text": "A new Auto App, Setapp, has been added to the catalog and is now available for all customers.",
+   "hash": "72646da3360b016965d4c9799eee657b81461aaa41329df25c64f5fe0b07c271",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/18/macos-auto-app-superwhisper",
+   "title": "New macOS Auto App: Superwhisper",
+   "date": "2026-11-18",
+   "url": "https://www.iru.com/updates/2026/11/18/macos-auto-app-superwhisper",
+   "text": "A new Auto App, Superwhisper, has been added to the catalog and is now available for all customers.",
+   "hash": "45cbe79d20a9ea1f63dd48b7766934e413e5ee197f300c6f18d36d2148f459fa",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/17/iru-agent-for-mac-release-5.2.9-5403",
+   "title": "Iru Agent for Mac Release 5.2.9 (5403)",
+   "date": "2026-11-17",
+   "url": "https://www.iru.com/updates/2026/11/17/iru-agent-for-mac-release-5.2.9-5403",
+   "text": "We’ve released Iru Agent for Mac 5.2.9 (5403). This update will roll out to all tenants over the coming days.",
+   "hash": "12ce4472c890e658bfecab219f6e6b905ccf2a93cb846c611e00148743ebabf3",
+   "windows": "none"
+  },
   {
    "key": "https://www.iru.com/updates/2026/11/13/managed-os-for-tvos",
    "title": "Managed OS for tvOS",
@@ -18,19 +135,28 @@
    "windows": "none"
   },
   {
-   "key": "https://www.iru.com/updates/2026/11/11/deploy-apple-declarations-with-custom-declarations",
+   "key": "https://www.iru.com/updates/2026/11/13/whats-new-in-iru",
+   "title": "What’s New in Iru | November 13th",
+   "date": "2026-11-13",
+   "url": "https://www.iru.com/updates/2026/11/13/whats-new-in-iru",
+   "text": "Highlights we cover this week in What's New in Iru:",
+   "hash": "35666f7625903c8bc2e5f31db1f9628a310df88c0dd295df95d5eb870ce5f344",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/11/12/deploy-apple-declarations-with-custom-declarations",
    "title": "Deploy Apple declarations with Custom Declarations",
    "date": "2026-11-12",
-   "url": "https://www.iru.com/updates/2026/11/11/deploy-apple-declarations-with-custom-declarations",
+   "url": "https://www.iru.com/updates/2026/11/12/deploy-apple-declarations-with-custom-declarations",
    "text": "Use Apple declarative device management (DDM) configurations right away, even before there’s a dedicated Library Item for them. Paste or upload your declaration JSON in the new Custom Declarations Library Item, and Iru checks each declaration against Apple’s schemas as you type, flagging issues on the exact line. If a built-in Library Item already covers what you’re configuring, Iru points you to it. Once the item is assigned, you see the status of every declaration on every device, with Apple’s error text when one fails. Available for macOS, iOS, iPadOS, tvOS, and visionOS.",
    "hash": "ea6a886c42dc05ae7a2858d140f0b0f2b2c91ea95a4825b367dee7700f7630d5",
    "windows": "none"
   },
   {
-   "key": "https://www.iru.com/updates/windows-endpoint-agent-1-26-15",
+   "key": "https://www.iru.com/updates/2026/11/11/windows-endpoint-agent-1-26-15",
    "title": "Iru Agent for Windows Endpoint Agent 1.26.15",
    "date": "2026-11-11",
-   "url": "https://www.iru.com/updates/windows-endpoint-agent-1-26-15",
+   "url": "https://www.iru.com/updates/2026/11/11/windows-endpoint-agent-1-26-15",
    "text": "We've released Iru Agent for Windows Endpoint Agent 1.26.15",
    "hash": "e6ac67060850f27bc4f376fe47fc48c45429d180a9206dcb5efdaabf68e461a7",
    "windows": "high"
@@ -330,132 +456,6 @@
    "url": "https://www.iru.com/updates/2026/10/09/whats-new-in-iru",
    "text": "Highlights we cover this week in What's New in Iru:",
    "hash": "ac0976741808e0ad92034eeeffdef2fde9ae7b63b8ebce78205724f02ef49ca2",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/08/process-items-after-liftoff",
-   "title": "Process items after Liftoff",
-   "date": "2026-10-08",
-   "url": "https://www.iru.com/updates/2026/10/08/process-items-after-liftoff",
-   "text": "Custom App, Custom Printer, and Custom Script Library Items for Mac now provide an option for whether they should be processed during or after Liftoff.",
-   "hash": "0492a30790ba82d331d9b3fb92855fb18ffff6eaf3745c8f6aabc819db01aaa8",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/07/iru-agent-for-mac-release-5.2.4-5399",
-   "title": "Iru Agent for Mac Release 5.2.4 (5399)",
-   "date": "2026-10-07",
-   "url": "https://www.iru.com/updates/2026/10/07/iru-agent-for-mac-release-5.2.4-5399",
-   "text": "We’ve released Iru Agent for Mac 5.2.4 (5399).",
-   "hash": "814250fed2a56c1026bc1c710efea24eec4b1a8ef0972caa7cc3ad8bca315329",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/07/iru-agent-for-mac-release-5.2.3-5398",
-   "title": "Iru Agent for Mac Release 5.2.3 (5398)",
-   "date": "2026-10-07",
-   "url": "https://www.iru.com/updates/2026/10/07/iru-agent-for-mac-release-5.2.3-5398",
-   "text": "We’ve released Iru Agent for Mac 5.2.3 (5398).",
-   "hash": "2ff8c90a049edb2301e9287f640de79113747ce7fb3d0778fdb3889128b6f657",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/02/whats-new-in-iru",
-   "title": "What's New in Iru | October 2nd",
-   "date": "2026-10-02",
-   "url": "https://www.iru.com/updates/2026/10/02/whats-new-in-iru",
-   "text": "Highlights we cover in this week in What's New in Iru:",
-   "hash": "88852db37e7a1bc9d0cfafa320241bcedffac4e4c7648b7c7efd663a405ce0b6",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/02/iru-agent-for-windows-release-1.23.7",
-   "title": "Iru Agent for Windows Release 1.23.7",
-   "date": "2026-10-02",
-   "url": "https://www.iru.com/updates/2026/10/02/iru-agent-for-windows-release-1.23.7",
-   "text": "We've released Iru Agent for Windows 1.23.7. This release includes miscellaneous bug fixes and performance improvements.",
-   "hash": "d7099dfcea5488854c8b656529d4d7c8b73e1c9684831c5abd54f8407fac3e69",
-   "windows": "high"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/02/iru-now-supports-windows-11-26h2",
-   "title": "Iru now supports Windows 11 26H2",
-   "date": "2026-10-02",
-   "url": "https://www.iru.com/updates/2026/10/02/iru-now-supports-windows-11-26h2",
-   "text": "Windows 11 26H2 is here, and Iru is ready for it. Devices running 26H2 can now be enrolled in Iru, so your team can onboard new hardware and upgraded fleets without waiting or building workarounds.\nWe've also added a new Managed OS Library Item for Windows 11 26H2, which lets IT teams set 26H2 as the target version and keep devices on a consistent, supported release from one place. For customers, that means a smoother path to the latest Windows release with the same control and visibility they already have in Iru.",
-   "hash": "5de88b0f51a1041773bc906da4d95f181ffb4240601e4b1a7c660ca319ff393f",
-   "windows": "high"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/windows-auto-apps",
-   "title": "New Windows Auto Apps",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/windows-auto-apps",
-   "text": "New Windows Auto Apps have been added to the catalog and are now available for all Iru Endpoint customers.",
-   "hash": "1b6a57560ac0b16e2854a5e908cca9c3434b5deb6af4cb99e72ecd7563ede50e",
-   "windows": "high"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-tidal",
-   "title": "Auto App: TIDAL",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-tidal",
-   "text": "A new Auto App, TIDAL, has been added to the catalog and is now available for all customers.",
-   "hash": "62d9b4bcc5f00b735f12c061cd51ad5fadd07a660bd4a19b851c7590bc20f69f",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-parallels-desktop-27",
-   "title": "Auto App: Parallels Desktop 27",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-parallels-desktop-27",
-   "text": "A new Auto App, Parallels Desktop 27, has been added to the catalog and is now available for all customers.",
-   "hash": "c5f61a0929c67987c0928dd315d874f0445da92bf7e3c40b07dad919f4f68fe2",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-microsoft-365",
-   "title": "Auto App: Microsoft 365 Copilot",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-microsoft-365",
-   "text": "A new Auto App, Microsoft 365 Copilot, has been added to the catalog and is now available for all customers.",
-   "hash": "968887966e8aef46c7b6f322f2198640b1171fa94067edbfa2600c45f1129988",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-iina",
-   "title": "Auto App: IINA",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-iina",
-   "text": "A new Auto App, IINA, has been added to the catalog and is now available for all customers.",
-   "hash": "f3d3ce52fae01d0db28c5fd5a7ce8615ea7ebecebaed7277a4c6c7270c81dc6e",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-cmux",
-   "title": "Auto App: cmux",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-cmux",
-   "text": "A new Auto App, cmux, has been added to the catalog and is now available for all customers.",
-   "hash": "89854bb71ddbd2e57bf2a650cc2545d6acb718be382034bd472e5e44750fb208",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/auto-app-audacity-4",
-   "title": "Auto App: Audacity 4",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/auto-app-audacity-4",
-   "text": "A new Auto App, Audacity 4, has been added to the catalog and is now available for all customers.",
-   "hash": "22ac2092db817bb94cec89a5f4de665c3b6e4fa05442c0806166e6040bd536b0",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/01/new-identity-activity-log",
-   "title": "New and More Detailed Identity Activity Log",
-   "date": "2026-10-01",
-   "url": "https://www.iru.com/updates/2026/10/01/new-identity-activity-log",
-   "text": "The Iru Identity activity log now shows a new, more detailed view of activities, including user sign-ins, application management, account lifecycle events, and group management. You can filter the table by activity time, activity type, outcome, user, actor, and application. Multiple filter conditions at once are also supported.",
-   "hash": "608a143e8e9966460074d200dcf5a0b8d89bbec39b33a4f681e0e338518f862d",
    "windows": "none"
   }
  ]

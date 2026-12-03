@@ -1,0 +1,2032 @@
+{
+  "runDate": "2026-12-01",
+  "periodStart": "2026-11-25",
+  "periodEnd": "2026-12-01",
+  "baselineDays": 14,
+  "sources": [
+    {
+      "id": "intune-whats-new",
+      "vendor": "Microsoft Intune",
+      "kind": "html-sections",
+      "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+      "mdChars": 12000,
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
+        "headings": 25
+      },
+      "counts": {
+        "total": 6,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 1282
+    },
+    {
+      "id": "intune-blog",
+      "vendor": "Microsoft Intune",
+      "kind": "rss",
+      "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftIntuneBlog",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://techcommunity.microsoft.com/t5/s/gxcuf89792/rss/board?board.id=MicrosoftIntuneBlog",
+        "entries": 20
+      },
+      "counts": {
+        "total": 20,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 1790
+    },
+    {
+      "id": "iru-updates",
+      "vendor": "Iru",
+      "kind": "rss",
+      "url": "https://www.iru.com/updates/rss.xml",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.iru.com/updates/rss.xml",
+        "entries": 50
+      },
+      "counts": {
+        "total": 50,
+        "new": 2,
+        "changed": 0,
+        "removed": 2,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.iru.com/updates/2026/11/30/300-sso-app-templates",
+          "title": "Iru Workforce Identity Supports More Than 300 Application Templates",
+          "date": "2026-11-30",
+          "url": "https://www.iru.com/updates/2026/11/30/300-sso-app-templates",
+          "text": "Single Sign-On (SSO) pre-configuration templates are now available for 303 commonly used web applications, including Slack, Zoom, Google Workspace, Salesforce, AWS, and more! The templates guide Identity administrators through the steps needed to set up SAML or OIDC single sign-on and can also assist with SCIM user provisioning configuration. Iru is continuously adding new templates upon request, so stay tuned for more.",
+          "hash": "2c278884eb375d569b90ad44e3474027a2ee76b4ec02ea35af2bdfc31254fb7a",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+          "title": "What's New in Iru | AI Governance and Essential Eight",
+          "date": "2026-11-27",
+          "url": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+          "text": "Highlights we cover this week in What's New in Iru:",
+          "hash": "503c16df8734716a99bd825d3c32c00d3f7dbd99918b287b80fb68c07ec9145a",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 1270
+    },
+    {
+      "id": "hexnode-whats-new",
+      "vendor": "Hexnode",
+      "kind": "next-data",
+      "url": "https://www.hexnode.com/whats-new/",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://www.hexnode.com/whats-new/",
+        "found": 28
+      },
+      "counts": {
+        "total": 28,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 597
+    },
+    {
+      "id": "hexnode-blog",
+      "vendor": "Hexnode",
+      "kind": "rss",
+      "url": "https://www.hexnode.com/blogs/feed/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.hexnode.com/blogs/feed/",
+        "entries": 10
+      },
+      "counts": {
+        "total": 10,
+        "new": 10,
+        "changed": 0,
+        "removed": 10,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54278",
+          "title": "How Unmanaged Devices Are a Growing Enterprise Security Risk & How to Secure Them",
+          "date": "2026-11-30",
+          "url": "https://www.hexnode.com/blogs/unmanaged-devices-enterprise-security/",
+          "text": "Why are unmanaged devices a growing enterprise security problem?\nUnmanaged devices create enterprise security risks by accessing corporate resources without consistent oversight, security policies, or compliance monitoring. These endpoints can introduce vulnerabilities that IT teams cannot reliably detect or remediate.\nConsider an employee accessing corporate email from a personal laptop, a contractor downloading sensitive files onto an unregistered device, or a forgotten endpoint retaining access to enterprise SaaS applications. Each introduces potential security gaps outside centralized device management.\nThe growing adoption of Bring Your Own Device (BYOD), hybrid work, third-party access, and expanding device fleets makes maintaining complete endpoint visibility increasingly difficult.\nWithout centralized management, IT teams cannot consistently verify device compliance, enforce encryption, deploy security configurations, or apply patches. This lack of control makes unmanaged device security risks in the enterprise harder to identify and contain.\nWhat security risks do unmanaged devices pose to enterprises?\nUnmanaged devices increase enterprise security exposure by operating outside consistent patch management, endpoint protection, and access control policies. Without centralized oversight, IT teams may struggle to detect vulnerabilities, enforce security baselines, or investigate suspicious activity.\nThe primary security risks of unmanaged devices include:\nUnpatched vul…",
+          "hash": "85a3b9c1c9f08320262d7d247b6e47326167d0e0d3d56d679fe2f8a4d4092dfe",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54269",
+          "title": "Cybersecurity Predictions for 2027: What IT Teams Should Prepare For",
+          "date": "2026-11-30",
+          "url": "https://www.hexnode.com/blogs/cybersecurity-predictions/",
+          "text": "Why Are Cybersecurity Predictions for 2027 Critical for Security and IT Teams?\nEvaluating cybersecurity predictions for 2027 helps security leaders prepare early. Security Admins, SOC Analysts, CISOs, and IT leaders can align detection engineering, endpoint controls, and incident response. This keeps defenses ahead of attacker tradecraft and manual triage limits. Disconnected security tools force teams to chase isolated alerts. They struggle to correlate multi-stage intrusions across identity providers, endpoints, and cloud workloads.\nAttackers routinely chain valid credentials with living-off-the-land binaries and script interpreters. Meanwhile, SOC teams face heavy daily volumes of low-context alerts across siloed point tools.\nSecurity teams need tighter cross-domain telemetry correlation and faster automated containment. These capabilities help counter identity-centric campaigns and evasive endpoint activity. They also prevent extra alert fatigue.\nCorrelating high-volume telemetry across fragmented tools strains lean teams. This problem grows when alerts lack shared context across user sessions and device states. Instead of spotting coordinated lateral movement early, analysts jump between consoles. They piece timelines together under pressure. Grounding upcoming budget and architecture decisions in clear cybersecurity predictions lets IT and security teams address structural visibility gaps before they turn into active incidents.\nWhat Happens If IT and Security Teams Ign…",
+          "hash": "10732ce925200fb8b032a2ca1addf499cfdc223fbe6153bff8ef3a09dbc98805",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=17573",
+          "title": "What’s in store for data privacy regulation in 2027? Here’s a glimpse",
+          "date": "2026-11-30",
+          "url": "https://www.hexnode.com/blogs/whats-in-store-for-data-privacy-regulation-in-2027-heres-a-glimpse/",
+          "text": "As organizations prepare for 2027, data privacy regulations continue to reshape how businesses collect, store, process, and share personal information. With sensitive data distributed across cloud, on-premises, and hybrid environments, maintaining compliance has become increasingly complex.\nGovernments worldwide are strengthening data protection frameworks, introducing new requirements, and addressing privacy risks associated with emerging technologies such as artificial intelligence.\nFrom evolving global privacy laws to stricter expectations for data governance, here’s what organizations need to know about data privacy regulations in 2027.\nThe rise of data privacy regulations\nThe European Union’s General Data Protection Regulation (GDPR) has significantly influenced global privacy legislation since becoming applicable in May 2018. Its emphasis on transparency, lawful processing, data minimization, and individual rights has helped establish a benchmark for personal data protection.\nSince then, several countries have introduced or strengthened their own privacy frameworks, reflecting growing expectations for responsible data processing.\nChina: The Personal Information Protection Law (PIPL), which took effect in November 2021, establishes requirements for processing personal information, including obligations concerning consent, individual rights, and cross-border data transfers.\nSouth Africa: The Protection of Personal Information Act (POPIA), enacted in 2013, became broadly…",
+          "hash": "c46eb74b16a6e4c4246d2b059d49267f4a88e032dcd5c92575ba4cc7e5783324",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=16581",
+          "title": "The 2027 priority list for IT admins",
+          "date": "2026-11-30",
+          "url": "https://www.hexnode.com/blogs/priorities-for-enterprise-it-in-2027/",
+          "text": "Why IT Admins Need to Rethink Their Priorities for 2027\nEnterprise IT priorities for 2027 are shifting as endpoint diversity, hybrid work, evolving security threats, and expanding IT responsibilities reshape enterprise operations.\nIT teams must manage Windows, macOS, Linux, Android, iOS, and ChromeOS devices, often across disconnected tools and manual workflows. This fragmentation complicates policy enforcement, device monitoring, software deployment, and troubleshooting.\nAs endpoint environments grow more complex, administrators must balance security requirements with operational efficiency and limited resources.\nThe central question is: Which IT priorities should administrators focus on in 2027 to maintain security, streamline operations, and retain control over enterprise endpoints?\nWhat Happens When Enterprise IT Priorities Are Misaligned?\nMisaligned IT priorities create security gaps and operational inefficiencies. Fragmented endpoint visibility, inconsistent security policies, and delayed software updates increase exposure to unpatched vulnerabilities and configuration drift.\nRepetitive manual tasks consume IT resources, while inefficient troubleshooting and inconsistent device provisioning delay issue resolution and disrupt employee productivity.\nThese challenges extend beyond IT operations. Poorly coordinated endpoint management can increase operational costs, prolong employee downtime, complicate audit preparation, and weaken organizational resilience.\nWithout clear…",
+          "hash": "771871bb94a620475b933e0eb80bb5e3c9eefa7e9845105ec8cfb9247e820408",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=9897",
+          "title": "Top 10 Desktop Management Software Solutions in 2026",
+          "date": "2026-11-30",
+          "url": "https://www.hexnode.com/blogs/desktop-management-software/",
+          "text": "Why do businesses need desktop management software?\nDesktop management software helps organizations centrally manage Windows, macOS, and other supported desktop endpoints while maintaining consistent security and operational standards. IT teams must handle software deployment, patch management, endpoint security, remote troubleshooting, and compliance monitoring across devices operating in different locations.\nA centralized management platform simplifies these tasks by allowing administrators to deploy configurations, distribute applications, monitor device status, and perform remote actions from a single console. With different solutions offering distinct management capabilities, choosing the right platform requires careful evaluation.\nTop 10 desktop management software solutions in 2026\nDesktop management software solutions offer different combinations of device provisioning, application management, patch deployment, security policies, and automation to support enterprise IT operations.\n1. Hexnode UEM\nHexnode UEM centralizes the management of Windows, macOS, Linux, ChromeOS, and mobile endpoints. It supports device provisioning, software maintenance, security configurations, and administrative actions through a unified management console.\nKey features:\nEnrollment and configuration: Supports Windows Autopilot, Apple Automated Device Enrollment, Linux agent enrollment, and ChromeOS enterprise enrollment through Google Workspace integration with a Chrome Enterprise Upgrade li…",
+          "hash": "e1dd45f4732084f6feb33b4dc19016e3073eea16a270d6457c9bbc99a6c99e1b",
+          "windows": "high"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54251",
+          "title": "10 Endpoint Security Best Practices Every IT Administrator Should Follow",
+          "date": "2026-11-27",
+          "url": "https://www.hexnode.com/blogs/endpoint-security-best-practices/",
+          "text": "Why Do Modern Endpoints Break Traditional Security Perimeters?\nModern endpoints routinely operate outside corporate networks. Perimeter controls alone cannot protect all device activity, cloud access, and locally stored data.\nApplying consistent endpoint security best practices becomes difficult in distributed environments. This is especially true when users access SaaS applications, cloud storage, and internal resources from remote locations and personal hardware.\nFor IT and endpoint administrators, this shift creates immediate operational blind spots across mixed operating systems and remote fleets:\nFragmented tooling and shadow IT: Disconnected point agents and unapproved apps or BYOD endpoints obscure which devices hold corporate data.\nUnpatched OS vulnerabilities and configuration drift: Delayed operating system updates and local setting changes leave endpoints exposed to known exploits and policy decay.\nWithout unified telemetry, administrators lack real-time visibility into device compliance and security posture before an attacker pivots from a single endpoint.\nWhat Happens When Endpoint Security Gaps Go Unaddressed?\nLeaving endpoint security gaps unaddressed exposes organizations to serious risks. For instance, a single compromised or misconfigured device can become an entry point into internal systems. Consequently, this exposure can cause severe operational downtime, direct financial losses, and regulatory non-compliance. Moreover, when teams fall behind on endpoin…",
+          "hash": "ef91533f94fa440473361c70b17a61a6e0ee15322b89e087bf65c263205e052f",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=17374",
+          "title": "VPNs – Are they a timeless classic or an outdated concept?",
+          "date": "2026-11-27",
+          "url": "https://www.hexnode.com/blogs/should-i-start-looking-for-vpn-alternatives-in-2027/",
+          "text": "Have you ever used the incognito mode of your browser to remain anonymous online? Well, if your answer is “yes”, I have bad news for you. Incognito tabs aren’t enough to keep you anonymous online.\nThis is where VPN comes in handy. Everyone uses a VPN these days, whether it’s to watch a TV show that isn’t available in your country or to keep your data safe while using the internet. A Virtual Private Network (VPN) establishes an encrypted connection between endpoints, helping protect data in transit and secure access to corporate resources. However, VPNs cannot guarantee complete online anonymity or protection against every cyber threat.\nGeneral misconceptions about VPN\nA VPN helps prevent intermediaries on untrusted networks from inspecting encrypted tunnel traffic, but it does not prevent all third parties from collecting browsing information.\nThere are some misconceptions about VPN, like:\nYour internet slows down while using a VPN: VPNs can slow down your internet connection or increase latency due to encryption overhead, server congestion, routing distance, and network conditions. The impact varies depending on the VPN provider and configuration.\nYou can remain 100 percent anonymous if you use a VPN: A VPN cannot guarantee complete anonymity because websites can still track users through cookies and other tracking mechanisms.\nFree VPN tools are enough to secure enterprise networks: VPN is a security or privacy tool that requires a lot of resources to stay functional. This…",
+          "hash": "3528f15a7d880df0e19c1677a89957290d3fdffee5568d9c6ae66640a1f4102f",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=20946",
+          "title": "5 Android remote access tools to use in 2026",
+          "date": "2026-11-26",
+          "url": "https://www.hexnode.com/blogs/android-remote-access-tools/",
+          "text": "Android remote access tools help IT teams troubleshoot smartphones, tablets, rugged devices, and kiosks without being physically present. However, remote viewing, interactive control, and unattended access vary across solutions.\nDevice manufacturers, Android versions, permissions, and enrollment configurations can also influence compatibility. Here are five Android remote access tools worth considering based on their capabilities and suitability for different IT support requirements.\nAndroid remote access tools: At a glance\nTool\nPrimary positioning\nAccess capabilities\nTeamViewer\nCross-platform remote support\nQuickSupport (attended), Host (unattended)\nAnyDesk\nCross-platform remote access\nIncoming and outgoing sessions; unattended access, with manual screen-sharing approval potentially required on Android 10 and later\nAirDroid Business\nAndroid fleet management\nRemote viewing, control, and unattended access\nSplashtop\nRemote support for mobile devices\nAttended and plan-dependent unattended access\nHexnode UEM\nRemote troubleshooting with UEM\nRemote View, Remote Control, and eligible unattended access\n1. TeamViewer for Android Remote Access\nTeamViewer provides Android remote support through QuickSupport and Host. QuickSupport requires remote-user confirmation, while Host allows unattended access to assigned devices. Licensed remote connections to Android devices require the Mobile Device Support (MDS) add-on, available with Business, Premium, Corporate, and Tensor licenses.\nRemote…",
+          "hash": "7dd516c6d99426b2723fcf426259eef2b383eeb71236232d8e59502255c88aef",
+          "windows": "medium"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=54187",
+          "title": "Android remote File Explorer: Understanding user-consent and enrollment requirements",
+          "date": "2026-11-26",
+          "url": "https://www.hexnode.com/blogs/android-remote-file-access-consent/",
+          "text": "Why Do Remote File Transfers Fail on Managed Android Devices?\nAndroid remote file access depends on enrollment mode, storage restrictions, and the required permissions. Without the proper administrative privilege level or pre-configured android remote file access consent, the operating system blocks background directory traversal to protect local storage.\nFor IT and Endpoint Admins managing distributed fleets of rugged handhelds, unattended kiosks, and field tablets, this restriction creates immediate troubleshooting bottlenecks. Critical maintenance workflows stall when admins are blocked from:\nPulling diagnostic crash logs from locked-down point-of-sale terminals.\nPushing updated JSON or XML configuration files to custom line-of-business applications.\nClearing bloated local caches or full storage partitions that prevent critical OS and app updates.\nThe most frustrating aspect is the visibility gap between the console and the endpoint. An applied Remote Access Management policy does not confirm that every required device-side permission has been granted, which can stall silent file operations when on-device interaction is unavailable.\nWhat Are the Operational Risks of Unclear File Access Policies?\nUnresolved file-access restrictions can delay diagnostics and require additional support work. File-access practices should also limit unnecessary access to sensitive information and meet the requirements applicable to the organization. When android remote file access consent work…",
+          "hash": "3a64b7fc9673ad2834d93e83de7d7b44dfaba5fd13eb9c448f15a1c211fc2bc1",
+          "windows": "none"
+        },
+        {
+          "key": "https://www.hexnode.com/blogs/?p=6094",
+          "title": "Endpoint Security for Mac: Trends in 2026",
+          "date": "2026-11-26",
+          "url": "https://www.hexnode.com/blogs/endpoint-security-for-mac-trends-in-2026/",
+          "text": "Why is endpoint security for Mac important in 2026?\nEndpoint security for Mac remains essential in 2026 despite Apple’s built-in protections, including Gatekeeper, XProtect, and FileVault. While these features help protect devices against malware, unauthorized software, and data exposure, Macs remain vulnerable to phishing, credential theft, and other cyberattacks.\nAs organizations manage Mac devices across offices and remote environments, inconsistent security configurations, delayed updates, and unmanaged applications can increase exposure to threats. A compromised endpoint can put sensitive business data and organizational resources at risk.\nIT administrators must combine native macOS protections with endpoint monitoring, access controls, and centralized device management. This layered approach helps organizations enforce consistent security policies, identify potential risks, and maintain visibility across their Mac fleets.\nMac endpoint security trends in 2026\nMac endpoint security in 2026 focuses on emerging malware, identity-based attacks, stronger application controls, and modern device management. Here are five trends shaping enterprise Mac security.\n1. Growing threats from infostealers and malicious software\nInformation-stealing malware increasingly targets macOS devices to steal browser credentials, authentication tokens, and sensitive files. Attackers commonly distribute these threats through:\nFake software downloads: Malicious applications disguised as legitimate…",
+          "hash": "db0a3448a273be57716c55b67836e04da28793a43679379eab55e4a73d6b783f",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 572
+    },
+    {
+      "id": "miradore-releases",
+      "vendor": "Miradore",
+      "kind": "link-list",
+      "url": "https://www.miradore.com/knowledge/releases/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.miradore.com/knowledge/releases/",
+        "links": 377,
+        "fetched": 1
+      },
+      "counts": {
+        "total": 377,
+        "new": 1,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://www.miradore.com/knowledge/releases/new-enrollment-endpoint-in-api-v2-retire-device-and-android-file-deployment-wizard-update/",
+          "title": "New enrollment endpoint in API v2, Android file deployment wizard update",
+          "date": null,
+          "url": "https://www.miradore.com/knowledge/releases/new-enrollment-endpoint-in-api-v2-retire-device-and-android-file-deployment-wizard-update/",
+          "text": "In this article\nToggle\nNew enrollment endpoint in API v2\nWe introduced a new endpoint in API v2 for enrolling Android devices with the Fully managed management type. The https://online.miradore.com/<sitename>/api/v2/Enrollment/Android/Full endpoint allows you to generate enrollment data in JSON format, which must be converted to a QR code using any converter for devices to read and proceed with the enrollment. For more information on API v2, see Miradore API v2.\nAndroid file deployment wizard update\nWe replaced the Deploy file wizard for Android devices with a modern dialog. The functionality of the action remains the same.\nHave you already subscribed to our newsletter?\nFill in your email address to get the latest Miradore news and articles delivered directly to your inbox!\nTo view our Privacy Policy, click here",
+          "hash": "df8835511091f1ac924d609d24151d4d5a56c24283f6dbf4881073dea78d6465",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 2547
+    },
+    {
+      "id": "42gears-press",
+      "vendor": "42Gears",
+      "kind": "link-list",
+      "url": "https://www.42gears.com/press-releases",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://www.42gears.com/press-releases/",
+        "links": 104,
+        "fetched": 0
+      },
+      "counts": {
+        "total": 104,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 1966
+    },
+    {
+      "id": "42gears-docs",
+      "vendor": "42Gears",
+      "kind": "sitemap",
+      "url": "https://docs.42gears.com/suremdm/sitemap.xml",
+      "reportInclude": "windows|win32|msi|bitlocker|autopilot|sureidp|identity|login|authentication|conditional-access|sso",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "urls": 971,
+        "fetched": 1,
+        "fetchCandidates": 1
+      },
+      "counts": {
+        "total": 971,
+        "new": 1,
+        "changed": 3,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://docs.42gears.com/suremdm/android-enterprise/enterprise/enrollment/enroll-devices/url-based-enrollment/steps",
+          "title": "steps",
+          "date": "2026-11-25",
+          "url": "https://docs.42gears.com/suremdm/android-enterprise/enterprise/enrollment/enroll-devices/url-based-enrollment/steps",
+          "text": "URL-Based Enrollment\nURL-Based Enrollment is a quick and easy way to enroll Android devices into SureMDM using a direct link. Instead of scanning a QR code or manually entering server details, administrators can generate a unique enrollment URL from the SureMDM Web Console and share it with users via email, SMS, or messaging apps.\nWhen a user taps the enrollment URL on their Android device, they are taken directly to the Google Play Store to install the SureMDM Agent. Once the user installs and opens the app, the device automatically registers with your SureMDM account.\nPrerequisites\nSupported platforms and enrollment modes: URL-Based Enrollment is available only for Android devices using Android Enterprise Enrollment (Google Play EMM API) with Work Profile (Profile Owner), or Device Admin Enrollment (Device Administration API).\nGoogle Play Store: The device must have access to the Google Play Store.\nFresh installation: If SureMDM Agent is already installed, uninstall it before opening the enrollment URL, then reinstall it from the link.\nCreate an Enrollment URL\nTo create a new enrollment URL in the SureMDM Web Console, follow these steps:\nLog in to the SureMDM Web Console.\nNavigate to Enrollment > Manual Enrollment > Android > URL-Based Enrollment.\nClick + New to open the Set Up URL for Enrollment wizard.\nStep 1: Define URL Details\nUnder the Define URL Details tab, configure the following options:\nOptionsDescription\nName\nEnter a descriptive name for the enrollment URL configuration (for example, URL BYOD).\nTarget Platform\nAndroid is selected by default.\nEnrollment Type\nSelect either Android Enterprise Enrollment (Google Play EMM API) with Work Profile (Profile Owner) as the enrollment mode, or Device Admin Enrollment (Device Administration API). Work Profile is recommended for BYOD because it separates work apps and data from personal data. Google has deprecated the Device Admin API for enterprise use, although existing functionality continues to work.\nClick Next to continue.\nStep 2: Configure Enrollment Settings\nUnder the Configure Enrollment Settings tab, configure how devices are grouped, named, and restricted during enrollment:\nSettingsDescription\nSelect Group\nSelect the group (for example, Home) where enrolled devices will be assigned. You can use Search By Group Name to find an existing group or click + Add to create a new group.\nSelect Device Name\nChoose how the device name is assigned in the SureMDM console:\nUse System Generated Name – Assigns an automatic system-generated name.\nUse IMEI Number – Uses the device's IMEI number as the device name.\nUse MAC Address – Uses the device's MAC address as the device name.\nUse Serial Number – Uses the device's hardware serial number as the device name.\nSet Phone Number As Device Name – Uses the SIM card's mobile number as the device name.\nSet Device Name Manually – Allows setting a custom device name manually during enrollment.\nExpiry Date & Time (Optional)\nSet a date and time after which the enrollment URL will expire and can no longer be used.\nMaximum Number Of Devices (Optional)\nSpecify the maximum number of devices that can enroll using this URL.\nSkip SureMDM Agent Permission Checklist (Optional)\nChoose whether to skip the initial permission checklist prompt on the SureMDM Agent.\nClick Next to continue.\nStep 3: Save URL\nReview the configured Name, Target Group, and Enrollment Instructions.\nClick Save.\nThe newly created configuration is added to the URL-Based Enrollment list, and the enrollment URL is ready to copy or share.\nCopy or Share the Enrollment URL\nOnce an enrollment URL is created, select it from the table on the URL-Based Enrollment page and distribute it using one of the following options:\nCopy URL\nSelect the enrollment URL configuration from the list.\nClick Copy URL next to the generated link.\nPaste and share the link with your users via a messaging platform (such as Microsoft Teams, Slack, or WhatsApp) or an internal employee portal.\nShare URL via Email or SMS…",
+          "hash": "469db4de00a595825db0e898b20254ccf418ebd138c1b4ced8f41a9e2ed040c4",
+          "windows": "none"
+        }
+      ],
+      "changed": [
+        {
+          "key": "https://docs.42gears.com/suremdm/android-enterprise/enterprise/remote-support-management/remote-support-features-and-its-description",
+          "title": "remote support features and its description",
+          "date": "2026-11-24",
+          "url": "https://docs.42gears.com/suremdm/android-enterprise/enterprise/remote-support-management/remote-support-features-and-its-description",
+          "text": "",
+          "hash": "4bad0ca5556ba1d65ceb28e1d3fcea0178530d7784e02267aad76409f46b833e",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-28"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/android-jobs-and-profiles/android-jobs-profiles-manage/android-enterprise-profiles/branding",
+          "title": "branding",
+          "date": "2026-11-25",
+          "url": "https://docs.42gears.com/suremdm/android-jobs-and-profiles/android-jobs-profiles-manage/android-enterprise-profiles/branding",
+          "text": "",
+          "hash": "8a60d980bc20b1660d0ec1b7a99b50d92fcb5490c91cca034adce4acab1e5739",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-06"
+        },
+        {
+          "key": "https://docs.42gears.com/suremdm/console-basics/console-basics/user-management/user",
+          "title": "user",
+          "date": "2026-11-24",
+          "url": "https://docs.42gears.com/suremdm/console-basics/console-basics/user-management/user",
+          "text": "",
+          "hash": "3768176031c607ebad7f8cd0e9f2d76d0933fefe8d24d0d0d06f1601cb60f63a",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-08-24"
+        }
+      ],
+      "ms": 3205
+    },
+    {
+      "id": "jamf-pro-release-notes",
+      "vendor": "Jamf",
+      "kind": "jamf-khub",
+      "url": "https://learn.jamf.com",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "map": "Jamf Pro Release Notes 11.34.1",
+        "version": "11.34.1",
+        "topics": 2
+      },
+      "counts": {
+        "total": 2,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 3160
+    },
+    {
+      "id": "scalefusion-release-notes",
+      "vendor": "Scalefusion",
+      "kind": "d360-index",
+      "url": "https://help.scalefusion.com/docs/latest-release-notes-year-{year}",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "url": "https://help.scalefusion.com/docs/latest-release-notes-year-2026",
+        "articleModifiedAt": "2026-12-01T03:22:45.2043469Z",
+        "articleTitle": "Latest Release Notes: Year 2026",
+        "fetched": 0
+      },
+      "counts": {
+        "total": 31,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 691
+    },
+    {
+      "id": "scalefusion-product-updates",
+      "vendor": "Scalefusion",
+      "kind": "rss",
+      "url": "https://blog.scalefusion.com/category/product-updates/feed/",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://blog.scalefusion.com/category/product-updates/feed/",
+        "entries": 10
+      },
+      "counts": {
+        "total": 10,
+        "new": 1,
+        "changed": 0,
+        "removed": 1,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "https://blog.scalefusion.com/?p=44212",
+          "title": "Introducing Scalefusion OneIdP Cloud RADIUS for corporate Wi-Fi and VPN authentication.",
+          "date": "2026-11-30",
+          "url": "https://blog.scalefusion.com/introducing-scalefusion-oneidp-cloud-radius/",
+          "text": "Network authentication has a fundamental identity problem. Knowing the right password or presenting a valid certificate is not the same as knowing who or what should be allowed to connect.\nShared Wi-Fi credentials make this obvious. Everyone with the password gets the same access, regardless of whether they’re an employee, a contractor, or someone who left the organization months ago.\nVPN authentication can create a similar problem when credentials are managed separately from the identities you already maintain. That is another set of credentials to keep up to date.\nMoving away from shared passwords solves one problem. But even when networks use individual credentials or certificates, another question remains: does the credential still belong to a user or device that should be allowed to connect?\nThat is why we’re introducing Scalefusion OneIdP Cloud RADIUS.\nRADIUS is the service your Wi-Fi access points and VPN gateways ask to authenticate a connection. Traditionally, teams have had to run and maintain their own RADIUS infrastructure. OneIdP provides a hosted alternative, using the identities and groups you already manage to make network authentication decisions.\nWhy network authentication belongs in identity management\nNetwork access is another part of the enterprise access landscape. Yet Wi-Fi and VPN authentication often operate separately from the identity and device management systems that govern workforce access.\nFor IT teams, this creates a gap between managing who h…",
+          "hash": "811b50e1c8935ae29c110ddc6206568e7a9084cd8d24c94e468f75652b3aa569",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 569
+    },
+    {
+      "id": "ivanti-quarterly-releases",
+      "vendor": "Ivanti",
+      "kind": "html-blocks",
+      "url": "https://www.ivanti.com/releases",
+      "baseline": false,
+      "status": "no-change",
+      "meta": {
+        "pages": [
+          "https://www.ivanti.com/releases/2026/q4",
+          "https://www.ivanti.com/releases/2026/q3"
+        ]
+      },
+      "counts": {
+        "total": 51,
+        "new": 0,
+        "changed": 0,
+        "removed": 0,
+        "hiddenNew": 0
+      },
+      "new": [],
+      "changed": [],
+      "ms": 959
+    },
+    {
+      "id": "jumpcloud-release-notes",
+      "vendor": "JumpCloud",
+      "kind": "html-sections",
+      "url": "https://jumpcloud.com/support/release-notes-{year}",
+      "mdChars": 6000,
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://jumpcloud.com/support/release-notes-2026",
+        "headings": 84
+      },
+      "counts": {
+        "total": 12,
+        "new": 2,
+        "changed": 0,
+        "removed": 2,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "November 30, 2026",
+          "title": "November 30, 2026",
+          "date": "2026-11-30",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-30-2026",
+          "text": "Enhancement: AI Gateway Access for Custom Admin Roles (Public Preview)\nFeature: AI Gateway\nYou can now grant AI Gateway access through a custom Admin role. Under Agent Management, choose View for admins who need read-only access or Full Access for admins who manage MCP servers and authorized AI clients.\nSee Custom Admin Roles to learn more.",
+          "hash": "0f40e31344a4f5d5c302fcb77e5a8ad9eca02820ad8db3f9d60af2480bda99a1",
+          "windows": "none"
+        },
+        {
+          "key": "November 27th, 2026",
+          "title": "November 27th, 2026",
+          "date": "2026-11-27",
+          "url": "https://jumpcloud.com/support/release-notes-2026#november-27th-2026",
+          "text": "Enhancement: Reference Documentation Update and Python SDK (1.1.0)\nFeature: Directory Insights API\nWe’ve made the following updates to the Directory Insights API reference:\nThe organization context is described as an optional x-org-id header on relevant operations (for example when an MSP or provider admin selects an organization). Calling the API over HTTP is unchanged — use the same headers and endpoints as before.\nMSP/provider multi-org: The API reference examples show multiple organization IDs in one x-org-id header as a comma-separated list (for example, idA,idB,idC). This is a documentation clarification only; request behavior is unchanged.\nThe Python SDK for Directory Insights has been updated to version 1.1.0. Pass organization context with the x_org_id argument on each method instead of setting it on the API key configuration.",
+          "hash": "3d73a5ce106cc266f1e6e0edae3231870c24191b6e8cf7ced3c57377c672cb12",
+          "windows": "none"
+        }
+      ],
+      "changed": [],
+      "ms": 1154
+    },
+    {
+      "id": "manageengine-endpoint-central",
+      "vendor": "ManageEngine",
+      "kind": "csv",
+      "url": "https://www.manageengine.com/sites/meweb/images/ems/readme/largenl_readme.csv",
+      "baseline": false,
+      "status": "ok",
+      "meta": {
+        "url": "https://www.manageengine.com/sites/meweb/images/ems/readme/largenl_readme.csv",
+        "rows": 3599,
+        "kept": 400
+      },
+      "counts": {
+        "total": 399,
+        "new": 134,
+        "changed": 20,
+        "removed": 134,
+        "hiddenNew": 0
+      },
+      "new": [
+        {
+          "key": "11.5.2627.73|07c95e99d87c",
+          "title": "11.5.2627.73 · BugFixes · DC:SS:MSP",
+          "date": "2026-11-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where successfully deployed device control policies failed to apply the configured restrictions in certain scenarios.\nType: BugFixes; Products: DC:SS:MSP",
+          "hash": "51abf1fe97e25219d22110755d9d55c58e0e5cfdc75d9d09855dfeb7bed82f47",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.73|21c7087364d3",
+          "title": "11.5.2627.73 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-11-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where patches were downloaded again even after they had been installed successfully, in certain scenarios.\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "d1ac6d5274ef460f6c9024846090e830a9cfd1fb2938dcf203689a28b0d0efd0",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.67|f1b47dbffd7b",
+          "title": "11.5.2627.67 · BugFixes · DC",
+          "date": "2026-11-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where OS deployment applications crashed in certain scenarios has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "0c7b85f7e600754629dcd4d9e96db77cfe69da35c229c6596347e0511938ec93",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.67|ea199fe3b03b",
+          "title": "11.5.2627.67 · BugFixes · DC",
+          "date": "2026-11-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where OS deployment got stuck at the Generating new SID step has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "4ca2115863fb0fecd5ef6c216e613042f96e9c5b8913753d98474c3bfb3273c1",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.67|91dd95241b9c",
+          "title": "11.5.2627.67 · BugFixes · DC",
+          "date": "2026-11-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where the remote office search did not work on specific pages has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "4d9dc562fcf3d43756a8498d512dd9f51d18c3b3e32f23a944ff191ae9918c7c",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.67|99c868e6d89d",
+          "title": "11.5.2627.67 · BugFixes · DC",
+          "date": "2026-11-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where software deployment packages took longer time to load during package selection in the OS deployment template has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "b55d317da8e6cdd30fd8682a1c07713eb0261976768280df8831ec0c900fa9fa",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.62|211700ade31c",
+          "title": "11.5.2627.62 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-10-23",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed a vulnerability in sanitizing agent data\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "38c4bef57b174ebb1ac2e35fc40a4196a6012f31d54f6932c93f4f6de60b77f1",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.60|a9f1a952bc9e",
+          "title": "11.5.2627.60 · BugFixes · DC:SS",
+          "date": "2026-10-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Optimized deletion tracking for Summary Server inventory sync, removing a costly cleanup that ran on the probe server before every sync.\nType: BugFixes; Products: DC:SS",
+          "hash": "c56afd72d2d77aa0d730baf24039a7aedd7d166883a74c14cfcfe4ee7659a59b",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.60|23db0c1fe3ab",
+          "title": "11.5.2627.60 · Enhancements · DC:SS",
+          "date": "2026-10-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Software installation counts and license compliance on the Summary Server are now reconciled with each probe every night, correcting counts left inconsistent by missed or failed sync.\nType: Enhancements; Products: DC:SS",
+          "hash": "8de85d0efe8b19dd875f6af3538249f004fbc12dfbb46add6d4ff2f7c3bff232",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.61|fec2d09ac78a",
+          "title": "11.5.2627.61 · BugFixes · DC",
+          "date": "2026-10-23",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue that prevented Remote Office creation in the SDP-RemoteAccess Plus edition.\nType: BugFixes; Products: DC",
+          "hash": "aeb6c12c6818f2926ba6d9120f172834a554b38e7ff7d0d6f2bf878fe62788c5",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.60|3b4c5811f7e4",
+          "title": "11.5.2627.60 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-10-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed a security issue in Custom Reports to improve criteria processing.\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "cee0676f7b7319f23a691106fe848a642573f4d4d60a85c947d02c658d587cf8",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.58|25711f598cb1",
+          "title": "11.5.2627.58 · BugFixes · ALL",
+          "date": "2026-10-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Tomcat has been upgraded from 9.0.120 to 9.0.122.\nType: BugFixes; Products: ALL",
+          "hash": "11cc2dc0f7aa5a7210552c087b8a1b4e73454d83f2877e595e6cece7fe0fb2bd",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.58|7e4af0c2c7df",
+          "title": "11.5.2627.58 · BugFixes · DC:MSP:RAP:SS",
+          "date": "2026-10-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed a security issue in Configurations to improve access control over uploaded configuration files.\nType: BugFixes; Products: DC:MSP:RAP:SS",
+          "hash": "e83e50d8d672c89fbf1bcbfc6932854b4d4df5fed8e71d059ec36b1fa85602f7",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.47|403b6ca25805",
+          "title": "11.5.2627.47 · BugFixes · DC:MSP",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Minor enhancements have been made to the Query Reports modules to improve functionality\nType: BugFixes; Products: DC:MSP",
+          "hash": "aa5c36ae9c6ad1ede739cf4ee17f53d18b4a5c9a71e9d62a5c60c586f354eb12",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.46|554a4c14b6ce",
+          "title": "11.5.2627.46 · BugFixes · DC:MSP",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Minor enhancements have been made to the App Configurations\nType: BugFixes; Products: DC:MSP",
+          "hash": "6cf83ece949b4b79d278022b7f2193b4b6021fe162eeaed63662ba12060bedb7",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.01|2ceb1ce7494b",
+          "title": "11.5.2627.01 · Enhancements · DC:MSP",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Drive Mapping Configuration now supports custom credentials for SMB network drives\nType: Enhancements; Products: DC:MSP",
+          "hash": "3e5125325661620c65624e346efddc9b774d4f0e6033bc11d8e2e763fe70a0c7",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2627.01|f64bad619817",
+          "title": "11.5.2627.01 · Enhancements · DC:MSP",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Software installation alerts have been enhanced to include the software installed location\nType: Enhancements; Products: DC:MSP",
+          "hash": "67fecf616db6dc5454e640b43d20f6d2a837efca79d377662065760e83537cf4",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2622.05|5b5dca1f9ced",
+          "title": "11.5.2622.05 · BugFixes · DC:ACP:MSP:SS",
+          "date": "2026-06-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue in the blocked certain system store apps in Strict Mode.\nType: BugFixes; Products: DC:ACP:MSP:SS",
+          "hash": "50a227220be66a1847ea499bcc72705e9c2497cc058522e0d4b81ce955b5c9d3",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2622.05|c0f8ba0eed9a",
+          "title": "11.5.2622.05 · BugFixes · DC",
+          "date": "2026-06-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixes a Linux software deployment bug that incorrectly marked packages as \"Not-Applicable\" in certain scenarios\nType: BugFixes; Products: DC",
+          "hash": "04c93e7cb65a24264fd0af33aef9b3caa2e32c609d54e46338491dbce76937c5",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2622.05|9b43cc345ebf",
+          "title": "11.5.2622.05 · BugFixes · DC:MSP:SS:RAP",
+          "date": "2026-06-17",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed remote control access failure in specific scenarios when incomplete certificate chain is present.\nType: BugFixes; Products: DC:MSP:SS:RAP",
+          "hash": "412095ac12da936cf915cb38688c19f7642cd490f89c92cd22daef0fc0c784b4",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2622.05|697ca9f35c8c",
+          "title": "11.5.2622.05 · BugFixes · All",
+          "date": "2026-07-01",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue on agent tray icon causing high CPU utilisation on Windows agents has been fixed.\nType: BugFixes; Products: All",
+          "hash": "a5f1b63c7a0544cf7d6ebf34c335c7243793a51111efdf4975d98b824f2670cf",
+          "windows": "medium"
+        },
+        {
+          "key": "11.5.2622.03|6aaaac0c1da6",
+          "title": "11.5.2622.03 · BugFixes · All",
+          "date": "2026-06-08",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved the connectivity issues between Endpoint Central and the Distribution Servers that occurred post PPM upgrade.\nType: BugFixes; Products: All",
+          "hash": "01d6cfecbeb4f9653a03765a4adff16da494c04fd1ad35882707607d3748625c",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2622.03|d269079725d1",
+          "title": "11.5.2622.03 · BugFixes · DC:MSP:SS",
+          "date": "2026-06-08",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where the BitLocker PIN prompt could not be postponed, even when the policy configuration allowed postponement for specified days.\nType: BugFixes; Products: DC:MSP:SS",
+          "hash": "4d3aa7194d4df2513a5e7850616766fae184dfe8aae3eec080efe74c536b2b3c",
+          "windows": "medium"
+        },
+        {
+          "key": "11.5.2620.03|40647e76c943",
+          "title": "11.5.2620.03 · BugFixes · All",
+          "date": "2026-05-29",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The Nginx component has been upgraded to version 1.29.5.1, and the NginxCustom component has been upgraded to version 1.31.0.1.\nType: BugFixes; Products: All",
+          "hash": "8725c9c4aa7e9947c01cc3a121df1bcad39a8165c413b3214d12b404b6a4c6ba",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.03|1e7e0c887773",
+          "title": "11.5.2620.03 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2026-05-29",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue with filters in multiple patch views.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "b759169ac88ba37ec76f7c64351f901d36baf848b0dbcc64d8183bf65fbdf132",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.03|2fd320a8b2b5",
+          "title": "11.5.2620.03 · BugFixes · DC:ACP:MSP:SS",
+          "date": "2026-05-29",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed issues with JIT policy handling for DST time zones and username/domain validation.\nType: BugFixes; Products: DC:ACP:MSP:SS",
+          "hash": "085a9a5c0df80a0ded9a629d8dfacb73d019343234cacc6577e2a9c87994806b",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.01|8295100b5d18",
+          "title": "11.5.2620.01 · Enhancements · DC:MSP",
+          "date": "2026-05-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Custom Reports have been enhanced to include Password Set Time, providing visibility into when user account passwords were last changed.\nType: Enhancements; Products: DC:MSP",
+          "hash": "c6816dd5fca335e14c77a486b5ec094bb358e46e88c03f903a2d7741ca0c98c1",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.01|f74b9e1f09a1",
+          "title": "11.5.2620.01 · Enhancements · DC:MSP",
+          "date": "2026-05-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where prohibiting a software group now prohibits all group members, not just the parent software.\nType: Enhancements; Products: DC:MSP",
+          "hash": "69e9ded9f4248adfbdc97c1938442bdf70e51ebd1513a2081448ea6d2508f327",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.01|51ef6825c4be",
+          "title": "11.5.2620.01 · Enhancements · DC:MSP",
+          "date": "2026-05-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now deploy configurations on demand to individual devices directly from the Computers resource action menu.\nType: Enhancements; Products: DC:MSP",
+          "hash": "22ec2c37526375aac7d7f7ad962adefa2f1a349087f06b8a8a83104acdea92ce",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2620.01|0c29c9f0d9ed",
+          "title": "11.5.2620.01 · Enhancements · DC:MSP",
+          "date": "2026-05-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The Change Password option in Mac User Management has been enhanced to support resetting user passwords using administrator credentials.\nType: Enhancements; Products: DC:MSP",
+          "hash": "b806140ed271cd9605f9246bbb51320d4f34c6a425c5d5744ffae91cd4b0332f",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|18f1be3a3050",
+          "title": "11.5.2618.04 · BugFixes · All",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Tomcat component is upgraded from Version 9.0.117 to 9.0.118\nType: BugFixes; Products: All",
+          "hash": "580f7029ac1d34d663119bbe036c72f228a80e218303e3ee9a98ff7fa1bb11cf",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|aa805d26ce35",
+          "title": "11.5.2618.04 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved a checksum validation error that was causing patch deployment failures on Oracle Linux systems.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "468f54962caa2540a288747e8288d32acc80393a9c59cbf2a32897f65a327612",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|2c6a46198e4d",
+          "title": "11.5.2618.04 · BugFixes · DC",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue in displaying Serial Number in Deployment Status and License Details has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "fc209066975b247b7c516eb17e954d287aad60a24920799c55ed5f5a3f1dd37e",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|197c3aadc38f",
+          "title": "11.5.2618.04 · BugFixes · DC",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue of displaying incorrect machine status in License Details has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "668828c56f8ee5bce30ceb2d4c0dc96ce28ecd0079315c27fcf746b212758fc8",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|15430c259d16",
+          "title": "11.5.2618.04 · BugFixes · DC",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue in Recovery configuration during OS Deployment under specific cases has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "774dd1fa4cee0124e85599c88d0ebe39bbb1664eca68b43f76be56db57246808",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.04|7bd5c45868a0",
+          "title": "11.5.2618.04 · BugFixes · DC",
+          "date": "2026-05-22",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue in installing appropriate drivers under specific cases has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "45bf2f964caca5466412fde23923440456b2a293b70b597251bdb3f0edf5c5e6",
+          "windows": "medium"
+        },
+        {
+          "key": "11.5.2618.03|7850d576a2b1",
+          "title": "11.5.2618.03 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2026-05-15",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue in the 'Patch Deployment Failed' view where the Failed Patches column was displaying inaccurate data.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "636c308e1d0bdac3a2338d1f050a32a8a6888b43a0d2352c79098aa2bcfbe4e1",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2618.02|5ad0dbbfb985",
+          "title": "11.5.2618.02 · BugFixes · DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "date": "2026-05-15",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed data mismatch in software inventory between Endpoint Central and ServiceDesk Plus.\nType: BugFixes; Products: DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "hash": "3ff8ce9248f85a8da0296e779ad0cfbb85eead57115525d66ad9baccf5e66e16",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2616.04|031beb511b9a",
+          "title": "11.5.2616.04 · Enhancements · All",
+          "date": "2026-05-08",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Agent Notification Server EXE now supports 64-bit architecture for improved scalability and performance.\nType: Enhancements; Products: All",
+          "hash": "f61a9fa37a818b0c9a77d16733aec2b0c9109f69263b9bea384546158db0aa0d",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2616.01|2566ea1c0d54",
+          "title": "11.5.2616.01 · Features · DC:MSP:ARW:NGAV:SS",
+          "date": "2026-04-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Support for applying detection policies to selected groups has been added in Malware Protection Module.\nType: Features; Products: DC:MSP:ARW:NGAV:SS",
+          "hash": "f2cd45c9819b409fca38465cf14b2773ef0c1f7d3f4448062c644e1dedac21ed",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|e2a7a3aa26b0",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-24",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now group devices based on OS version, ownership type, enrollment type and geo fence policy.\nType: Enhancements; Products: DC:MSP",
+          "hash": "bd73845afcf1135f437fba40913603b17d6e8fb59b552dff712e3dc2f477d929",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|2ec978796937",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-24",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now configure OS update policy for devices enrolled using AM API.\nType: Enhancements; Products: DC:MSP",
+          "hash": "3c012e38a8534c87f32b63b2f7eef0579a722195368b759a33fb18a29deb977c",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|49249d0705c3",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-24",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Dynamic variables can now be used in Apple custom configurations to automatically fetch certificate payload UUIDs from Certificate, SCEP, ACME, and macOS AD certificate policies within the same profile.\nType: Enhancements; Products: DC:MSP",
+          "hash": "c06da949701d92e9be6fe0872f76c1e4bf2ec41512a1562adf59238ba4eef538",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|991ff86bfdfa",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-24",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now distribute Enterprise SSL certificates to all enrolled devices without disrupting device communication.\nType: Enhancements; Products: DC:MSP",
+          "hash": "5b3fe3b7d7fb9ada5e83919313cbd73e3267d59775b9ff6f2faa9f44d39f9144",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|08a438e8091b",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Disk usage insights have been enhanced to provide a detailed view of overall disk space and individual partition usage for managed computers.\nType: Enhancements; Products: DC:MSP",
+          "hash": "84ae4d85ce4823001d10cdaffcfa447bee15fc86d48d2fa4c25f120133b16b45",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|6b8b2d2a48d5",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Registry Value Check in Pre-Deployment Activities now supports additional comparison operators for more flexible validation of registry values before software deployment.\nType: Enhancements; Products: DC:MSP",
+          "hash": "049659255c50926e367841d6df8343d22b069c3bed425468cd881e8aac39cf63",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2614.01|b25b7cdb6ad1",
+          "title": "11.5.2614.01 · Enhancements · DC:MSP",
+          "date": "2026-04-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Pre-Deployment File/Folder Check now supports File Version and Modified Date validation, enabling more precise deployment conditions based on file and folder properties.\nType: Enhancements; Products: DC:MSP",
+          "hash": "83bf7d564a470a2a7622af3939bebcbf756cb462b16a91c0043591d90bd4a5bc",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2613.03|7059cc721340",
+          "title": "11.5.2613.03 · Enhancements · DC",
+          "date": "2026-04-10",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing workflow support for macOS in DEX, enabling seamless execution and management across Mac environments.\nType: Enhancements; Products: DC",
+          "hash": "bf091ebf3624bba2856b8dc1c5ed650a18300024487d1eb09c2fea0ac932bd86",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2613.03|7889bef05bc3",
+          "title": "11.5.2613.03 · Features · DC",
+          "date": "2026-04-10",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing the capability for minute-level monitoring of each DEX-managed resource by offering Timeline Feature in On-Premise environments, allowing for system behavior tracking.\nType: Features; Products: DC",
+          "hash": "5f56daed708cf856312fc27196132af4a8350b10b49e5bee92d3d89f49399da5",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2611.01|166beafa460e",
+          "title": "11.5.2611.01 · Enhancements · DC",
+          "date": "2026-04-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing Battery Insights, offering three areas of focus: Low Battery Backup Time, Battery Wear Increase, and User Charging Behavior. These insights identify issues like insufficient backup time with over 70% battery health and devices constantly plugged in. Included Recommended Actions give guidance for efficient resolution. The Forecast feature predicts battery health and full charge capacity for 15 days, enabling proactive management.\nType: Enhancements; Products: DC",
+          "hash": "a12576a97ba3f12eaa60ebaeea271b9025712dab2e58fdbc3e867c2ec3d6d74e",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2611.01|0072370d6d17",
+          "title": "11.5.2611.01 · Enhancements · DC:MSP",
+          "date": "2026-03-25",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Software Audit reporting has been enhanced with action-based filters and improved software classification, source identification, and event tracking for better visibility into software changes.\nType: Enhancements; Products: DC:MSP",
+          "hash": "436b15aee24f93316ca9b319e57200c99fb7f678df3e48aa08632f97d7e97de0",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2606.03|7f74d6645ee3",
+          "title": "11.5.2606.03 · Enhancements · DC",
+          "date": "2026-03-17",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing battery replacement insight, offering actionable steps and detailed battery reports to optimize device maintenance.\nType: Enhancements; Products: DC",
+          "hash": "1c17c107bbb846d8058c67e73c3105d0246b6d6991ce3ca6a6a68e21baba143e",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2606.03|4122879a4e28",
+          "title": "11.5.2606.03 · Enhancements · DC",
+          "date": "2026-03-17",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing the Mac Agent release in DEX, enabling improved device management on macOS. Additionally, Mac sensor support has been integrated into DEX, enhancing data collection and analysis capabilities.\nType: Enhancements; Products: DC",
+          "hash": "207d363950db225a2e2085ffdb5f7150c201541717524ef1f3422dfec73defd6",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2606.01|59dcc847c95f",
+          "title": "11.5.2606.01 · Enhancements · DC:MSP:SS",
+          "date": "2026-03-16",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced autonomous approval for Just-in-Time (JiT) elevation requests to streamline privileged access management and reduce manual intervention.\nType: Enhancements; Products: DC:MSP:SS",
+          "hash": "c0513c5f2ab917e453b47027237e67b0d32b57e41ebf9dbf499103d3b6215e95",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2606.01|24097d3df91c",
+          "title": "11.5.2606.01 · Enhancements · DC:MSP",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Script Deployment now supports granular role-based access controls\nType: Enhancements; Products: DC:MSP",
+          "hash": "c28ba3582bc88d03c5124a193b74b39f5a0e5a7325e2df03b631efcfae7a273b",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2605.01|cd5f6fde2177",
+          "title": "11.5.2605.01 · Enhancements · DC",
+          "date": "2026-01-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "DEX now includes sentiment scoring and customizable metrics for experience score through sensors, providing deeper insights.\nType: Enhancements; Products: DC",
+          "hash": "8fbef97cd0fd7173fc8001ba45169cedea41e4161e34b6c6620432fae1a4118a",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2605.01|3a04f3793167",
+          "title": "11.5.2605.01 · Enhancements · DC:MSP",
+          "date": "2026-02-24",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "MDM now displays the previous version details of the profile.\nType: Enhancements; Products: DC:MSP",
+          "hash": "a73831be2e8527ce42a6696a36fc6638de196098d37ab4e005c5fa3ed179fc35",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2604.01|6cd389edcf65",
+          "title": "11.5.2604.01 · Enhancements · DC",
+          "date": "2026-01-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "HTTP DLL for EA agent and EA DS has been migrated to DC native code, allowing streamlined communication through the DC bin.\nType: Enhancements; Products: DC",
+          "hash": "807545127bb4b18bc42e19ed65e1c812aa0bc6648319da11f5c31c74f0ed8291",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2604.01|1d9d2df95dbf",
+          "title": "11.5.2604.01 · Enhancements · DC",
+          "date": "2026-01-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Custom Reports now support Experience Variables from DEX, with compatibility for Group By and Aggregation operations.\nType: Enhancements; Products: DC",
+          "hash": "31f8f1cf3f5498b4de9f2898cf37ea6bb91a79b299ba19997999d443079ffd2e",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2604.01|4a9d6a9389c6",
+          "title": "11.5.2604.01 · Enhancements · DC",
+          "date": "2026-01-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Endpoint Central now supports Power BI integration, enabling data synchronization for enhanced reporting and analysis.\nType: Enhancements; Products: DC",
+          "hash": "58f40f08a08e4a40d605f286d62a48fb9eddce661d97dd6f89632f6f6c840127",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2604.01|ded66146c21f",
+          "title": "11.5.2604.01 · Enhancements · DC:MSP",
+          "date": "2026-01-06",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Self Service Portal (SSP) on Mac now supports software upgrades by identifying installed versions and displaying the appropriate action based on the software's installation status.\nType: Enhancements; Products: DC:MSP",
+          "hash": "f3aa00e74c4682355c572a9cec790adbcba4ce61d38d9e8175ea79928678e33c",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2604.01|ffb535ead7fd",
+          "title": "11.5.2604.01 · BugFixes · DC:SS",
+          "date": "2026-02-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved the issue where \"All Users\" group is not displayed in Device Control's Temporary Access policy.\nType: BugFixes; Products: DC:SS",
+          "hash": "d6f47862ecf0df502bfe1de480be0e750ce57857327ac3b972d08e6ad03365e9",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2600.13|816c0e4d5dad",
+          "title": "11.5.2600.13 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2026-01-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue that prevented 'Office Click-to-Run Settings' from being applied.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "708ca2bbac2d628fce710c6337c1b5317bc62e24f25438ffaf4ad8a9dd90c320",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2600.13|78b9e7dee22a",
+          "title": "11.5.2600.13 · BugFixes · DC:SS",
+          "date": "2026-01-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved issue with blocking Bluetooth devices on macOS Tahoe in Device Control module.\nType: BugFixes; Products: DC:SS",
+          "hash": "7debf64dbf539fb48b9f60be90a105ee12b8b1f86f2fb6ac81f05381fdd919e8",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2600.11|74d6bf79161a",
+          "title": "11.5.2600.11 · BugFixes · DC:MSP",
+          "date": "2026-01-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Updated AD CS Template Security Recommendations - Review the updated Active Directory Certificate Services (AD CS) template [documentation](https://www.manageengine.com/mobile-device-management/how-to/secure-ndes-certificate-template-permissions.html) used for SCEP certificate distribution, and restrict any additional permissions to prevent unintended certificate usage.\nType: BugFixes; Products: DC:MSP",
+          "hash": "dffbaa50bb529125b5195b27a8e2139ed4937167624bf01cd4355d49cd987662",
+          "windows": "none"
+        },
+        {
+          "key": "11.5.2600.09|dcc086a2761d",
+          "title": "11.5.2600.09 · Enhancements · DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "date": "2026-01-02",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Alert message has been displayed to inform organizations about the upcoming end of support dates for legacy macOS.\nType: Enhancements; Products: DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "hash": "c77c838bbb1b2af9ad7bb86ac37a919258675d5cd135beede7407b10f180b413",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2544.01|bcc749eff1b8",
+          "title": "11.4.2544.01 · BugFixes · DC:MSP:SS",
+          "date": "2025-11-17",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with rendering managed computer summary page in Bitlocker module has been fixed.\nType: BugFixes; Products: DC:MSP:SS",
+          "hash": "66b55f4dfdc157b72cb8223d8b970b47a522fd507f8a1bc21800a0c043b1f495",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.12|ca8d0e841287",
+          "title": "11.4.2540.12 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2025-12-26",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue that caused Manual Patch Deployments with Microsoft 365 patches to remain in the “Draft Download – In Progress” status.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "faef7c7c12e946c42907c5d2293a95110689594662fc6045673838d25db51228",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.12|68a87859376c",
+          "title": "11.4.2540.12 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2025-12-26",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue affecting the deployment of Microsoft Defender Antivirus definition updates via Automate Patch Deployments.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "53a3420c551ad8fad10d7f5d1c85d22a9c1497d93f39911f9a2449ad3d1e1e63",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.09|f69e07d3bcfe",
+          "title": "11.4.2540.09 · BugFixes · DC:SS",
+          "date": "2025-12-18",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with EDLP policy deletion has been fixed.\nType: BugFixes; Products: DC:SS",
+          "hash": "27db4cbb538826773fd3708e8b5921b4fcb11e18443b975dc075911db8a3dfd0",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.09|49ac76e4f4b7",
+          "title": "11.4.2540.09 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2025-12-18",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue that caused the patch badge count to be displayed incorrectly in the side view.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "7151b57827472414da920c48f4f1070b74bab9d59b06593b8c0c58c257c61fbc",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.09|523784627a2e",
+          "title": "11.4.2540.09 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2025-12-18",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue that slowed down patch scanning and patch deployment processing on YUM-based Linux distributions\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "c0b54bf7b52a65e2f0ed54db1bd139e682cb0e56ebbb6a145f42f147efbe393f",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.05|cc944307f3ba",
+          "title": "11.4.2540.05 · BugFixes · ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "date": "2025-11-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed the issue where the new Entra ID domain overwrote the existing Workgroup domain when both had the same name.\nType: BugFixes; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "hash": "e648a2d2a9f3c8486db6b069002b74beac2ab09cc436750e7c5a46381e1b3a30",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.04|295c6a38aadd",
+          "title": "11.4.2540.04 · BugFixes · DC",
+          "date": "2025-11-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "In BitLocker, Issues related to Dynamic CG Deployment view has been fixed.\nType: BugFixes; Products: DC",
+          "hash": "f7cf3ffcf21293498618323b6fa9876b2d4ae76338b3ee040bcac285d21fcbf7",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.04|32491f9072c1",
+          "title": "11.4.2540.04 · BugFixes · DC",
+          "date": "2025-11-14",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed BitLocker lock-status issue that occurred when empty drive letters were returned.\nType: BugFixes; Products: DC",
+          "hash": "036e45c883886d7c7639f4748c5fd3705eb4701f49b59773d58795eb1efa9e0e",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.03|cc2c91bcb9b8",
+          "title": "11.4.2540.03 · BugFixes · DC",
+          "date": "2025-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where Fully Qualified Domain Name (FQDN) server URLs were not resolving correctly in application access requests in the Application Control module.\nType: BugFixes; Products: DC",
+          "hash": "1f9f73201a21bfed2ef20de8b5fc8cc78dced295d66508a603c9c38eeda56e70",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.03|05a7dd810c8f",
+          "title": "11.4.2540.03 · BugFixes · DC",
+          "date": "2025-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed issue with adding network paths, ensuring smooth application path configuration in the Application Control module.\nType: BugFixes; Products: DC",
+          "hash": "1b9d12994a1d458e588bbde24da4cf8aa482df201873d715a72176b1f55782e5",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.03|93c6c0e2468b",
+          "title": "11.4.2540.03 · BugFixes · DC",
+          "date": "2025-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue in displaying device block notification has been fixed in the Device Control Module.\nType: BugFixes; Products: DC",
+          "hash": "5fd9abb4594e44dd04386ed560e40ae67ec3cc24a7504ac33d8268bc4d53cb6b",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.03|2d0f32aeb4c5",
+          "title": "11.4.2540.03 · Enhancements · DC",
+          "date": "2025-11-13",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Increased the device exclusion limit to support up to 2000 devices in Secure USB configuration.\nType: Enhancements; Products: DC",
+          "hash": "32cfd83f13c61eb866d2517b0c837823ee503c59368a55654350fdb0d77fad20",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.01|c275911df846",
+          "title": "11.4.2540.01 · Enhancements · DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Bitlocker password protectors now include added sequence complexity, resulting in stronger passwords.\nType: Enhancements; Products: DC",
+          "hash": "d773b255cb18a0445440085b6a04ee8ac255f86f6bc80a5aedf1c0e794f5c2b4",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.01|712efd5d913d",
+          "title": "11.4.2540.01 · Enhancements · DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Added Duration of Access field in mail templates, providing admins clearer context on temporary access approvals in the Device Control module.\nType: Enhancements; Products: DC",
+          "hash": "52056431129965f6fcf1e3ada9aa1dc961f66db5b24865d2c8ac959e19cf9a4e",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.01|b49d5cd436a5",
+          "title": "11.4.2540.01 · BugFixes · DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with Bitlocker recovery key rotation has been resolved\nType: BugFixes; Products: DC",
+          "hash": "4647f65bb400761c92d847eb6a00be7436b3a9f226d0e0faa843a0b6f2cdeee9",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2540.01|6f1edbb97ac0",
+          "title": "11.4.2540.01 · BugFixes · DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved issue with blocking file read during encryption, ensuring normal operations continue without disruption in the Device Control module.\nType: BugFixes; Products: DC",
+          "hash": "47c476ec81293a9aad0d09e08ec60341ae4ea8de4bf30c883158014db02de5fb",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.01|7677a611b882",
+          "title": "11.4.2540.01 · BugFixes · DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with usb blocking in macOS devices has been resolved in the Device Control Module.\nType: BugFixes; Products: DC",
+          "hash": "a75fa75a8ab6556769eb8a8410ddfa1c2514d75fba01f3f3d4d0e5c7318becf9",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2540.01|9cd135e7d51c",
+          "title": "11.4.2540.01 · BugFixes · DC:PMP:VMP",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where post-deployment reboots were not disabled on Linux endpoints after the associated task was suspended or deleted.\nType: BugFixes; Products: DC:PMP:VMP",
+          "hash": "fc1afa873410d7332f8e3311d99c3c7011a703747b2c63249f088ea31e3fcab9",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2535.01|74388155f759",
+          "title": "11.4.2535.01 · Features · DC",
+          "date": null,
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced Alerts to enable real-time notifications for performance issues\nType: Features; Products: DC",
+          "hash": "5aee4af99222eb306a957bbf4f61cc235677aa5774e22dc2de15086913996c01",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2535.01|4d1647e700f1",
+          "title": "11.4.2535.01 · BugFixes · DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with retaining recovery keys of unmanaged computers has been fixed in the BitLocker module.\nType: BugFixes; Products: DC",
+          "hash": "c17a384ab38622b7505a8bda35f663c8332c2a8e5fbea5e19926251172e31af4",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2535.01|51d78fba6faa",
+          "title": "11.4.2535.01 · Enhancements · PMP:VMP:DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "macOS update notification UI and workflow enhanced for OS updates.\nType: Enhancements; Products: PMP:VMP:DC",
+          "hash": "551475291eff57c8414a6c86accc5f340a23e8ca5cd35e75e46740f38137f4b7",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2535.01|a381c0dc4eae",
+          "title": "11.4.2535.01 · Enhancements · DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing Export and Import functionality for the Application Group in the Application Control module.\nType: Enhancements; Products: DC",
+          "hash": "63c12a0398a6216f0001cd003e492fa7a870d63db82a1aa7e0b6c95e313cb4e9",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|da47aac54854",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue with the 'Alternatively browse for a file' option not working on the Temporary Access Portal in macOS under the Device Control module has been resolved\nType: BugFixes; Products: DC",
+          "hash": "8004e23cca77f28f14657891ec74b4e26a9a05cc6ea60230ee6d5cbfb4b29bd7",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|1169ef8f4c6d",
+          "title": "11.4.2533.01 · Enhancements · DC:SS",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Endpoint DLP now supports OCR, enabling detection of sensitive content within images.\nType: Enhancements; Products: DC:SS",
+          "hash": "dee74be9ef233a6bd9d4dc22b87b600cbe22d586f67ad6efb79a0747d36c46f6",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|0c8fc97de62c",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved printing issue with trusted printers in Endpoint DLP.\nType: BugFixes; Products: DC",
+          "hash": "462990d3eaf9d9db459d39c13ba624a2a584cd052a3d7ffaa6728e65ff540691",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|1393fd1b678b",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where previously blocked peripheral devices were not allowed after policy modification in Secure USB has been fixed\nType: BugFixes; Products: DC",
+          "hash": "72d724045d69d5d1e651f01b43db274a0998b5eba600d6c14716150e755fe8db",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|c1c6effae680",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue where existing agents were not being added when retrial was enabled for Endpoint Security has been fixed\nType: BugFixes; Products: DC",
+          "hash": "ce540d65a204a2535d660e269fd33a15ad965b1a207dc4b5aa143c3ac116b91a",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|e28a37520cd9",
+          "title": "11.4.2533.01 · Enhancements · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Endpoint Central now supports macOS 26 Tahoe.\nType: Enhancements; Products: DC",
+          "hash": "5ec0d28dd8f1351045095f510b9621abe8d421583670e82c720469b2056372d4",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|3cdba1980a97",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "TPM with PIN and TPM with enhanced PIN detection have been improved in the BitLocker module\nType: BugFixes; Products: DC",
+          "hash": "b999b0aa041ffe306f0181e5be7e22d604c823a618f604602f95ba24bf8a9217",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2533.01|7683d03eedb9",
+          "title": "11.4.2533.01 · Enhancements · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Endpoint Central MSP now supports macOS 26 Tahoe.\nType: Enhancements; Products: DC",
+          "hash": "baa670ff58183d4990c9df459b79762ada7965490a77b80900de5d48bedfdf0e",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|3cb50242161d",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue with 'Do Not Show Again' option in Application Control.\nType: BugFixes; Products: DC",
+          "hash": "976f92db962de220c57f84fb834f51225a503eb388e62f5825f9799437412901",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|e44e6ffe014f",
+          "title": "11.4.2533.01 · BugFixes · DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Removed duplicate entries in the Discovered Store Applications report of the Application Control module.\nType: BugFixes; Products: DC",
+          "hash": "f64a29cbe77ca83be6518918f4e12413f9e87d99f83278041ff29633026ca692",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2533.01|d4f7bb844b66",
+          "title": "11.4.2533.01 · BugFixes · DC:PMP:VMP",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed incorrect system listings in the Automate Patch Deployment feature.\nType: BugFixes; Products: DC:PMP:VMP",
+          "hash": "1653b22b04fd4a4d38b2f05c8c91a928c37189767a2b1ddcf0cc739709109750",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.03|fcdcca56b010",
+          "title": "11.4.2528.03 · Features · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "DEX Manager add-on is now generally available.\nType: Features; Products: DC",
+          "hash": "6c01e89b05c3d666057294afddfd3a0b9cb8cf08af4a3b2410c3db281093221e",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|8a06eb7f3ac8",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Modifying Remote Control option now redirects to device-specific privacy settings, ensuring proper configuration for personal and corporate devices.\nType: Enhancements; Products: DC",
+          "hash": "fdb73a1ff9af212fd29600f9b6d7522ce3d37c2ba21d1ad10fccb6436fa547af",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|d5f0b626b990",
+          "title": "11.4.2528.01 · BugFixes · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where the domain (mdm.manageengine.com) unreachability banner did not close automatically after the network was restored.\nType: BugFixes; Products: DC",
+          "hash": "c56c364eba55684b5f2d433c7a51bb446c500023d1e2f9f108c63b2250fbab98",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|72ea5aefc6bd",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Device and user-specific certificate provisioning is now supported under Windows SCEP profile.\nType: Enhancements; Products: DC",
+          "hash": "f91b099dd345af38b688ce136f12175720ee53838568b49a87673cc468352cf8",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2528.01|a0bac6386b4c",
+          "title": "11.4.2528.01 · Enhancements · ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced an intermediate Staged view to automatically manage inactive computers, enabling seamless transitions between managed and unmanaged states based on computer activity\nType: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "hash": "27587bd6fe17f06b69627ded9818580daf5d9ba5a3b59e63a9998bf0521fb7a4",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|508b49b17d81",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing a new technician role to manage trusted devices in the Device Control module.\nType: Enhancements; Products: DC",
+          "hash": "81d4fdabc4e344e57816e4882ad3dedad21c84e70aa443bba23577e7e0a42698",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|8bfcd24520c7",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Key Storage Provider (KSP) can now be configured using the Windows SCEP profile.\nType: Enhancements; Products: DC",
+          "hash": "79d5874a381abd948c1c1cc6831c574262b0528f84a90e9396a86b70cefa77f1",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2528.01|8199b00d2fbd",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Pre-installed apps are now displayed under inventory only when a device is enrolled.\nType: Enhancements; Products: DC",
+          "hash": "4ecf5879fe1a3c81c6d442b41ddc7a80ca6ba21f20fa570d77153b274fe05194",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|d8ee238bb73c",
+          "title": "11.4.2528.01 · Enhancements · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The SGS authentication flow has been enhanced with API key integration, providing improved security, and increased operational efficiency.\nType: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "1b0805d9b1d894dbaf9c0e0b927588957a1682fbbda01cbe80d087059eb9e297",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|aacd4baebbff",
+          "title": "11.4.2528.01 · Enhancements · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Users can now configure automatic collection and upload of log files based on detected issues\nType: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "23995f731b9703af85f81b2a784a0997c8c60b14cd21b4928a7416fbe6657abc",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2528.01|1bacf76725e5",
+          "title": "11.4.2528.01 · Enhancements · DC",
+          "date": "2025-08-20",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Support for Disk Encryption status details is now available for Linux Machines.\nType: Enhancements; Products: DC",
+          "hash": "af0ad6c9d1b0275645eb362922c5cddbf1ee816dd464d70c0578f776bad47341",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|d0f858b295f9",
+          "title": "11.4.2526.01 · BugFixes · DC:DCP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue where temporary access was not functioning when its name was saved in a non-English language has been fixed in Device Control module.\nType: BugFixes; Products: DC:DCP",
+          "hash": "2b82b6eef17ce5805794eb1efbbe09afc369adbd5c271c1017ad37931ec0fd10",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|50a4c751ad68",
+          "title": "11.4.2526.01 · BugFixes · DC:PMP:VMP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue preventing PDF export of the 'Test & Approve' and 'Automate Patch Deployment' tasks.\nType: BugFixes; Products: DC:PMP:VMP",
+          "hash": "a243b2eb17cc834f7d287bdc434702309a954906f399848e45879592f2e7d000",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|bc22d818706c",
+          "title": "11.4.2526.01 · BugFixes · DC:PMP:VMP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue affecting the download/deployment failure notification in 'Automate Patch Deployment' tasks.\nType: BugFixes; Products: DC:PMP:VMP",
+          "hash": "15fa9f20bd877a7345f5e981e89391bbf1d2f3d0f56bef0810d2c25d961a1e23",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|7d05b2d58819",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Access control issue in Temporary access portal has been fixed in Device Control Module.\nType: BugFixes; Products: DC",
+          "hash": "5a7a9decd9d2fbd62c13b9eb6f74e1eb2e45bff6df7a61f0ac493c094601702a",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|7b7e54a8a054",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Removed sensitive file overlay icon upon DLP policy removal.\nType: BugFixes; Products: DC",
+          "hash": "e515db4f3fd95434ef723e89e32bb0643035b6718d65040e577799ad9cf041ad",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|577a823a9935",
+          "title": "11.4.2526.01 · BugFixes · DC:DCP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue with domain fetching in the USB policy report has been fixed.\nType: BugFixes; Products: DC:DCP",
+          "hash": "71601d24ced69da64478dc9e90f368259ebc334bcf731d441402e4f367751f17",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|8585a6a66da2",
+          "title": "11.4.2526.01 · BugFixes · ACP:DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue where Just-in-Time access was not working for store apps when the parent executable was whitelisted has been fixed in Application Control module.\nType: BugFixes; Products: ACP:DC",
+          "hash": "c7c8234b68e754aa6b8cf16d955b7263dbe1dc7ad15a9ae382aaf2653cc1e44e",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|2cc91ae2bc6b",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue where recovery key update time was displayed despite the absence of the recovery key has been fixed in bitlocker module\nType: BugFixes; Products: DC",
+          "hash": "16515ce5e0bbc6abfa82d243c83b3e8f552f06c91069d2f9064be9a682a7e2b4",
+          "windows": "medium"
+        },
+        {
+          "key": "11.4.2526.01|13fbb4d1bde2",
+          "title": "11.4.2526.01 · BugFixes · DLP:DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Issue where log folders were getting created at random locations in EDLP module has been fixed\nType: BugFixes; Products: DLP:DC",
+          "hash": "9130d7f1a91b14ada7cc167ab641f8b40f27b76b6a283d6f48d79a65448c43ed",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|d173823693bb",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Incorrect SIM card details previously displayed in the Inventory section have now been fixed.\nType: BugFixes; Products: DC",
+          "hash": "52f598473a2e416c6bdb745a634d50e2abfbffc921db53bf7814f48e6fb94470",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|ab97c67e8e0e",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed missing Team ID for Apple binaries and applications in macOS Application Control.\nType: BugFixes; Products: DC",
+          "hash": "8307e14cf120d39399bd5a60fbdd78102c2b64ddc7cd9e0500071069f7c89c6a",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|385cc5f10dd2",
+          "title": "11.4.2526.01 · BugFixes · DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Custom fields are now supported in Security Addon modules for enhanced configurability.\nType: BugFixes; Products: DC",
+          "hash": "db39155a2c5c8e8186856ac6aa7390ee2ec1a6b2fdbc927cc60b6b87d563578f",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|528e2979815b",
+          "title": "11.4.2526.01 · BugFixes · DCP:DC",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Access control issue in Temporary access portal has been fixed.\nType: BugFixes; Products: DCP:DC",
+          "hash": "1d0bdfb031b34ba133b2365c6302aeb3d17b584a7374c28cdba1cb4b8f5f0ed7",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|a89ff7db3444",
+          "title": "11.4.2526.01 · BugFixes · DC:PMP:VMP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue preventing the upload of Red Hat Linux and SUSE patches in closed network environments.\nType: BugFixes; Products: DC:PMP:VMP",
+          "hash": "4f02497c9e84b5fbf571a7ff70993d96f0c4f5d7d28c978f87383ba25b0855be",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|55cb471207d6",
+          "title": "11.4.2526.01 · BugFixes · DC:DCP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved an issue where the 'All Users' group was not displayed during creation or modification of Temporary Access policies in DCP module.\nType: BugFixes; Products: DC:DCP",
+          "hash": "7b38a424dc8657165aea948fc24753b669fbc870e1e1ee8f5d49b5e50ab4dfa2",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|aaedcd22ae57",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now allow Android system apps such as Camera, Gallery, Calendar, Email, Contacts to appear in the Work Profile through the Workspace Security settings in the Android profile.\nType: Enhancements; Products: DC:MSP",
+          "hash": "513b92ed576df854c2f45a408deb9f4059758187fc9c2bc6a06cc18255e36c13",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|b96106c66f0b",
+          "title": "11.4.2526.01 · BugFixes · DC:DLP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Revamped the application restart toast notification in Endpoint DLP module for improved clarity and user experience\nType: BugFixes; Products: DC:DLP",
+          "hash": "4487ba8e4fad9e4fda7732cc79233765fe31c43964753d7a2cd7097563f8d554",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|f4210adc4235",
+          "title": "11.4.2526.01 · Features · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced auto-upgrades for minor fixes ensuring seamless Central Server maintenance without manual intervention.\nType: Features; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "8623f4a54176563ec62277787720fb6620d76765ae072c904e99d47d7c8ee02a",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|0a129cf76f9c",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now view the summary of details configured in the OS update policy in MDM.\nType: Enhancements; Products: DC:MSP",
+          "hash": "9b56357c87af09daa7675259fdc974f86a340641bb6a54217e454677462a17d4",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|a214a3f9d196",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now specify which browser should be used to open a particular Android web shortcut\nType: Enhancements; Products: DC:MSP",
+          "hash": "72a609e143322910a9da6d87ec9f5c8d7515eb36c7bbea984a9f04ae53d42aa5",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|42dc461e6721",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now set separate wallpapers for portrait and landscape orientations in the Android Asset Tag profile\nType: Enhancements; Products: DC:MSP",
+          "hash": "4422cdd5baf3c1d41132cb7fd7be0b953e9d4bf1a03b785907de560d0d9b14c2",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|fe3c8a469de4",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now restrict users from adding specific accounts (e.g., Google, Samsung, Gmail Exchange, Samsung Exchange, etc.) using the Android Restriction profile\nType: Enhancements; Products: DC:MSP",
+          "hash": "e7cfe3ea020d38d1ee746653c0a8c07a16585376f8d572a14ee4bd12ba99b654",
+          "windows": "none"
+        },
+        {
+          "key": "11.4.2526.01|f490a61400ab",
+          "title": "11.4.2526.01 · Enhancements · DC:MSP",
+          "date": "2025-07-28",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "You can now restrict users from accessing personal accounts in the Play Store using the Android Restriction profile.\nType: Enhancements; Products: DC:MSP",
+          "hash": "6159df972c47022f621311e4f0318a477f2ff4a524375d2943a320ffa664f82d",
+          "windows": "none"
+        }
+      ],
+      "changed": [
+        {
+          "key": "11.5.2627.56|c566201ce513",
+          "title": "11.5.2627.56 · Enhancements · ALL",
+          "date": "2026-10-01",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The agent executables across all modules have been signed with a new digital certificate to maintain trusted verification after the existing certificate expires.\nType: Enhancements; Products: ALL",
+          "hash": "0158a9320c12f18b2587d01e91a8ea27c7fad673c861f71aa0094f83829f9b72",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-07"
+        },
+        {
+          "key": "11.5.2627.57|ebada93deb1d",
+          "title": "11.5.2627.57 · BugFixes · DC:MSP:BSP",
+          "date": "2026-10-07",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The issue with Google Credential Provider for Windows sign-up has been fixed.\nType: BugFixes; Products: DC:MSP:BSP",
+          "hash": "11b0cac50779ec8a44e28c3c630633caab77b2db6a695d220752bc37990eb8e3",
+          "windows": "medium",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-10"
+        },
+        {
+          "key": "11.5.2627.57|fc9beca026cf",
+          "title": "11.5.2627.57 · BugFixes · DC:SS:MSP:PMP:VMP",
+          "date": "2026-10-07",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue where, with the N-1 setting configured, a Linux patch could be wrongly marked as installed when a lower or superseded version of the same package was deployed in the same task.\nType: BugFixes; Products: DC:SS:MSP:PMP:VMP",
+          "hash": "126bad6a4ff9a5af47793b486d5390a01407f126c5955ab256d6c9f587b008dc",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-10-10"
+        },
+        {
+          "key": "11.5.2627.54|a5a8009b51e7",
+          "title": "11.5.2627.54 · BugFixes · DC:MSP:SS",
+          "date": "2026-09-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue with displaying Application Control elevation toast message.\nType: BugFixes; Products: DC:MSP:SS",
+          "hash": "1d0c0852a77ef3e02fa8e8c38dc77d376ce1bafad9717c97f4ebfa9c92bd432a",
+          "windows": "none",
+          "addedLines": [
+            "Type: BugFixes; Products: DC:MSP:SS"
+          ],
+          "removedLines": [
+            "Type: BugFixes; Products: DC:MSP:SS:ACP"
+          ],
+          "prevDate": "2026-09-21"
+        },
+        {
+          "key": "11.5.2622.01|dcc7eada91be",
+          "title": "11.5.2622.01 · Enhancements · DC:MSP:SS:VMP",
+          "date": "2026-05-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "System Quarantine Policy now supports target mapping for Dynamic Custom Groups.\nType: Enhancements; Products: DC:MSP:SS:VMP",
+          "hash": "d571cfd44ff7c029a7e49bb750c430c29dc2df73cc6ea7d7572709069497ebae",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: DC:MSP:SS:VMP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: DC:MSP:SS"
+          ],
+          "prevDate": "2026-05-21"
+        },
+        {
+          "key": "11.5.2622.01|1178b93563c4",
+          "title": "11.5.2622.01 · Enhancements · DC:MSP:SS:VMP",
+          "date": "2026-05-21",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "System Quarantine Policy now supports patch approval status filter in OS Patch rule criteria.\nType: Enhancements; Products: DC:MSP:SS:VMP",
+          "hash": "ec26362d4f2456d759cd0b7c99b85455dff114ac88c5904c342ee4cce30d344b",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: DC:MSP:SS:VMP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: DC:MSP:SS"
+          ],
+          "prevDate": "2026-05-21"
+        },
+        {
+          "key": "11.5.2618.02|4be896cfbd97",
+          "title": "11.5.2618.02 · BugFixes · DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "date": "2026-05-15",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed integration issue between Endpoint Central and ServiceDesk Plus when FIPS mode is enabled.\nType: BugFixes; Products: DC:MSP:PMP:VMP:RAP:ACP:DCP:SS",
+          "hash": "9ba1e9faec73a4e1c8f98b62bdd63d780e78b944a2b67415cee4565ef3d1f83f",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-05-14"
+        },
+        {
+          "key": "11.5.2616.04|9c33ba78b643",
+          "title": "11.5.2616.04 · BugFixes · DC:MSP:PMP:VMP:SS",
+          "date": "2026-05-08",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed incorrect vulnerability detection on Linux caused by epoch version format not being handled in package version comparison.\nType: BugFixes; Products: DC:MSP:PMP:VMP:SS",
+          "hash": "836f88e853efbce6be8e9c19e976605a79bb0bca7fd789e1917378f55a1c957a",
+          "windows": "none",
+          "addedLines": [
+            "Type: BugFixes; Products: DC:MSP:PMP:VMP:SS"
+          ],
+          "removedLines": [
+            "Type: BugFixes; Products: DC:MSP:VMP:SS:PMP"
+          ],
+          "prevDate": "2026-05-08"
+        },
+        {
+          "key": "11.5.2605.07|7568a48b0ec4",
+          "title": "11.5.2605.07 · BugFixes · DC",
+          "date": "2026-03-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed an issue in DEX where PPM execution failed due to the score summary table column constraint limit.\nType: BugFixes; Products: DC",
+          "hash": "0db446c6fff599816c4bb2df3234d989bb4149df7663588ac378fd1db4c54240",
+          "windows": "none",
+          "addedLines": [],
+          "removedLines": [],
+          "prevDate": "2026-03-12"
+        },
+        {
+          "key": "11.4.2540.01|b34615006cb5",
+          "title": "11.4.2540.01 · Enhancements · ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Approval settings have been improved to trigger re-approval for agents exhibiting suspicious behaviour.\nType: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "hash": "95ffcfb818a7b929bfa67d845f0ed1701c41794af59545b39d290b151d984fa3",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:VMP:RAP"
+          ],
+          "prevDate": "2025-11-12"
+        },
+        {
+          "key": "11.4.2540.01|876b98fa77da",
+          "title": "11.4.2540.01 · Enhancements · PMP:VMP:DC",
+          "date": "2025-11-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced CLI support for the self-service portal in Linux.\nType: Enhancements; Products: PMP:VMP:DC",
+          "hash": "88746cf781dffa426b063afd4a3835923dfbdfee855cee61cae8277ea322bf97",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: PMP:VMP:DC"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: DC:PMP:VMP"
+          ],
+          "prevDate": "2025-11-12"
+        },
+        {
+          "key": "11.4.2535.01|820317021e8a",
+          "title": "11.4.2535.01 · Enhancements · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introduced customizable criteria patterns, platform-independent filters, new operators, multi-select support, real-time preview, and Linux platform support for Dynamic Custom Groups.\nType: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "cb45804f7209501e2acae0a32c8211ad0604bd915141dd4745cbbf3b1fb3b7c8",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:VMP:RAP"
+          ],
+          "prevDate": "2025-11-11"
+        },
+        {
+          "key": "11.4.2535.01|4f8d9b4a6a11",
+          "title": "11.4.2535.01 · BugFixes · RAP:DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Fixed Linux Terminal bug preventing pseudo-terminal sessions from starting.\nType: BugFixes; Products: RAP:DC",
+          "hash": "c4bd1ce6bba09e70314ac643f861701577f26de2517afe434e388abadde41d78",
+          "windows": "none",
+          "addedLines": [
+            "Type: BugFixes; Products: RAP:DC"
+          ],
+          "removedLines": [
+            "Type: BugFixes; Products: DC:RAP"
+          ],
+          "prevDate": "2025-11-11"
+        },
+        {
+          "key": "11.4.2535.01|69a957e74f17",
+          "title": "11.4.2535.01 · BugFixes · RAP:DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Resolved environment dependency issues causing Linux ARM Remote Control and Terminal to fail.\nType: BugFixes; Products: RAP:DC",
+          "hash": "f98d7de2dcd7d58ab1dbad06b753468a49da7b9a3a0edf4c71b184a52c225f8a",
+          "windows": "none",
+          "addedLines": [
+            "Type: BugFixes; Products: RAP:DC"
+          ],
+          "removedLines": [
+            "Type: BugFixes; Products: DC:RAP"
+          ],
+          "prevDate": "2025-11-11"
+        },
+        {
+          "key": "11.4.2535.01|c7a7aadbabe4",
+          "title": "11.4.2535.01 · BugFixes · ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "The tika-core.jar has been upgraded to the version 3.2.2 to address CVE-2025-54988\nType: BugFixes; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP",
+          "hash": "91ea9d77b7055f36383da87fea827a6586a2888c166bd836f644db1f52f8ecbc",
+          "windows": "none",
+          "addedLines": [
+            "Type: BugFixes; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP"
+          ],
+          "removedLines": [
+            "Type: BugFixes; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:VMP:RAP"
+          ],
+          "prevDate": "2025-11-11"
+        },
+        {
+          "key": "11.4.2535.01|fcff0d5a25fa",
+          "title": "11.4.2535.01 · Features · PMP:VMP:DC",
+          "date": "2025-11-11",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Made a few improvements to the System and Remote Office Compliance Reports.\nType: Features; Products: PMP:VMP:DC",
+          "hash": "458d1a20668b77ebe6fce11128b07e3c5f7592975ff67d26392785bad268a7b9",
+          "windows": "none",
+          "addedLines": [
+            "Type: Features; Products: PMP:VMP:DC"
+          ],
+          "removedLines": [
+            "Type: Features; Products: DC:PMP:VMP"
+          ],
+          "prevDate": "2025-11-11"
+        },
+        {
+          "key": "11.4.2533.01|d95ee524f0d8",
+          "title": "11.4.2533.01 · Enhancements · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing Device Warranty in Inventory, a view that lists all the supported vendors from whom the warranty details are fetched automatically.\nType: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "54a1eb3eef131248a1c293501fe1bee7910a38bad5729e52435878b1a8835dcc",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:VMP:RAP"
+          ],
+          "prevDate": "2025-09-12"
+        },
+        {
+          "key": "11.4.2533.01|a98efaf2d9db",
+          "title": "11.4.2533.01 · Enhancements · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Tomcat has been upgraded from 9.0.102 to 9.0.107.\nType: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "85f57346e9ffb8f9d13b3441a66fae1534111a7125e59ce44b9db3d5ba2bb967",
+          "windows": "none",
+          "addedLines": [
+            "Type: Enhancements; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP"
+          ],
+          "removedLines": [
+            "Type: Enhancements; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP"
+          ],
+          "prevDate": "2025-09-12"
+        },
+        {
+          "key": "11.4.2533.01|54f6046d14d6",
+          "title": "11.4.2533.01 · Features · PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Introducing synchronization support for Microsoft Entra (Azure) groups, enhancing Entra integration capabilities.\nType: Features; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP",
+          "hash": "abf4387630f64efd0e650c86bdefac5913f801bf7e61a69c2b5cb83d68d3436a",
+          "windows": "none",
+          "addedLines": [
+            "Type: Features; Products: PMP:RAP:VMP:ACP:ARW:BSP:DC:DCP:DLP"
+          ],
+          "removedLines": [
+            "Type: Features; Products: ACP:ARW:BSP:DC:DCP:DLP:PMP:RAP:VMP"
+          ],
+          "prevDate": "2025-09-12"
+        },
+        {
+          "key": "11.4.2533.01|7cb271f0c052",
+          "title": "11.4.2533.01 · Features · PMP:DC",
+          "date": "2025-09-12",
+          "url": "https://www.manageengine.com/products/desktop-central/hotfix-readme.html",
+          "text": "Now integrate with Qualys for real-time and comprehensive vulnerability assessment and remediation.\nType: Features; Products: PMP:DC",
+          "hash": "fc669ef123a3f3c42aa93e5b0b34c65a39309370d97dd361957fac825790ab1f",
+          "windows": "none",
+          "addedLines": [
+            "Type: Features; Products: PMP:DC"
+          ],
+          "removedLines": [
+            "Type: Features; Products: DC:PMP"
+          ],
+          "prevDate": "2025-09-12"
+        }
+      ],
+      "ms": 449
+    }
+  ]
+}

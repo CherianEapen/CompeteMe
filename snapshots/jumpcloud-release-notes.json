@@ -2,12 +2,66 @@
  "id": "jumpcloud-release-notes",
  "vendor": "JumpCloud",
  "kind": "html-sections",
- "fetchedAt": "2026-11-16T04:30:10.923Z",
+ "fetchedAt": "2026-12-01T03:22:49.564Z",
  "meta": {
   "url": "https://jumpcloud.com/support/release-notes-2026",
-  "headings": 77
+  "headings": 84
  },
  "items": [
+  {
+   "key": "November 30, 2026",
+   "title": "November 30, 2026",
+   "date": "2026-11-30",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-30-2026",
+   "text": "Enhancement: AI Gateway Access for Custom Admin Roles (Public Preview)\nFeature: AI Gateway\nYou can now grant AI Gateway access through a custom Admin role. Under Agent Management, choose View for admins who need read-only access or Full Access for admins who manage MCP servers and authorized AI clients.\nSee Custom Admin Roles to learn more.",
+   "hash": "0f40e31344a4f5d5c302fcb77e5a8ad9eca02820ad8db3f9d60af2480bda99a1",
+   "windows": "none"
+  },
+  {
+   "key": "November 27th, 2026",
+   "title": "November 27th, 2026",
+   "date": "2026-11-27",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-27th-2026",
+   "text": "Enhancement: Reference Documentation Update and Python SDK (1.1.0)\nFeature: Directory Insights API\nWe’ve made the following updates to the Directory Insights API reference:\nThe organization context is described as an optional x-org-id header on relevant operations (for example when an MSP or provider admin selects an organization). Calling the API over HTTP is unchanged — use the same headers and endpoints as before.\nMSP/provider multi-org: The API reference examples show multiple organization IDs in one x-org-id header as a comma-separated list (for example, idA,idB,idC). This is a documentation clarification only; request behavior is unchanged.\nThe Python SDK for Directory Insights has been updated to version 1.1.0. Pass organization context with the x_org_id argument on each method instead of setting it on the API key configuration.",
+   "hash": "3d73a5ce106cc266f1e6e0edae3231870c24191b6e8cf7ced3c57377c672cb12",
+   "windows": "none"
+  },
+  {
+   "key": "November 23rd, 2026",
+   "title": "November 23rd, 2026",
+   "date": "2026-11-23",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-23rd-2026",
+   "text": "Enhancement: App Catalog Updates\nFeature: Software Management\nWe've added the following apps to the JumpCloud App Catalog since November 9, 2026.\nmacOS\nDeepL\nElevate24\nFathom\nLogi Tune\nLucidLink\nMattermost\nUTM\nWacom Tablet\nYubico Authenticator\nZen Browser\nWindows\n.NET Desktop Runtime 9\nEverything\nexacqVision Client\nFoxit PDF Editor\nGCompris Educational Software\nLucidLink\nMattermost\nWacom Tablet\nYubico Authenticator\nSee JumpCloud App Catalog Applications for macOS and JumpCloud App Catalog Applications for Windows to learn more.",
+   "hash": "60aece38cee43781b643094747567398b7fa1b6151f55ba1dacc1c35dd8ccf63",
+   "windows": "medium"
+  },
+  {
+   "key": "November 20th, 2026",
+   "title": "November 20th, 2026",
+   "date": "2026-11-20",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-20th-2026",
+   "text": "Enhancement: Separate Enforcement Settings for Major and Minor macOS Updates\nFeature: Patch Management\nThe declarative device management (DDM) policy for Automatic macOS Updates now lets you configure enforcement for major OS upgrades and minor OS updates separately.\nIndependent enforcement: Enable or disable automatic enforcement separately for major OS upgrades and minor OS updates.\nSeparate grace periods and enforcement times: Set a grace period and local enforcement time for each update type.\nFlexible rollout: Keep enforcing minor OS updates while you delay automatic enforcement of a major OS upgrade.\nIf automatic enforcement was enabled in an existing policy, both update types will be enforced using that policy's existing grace period and enforcement time. If automatic enforcement was disabled, both options will be disabled.\nSee Create a DDM-Based macOS Patch Policy to learn more.",
+   "hash": "252d7b66be8385bb38cb894d9831ed4581ffb78c779e803a6e5ce20f3805b2ef",
+   "windows": "none"
+  },
+  {
+   "key": "November 19th, 2026",
+   "title": "November 19th, 2026",
+   "date": "2026-11-19",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-19th-2026",
+   "text": "New: Apple Restrictions Policy for macOS and iOS/iPadOS Devices\nFeature: Policy Management\nStreamline Apple device management by configuring restrictions for macOS or iOS/iPadOS through a single, unified policy. You can now effortlessly customize controls across system settings, privacy and security, biometrics, iCloud, and Apple Intelligence & Siri, conveniently from one central place.\nConsolidated policy: Manage restrictions in one Restrictions policy under Device Management > Policy Management.\nGranular controls: Expands coverage across system configuration, privacy, biometrics, iCloud, Apple Intelligence & Siri, and more.\nMDM requirement: Requires Apple MDM enrollment. Availability depends on OS version, enrollment type, and supervision.\nAvoid conflicts: Do not manage the same restriction across multiple policies to prevent unexpected behavior.\nSee Create a Mac Restrictions Policy and Create an iOS/iPadOS Restrictions Policy to learn more.",
+   "hash": "3b6724caa0c065c3b45723ee2bd99dbc3abf6c620a4beb01fff56dc9ae9f69bf",
+   "windows": "none"
+  },
+  {
+   "key": "November 16th, 2026",
+   "title": "November 16th, 2026",
+   "date": "2026-11-16",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-16th-2026",
+   "text": "Enhancement: Notification Channels, Service Accounts, and Connectors tabs in Settings\nFeature: Admin Portal\nThe Notification Channels, Service Accounts, and Connectors tabs in Settings have a refreshed look with minor copy updates. Your settings work exactly as before.\nSee Settings in the Admin Portal to learn more.",
+   "hash": "5caa28518ef8f08b96988a9dfb851b515d4102686362df603f11803b8b46a7ce",
+   "windows": "none"
+  },
   {
    "key": "November 12th, 2026",
    "title": "November 12th, 2026",
@@ -16,6 +70,15 @@
    "text": "Enhancement: Name override for SCIM groups\nFeature: SSO Applications (SCIM)\nYou can keep your JumpCloud group names for internal standards and send the group name each application expects. On the application’s User Groups and Agent Groups tab, use Show In App As to set a name override when provisioning is active and group management is enabled.\nSet a different group name per application without changing the JumpCloud group name.\nUse Save to store the override in JumpCloud, or Save and sync to update the application right away.\nShow In App As value takes priority over Group Export Attribute Mapping when both define a group display name for the same group.\nSee Improved SSO and SCIM Applications Experience and Integrate with Custom SCIM to learn more. For a specific application, see that application’s article in the JumpCloud Help Center.",
    "hash": "a9aaefe4b22da6e219e936112b8ba63e90f69664b4fb886f50e6e05f046f8aae",
    "windows": "none"
+  },
+  {
+   "key": "November 11th, 2026",
+   "title": "November 11th, 2026",
+   "date": "2026-11-11",
+   "url": "https://jumpcloud.com/support/release-notes-2026#november-11th-2026",
+   "text": "Enhancement: App Catalog Updates\nFeature: Software Management\nWe've added the following apps to the JumpCloud App Catalog since October 7, 2026.\nmacOS\nAffinity\nCleanShot X\nClip2Net\nClockify\nGhostty\nGitKraken\nIINA\nKeka\nKeybase\nLens\nMaccy\nMozilla SeaMonkey\nNitro PDF Pro\nOpenWhispr\npgAdmin\nRancher Desktop\nRectangle\nRingCentral\nSizeUp\nSplashtopStreamer\nTeamViewer\nTigerVNC\nUniFi Endpoint\nVysor\nWispr Flow\nZoom Rooms\nWindows\n.NET Desktop Runtime 8\nAffinity\nAltova XMLSpy\nASP.NET Core Runtime 9\nAutoIt\nBandicam\nBandicut\nBeyond Compare\nBIMvision\nBitvise SSH Client\nBloomberg Terminal\nBlueGriffon\nChatGPT (Unified)\nClip2Net\nClockify\nKeybase\nLens\nMozilla SeaMonkey\nPDFsam Basic\nTeamViewer\nTigerVNC\nTightVNC\nWireGuard\nZoom Rooms\nSee JumpCloud App Catalog Applications for macOS and JumpCloud App Catalog Applications for Windows to learn more.",
+   "hash": "24a2fd68f8f26b118b1eee08a0ab174a06f9b66869c078cfc614f7e541895121",
+   "windows": "medium"
   },
   {
    "key": "November 4th, 2026",
@@ -52,69 +115,6 @@
    "text": "New: SIEM integration\nFeature: Directory Insights\nWe are excited to introduce SIEM Integration in Directory Insights, giving IT Admins a supported and SIEM-agnostic way to continuously ingest JumpCloud identity events into external Security Information and Event Management (SIEM) platforms, as well as export historical event logs for compliance and investigation.\nKey Features:\nContinuous Events API Pull: Ingest JumpCloud identity events into your SIEM collector using an existing API key, supporting RAW and OCSF-normalized formats.\nHistorical Data Export UI: Run asynchronous export jobs for up to 7-day windows across a 13-month retention lookback directly from Directory Insights.\nExport Schema & Format Options: Choose RAW or OCSF schemas delivered as JSON or CSV files with email notification upon completion.\nPublic Event Catalog: Access public support documentation for field definitions, JumpCloud-to-OCSF mappings, and sample payloads.\nSee SIEM Integration in Directory Insights to learn more.",
    "hash": "87ea8086c96ba56589bc089505d8c682522ab07302f0725318941aa3bac52a1a",
    "windows": "medium"
-  },
-  {
-   "key": "October 21st, 2026",
-   "title": "October 21st, 2026",
-   "date": "2026-10-21",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-21st-2026",
-   "text": "Enhancement: Start Browser Discovery from Managed Devices or Third-Party MDM\nFeature: AI & SaaS Management\nBrowser discovery in AI & SaaS Management can now start when a user signs in to a JumpCloud-managed device associated with them, or when you deploy the JumpCloud Go extension through a third-party MDM provider.\nUse the path that matches how you manage devices and identity:\nJumpCloud-managed devices: Tracking can start after a user signs in to a JumpCloud-managed device associated with them.\nThird-party MDM: Copy the Client ID and Client secret from Settings, add them to the JumpCloud Go extension distribution policy, and deploy that policy. Discovery can start after the extension is installed. Discovery data is associated with a user after they sign in to the User Portal or a JumpCloud SSO application, or after they sign in to a JumpCloud-managed device associated with them.\nSee Get Started: AI & SaaS Management and Deploy JumpCloud Go Extension for SaaS Discovery with Third-Party MDM to learn more.",
-   "hash": "708a593bf67ad2b4141014cd2202ec9d4e33c9dc21c088a31b107b1982887e91",
-   "windows": "none"
-  },
-  {
-   "key": "October 16th, 2026",
-   "title": "October 16th, 2026",
-   "date": "2026-10-16",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-16th-2026",
-   "text": "Enhancement: App Catalog Update Experience Enhancements\nFeature: Software Management\nControl App Catalog update notifications and let users start available updates from the Self Service App Catalog.\nUpdate notification control: Select Disable end user update notifications when adding or editing an application. This setting applies to Auto and Self Service delivery. Existing applications keep notifications enabled. With Auto-Update enabled, updates are still forced after seven days, even when notifications are off.\nRequired app updates: Users can start available updates for Required applications from Updates in the Self Service App Catalog. Required applications remain visible regardless of the Auto-Update setting.\nSee Use the JumpCloud App Catalog for macOS, Use the JumpCloud App Catalog for Windows, and Get Started: Self Service App Catalog to learn more.",
-   "hash": "0dec2f6ad4a256c8ada4f0909c9b2ce0e82e24be3d8752346d960c35292371d1",
-   "windows": "medium"
-  },
-  {
-   "key": "October 14th, 2026",
-   "title": "October 14th, 2026",
-   "date": "2026-10-14",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-14th-2026",
-   "text": "New: Agent Uninstall Protection\nFeature: Device Management\nPrevent unauthorized removal of the JumpCloud agent so your devices stay managed. Agent Uninstall Protection is on by default for all devices running JumpCloud agent v2.179.2 or later. Uninstalling the agent with standard methods on macOS, Windows, and Linux now requires a per-device maintenance token.\nDirectory Insights Events: Directory Insights logs failed uninstall attempts, successful uninstalls, and exemption policy changes, identifying the device and the user.\nMaintenance Tokens: Admins with Manager role permissions or higher can view a device's maintenance token from the device details. Tokens work without network connectivity and automatically rotate 60 minutes after they're viewed if the agent remains installed.\nExemption Policies: Use the Disable Agent Uninstall Protection policy for macOS, Windows, or Linux to remove the token requirement from specific devices during agent maintenance, troubleshooting, or imaging.\nProtection Status: View each device's protection status (On, Off, or Failed) from the device details or the Devices list.\nDeleting an active device from the Admin Portal or the JumpCloud API still removes the agent without a maintenance token.\nAvailable in the Admin Portal: Go to Device Management > Devices > Settings > Agent Uninstall Protection.\nLearn More\nGet Started: Agent Uninstall Protection\nCreate a Device Level macOS Disable Agent Uninstall Protection Policy\nCreate a Device Level Windows Disable Agent Uninstall Protection Policy\nCreate a Device Level Linux Disable Agent Uninstall Protection Policy\nInstall or Uninstall the JumpCloud Agent\nEnhancement: Customize Email and Automation Variables tabs in Settings\nFeature: Admin Portal\nYou'll see a refreshed look on the Customize Email and Automation Variables tabs, with shorter labels and helper text that's easier to scan. Your settings work exactly as before. They're just easier to find and update.\nSee Settings in the Admin Portal to learn more.",
-   "hash": "1510a056aa9649cc5f56de0a097663448bbfff16e580393371fdfc37725d0717",
-   "windows": "medium"
-  },
-  {
-   "key": "October 13th, 2026",
-   "title": "October 13th, 2026",
-   "date": "2026-10-13",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-13th-2026",
-   "text": "Enhancement: AI Agent Management APIs\nFeature: Agent Identities\nJumpCloud now provides REST APIs for managing AI Agents and Agent Groups, enabling administrators and developers to automate agent identity management and integrate it into existing workflows.\nWith these APIs, you can:\nManage AI Agents: Register, retrieve, update, suspend, activate, and delete agent identities programmatically.\nManage Agent Credentials: Create, retrieve, update, and delete credentials associated with AI Agents.\nManage Agent Groups: Create, update, and delete groups to organize agents and simplify access management.\nManage Group Memberships and Application Assignments: Add or remove agents from groups, manage group application assignments, and retrieve applications assigned to individual agents.\nFor more information, see the API documentation:\nAgents API\nAgent Groups API\nNew: Custom Messaging\nFeature: User Portal\nCreate login dialogs and announcement banners for users in the User Portal. Choose who sees each message by user group, set the severity or message type so the right alerts stand out, and publish when you’re ready.\nAvailable in the Admin Portal: Go to Settings > User Portal > Custom Messaging.\nSee Get Started: Custom Messaging to learn more.\nSeptember",
-   "hash": "8aa344fb1f4415ef8a71f2010ab155341df751d4de98f68d8c945f6719eea50d",
-   "windows": "none"
-  },
-  {
-   "key": "September 30th, 2026",
-   "title": "September 30th, 2026",
-   "date": "2026-09-30",
-   "url": "https://jumpcloud.com/support/release-notes-2026#september-30th-2026",
-   "text": "Enhancement: Automatic registration for JumpCloud Go\nFeature: JumpCloud Go\nJumpCloud Go™ automatic device registration is now available. Managed Windows, macOS, and Linux devices bound to a user automatically register for JumpCloud Go after user sign-in, removing the need for manual browser registration prompts. Admins can control device eligibility using device exclusion groups and fall back to manual registration if automatic registration fails.\nSee Use JumpCloud Go™ to learn more.\nNew: Custom Banned Password List\nFeature: Password Policies\nJumpCloud now supports a Custom Banned Password List, allowing organization administrators to block specific words, terms, and phrases from being used in user passwords.\nSee Custom Banned Password List to learn more.\nNew: User Portal Folders\nFeature: User Portal\nLet end users organize assigned applications into personal folders on the All Applications page. Users can create folders and add applications from the Folders tab. They can also add an application to a folder from its card on All Applications.\nFolders are private to each user. Other users and IT admins cannot see or manage another user’s folders, and applications stay available on All Applications.\nAvailable in the User Portal: Go to All Applications > Folders.\nLearn More\nGet Started: User Portal Folders\nGet Started: User Portal\nNew: App Settings Privacy Policies for Apple MDM\nFeature: Policy Management\nJumpCloud now supports App Settings Privacy policies for Apple MDM. Recommend privacy permission defaults for one or more applications so that when a matching app launches, users see a consent prompt with your organization justification and can allow those defaults or continue with the standard prompts.\nNew Apple Policies\nUser Level macOS App Settings Privacy — Recommend privacy permission defaults for matching applications on supervised Mac computers running macOS 27 or later. Assign the policy to users or user groups. Supported permissions include Accessibility, Bluetooth, Camera, Dictation, Local network, Location, and Microphone.\nDevice Level iOS and iPadOS App Settings Privacy — Recommend privacy permission defaults for matching applications on supervised iPhone and iPad devices running iOS 27 or later or iPadOS 27 or later. Assign the policy to devices or device groups. Supported permissions include Bluetooth, Camera, Dictation, Local Network, Location, Location Accuracy, and Microphone.\nSee Create a User Level macOS App Settings Privacy Policy and Create a Device Level iOS and iPadOS App Settings Privacy Policy to learn more.\nNew: User Portal Asset Visibility and Acknowledgement\nFeature: Asset Management\nGive end users visibility into assets assigned to them in the User Portal, and let admins request acknowledgement from the asset owner when an asset is assigned or reassigned. Each request and response is recorded in Asset History, and email notifications keep admins and users informed.\nEnable the feature: Go to Device Management > Asset Management > Settings and Fields > General Settings. In the User Portal section, enable Asset Visibility and Asset Acknowledgement.\nLearn More\nGet Started: Asset Management\nConfigure Asset Management\nGet Started: User Portal\nNew: JumpCloud MCP Server for Users\nFeature: JumpCloud MCP Server for Users\nThe Model Context Protocol (MCP) Server for Users enables JumpCloud users to connect their preferred AI clients directly to supported User Portal capabilities using OAuth sessions. This allows users to perform routine tasks without leaving their AI tools.\nAdmin Controls: Go to Settings > JumpCloud AI and toggle on MCP Server for Users to enable the feature. You can review active client sessions and revoke them manually, or configure an automatic expiration window.\nUser Visibility: Users can view and revoke their own active sessions by going to Security > JumpCloud MCP in the User Portal.\nSee Get Started: JumpCloud MCP Server for Users to learn more.\nNew: Custom Risk Policies\nFeature: Access Risk\nTailor risk detection for Admin Portal, User Portal, device, and SSO application logins. Create policies for specific user groups or SSO applications, choose which risk factors to monitor, and adjust their score contributions. Set policy precedence when multiple policies apply; the Default Policy provides coverage for logins outside your custom policies.\nSee Configure Custom Risk Policies to learn more.",
-   "hash": "1b8d929f992a2bf00a960a1f303f22572c5f4c623be7ff170098d6a4d9bf99a2",
-   "windows": "medium"
-  },
-  {
-   "key": "September 29th, 2026",
-   "title": "September 29th, 2026",
-   "date": "2026-09-29",
-   "url": "https://jumpcloud.com/support/release-notes-2026#september-29th-2026",
-   "text": "New: Android Policy Expansion\nFeature: Policy Management\nJumpCloud has expanded Android policy management with new policies for display, autofill, work account authentication, and default app handling, plus enhanced Bluetooth controls. These policies help you enforce security and productivity settings on managed Android devices enrolled in JumpCloud EMM.\nNew Android Policies\nDisplay Settings — Control screen brightness and screen timeout. Choose whether end users configure display settings themselves, or enforce fixed brightness and timeout values on supported devices.\nAutofill — Control system autofill for forms in apps and websites. Allow users to choose an autofill service, or disable autofill and lock the setting on Android 8.0 and later.\nWork Account — Configure whether device management requires a Google authenticated enterprise account, and optionally require a specific Google Account email during setup.\nDefault App and Intent Handling — Set an approved managed app as the default handler for selected Android activities, such as opening web links or dialing phone numbers, so Android opens the configured app instead of the app chooser.\nEnhanced Android Policy\nBluetooth Restrictions — In addition to disabling Bluetooth, blocking Bluetooth configuration, and preventing work contact sharing, you can now control outbound Bluetooth file sharing. On company-owned devices with a work profile, you can also restrict Bluetooth sharing on the personal profile through the Work & Personal Usage policy.\nSee Configure Settings for Android Policies to learn more.",
-   "hash": "fce7f47b80be773fb9e326e88cd531c82524b9ee6de5056513e37275eab03455",
-   "windows": "none"
-  },
-  {
-   "key": "September 25th, 2026",
-   "title": "September 25th, 2026",
-   "date": "2026-09-25",
-   "url": "https://jumpcloud.com/support/release-notes-2026#september-25th-2026",
-   "text": "Enhancement: Dormant Application Access Detection\nFeature: Access Risk\nDormant Application Access now detects when a user signs back into an SSO application after a period of inactivity that meets your configured threshold, instead of flagging first-time access. You can set the dormant application threshold in Access Risk > Configuration. First-time access to an application does not trigger this factor, which reduces noise from newly provisioned apps.\nSee Configure Access Risk Detection to learn more.",
-   "hash": "0ff4fc2a6befe4750d79c55ccc11c1d30105ff3597c6d70ded3264b470ecb2f2",
-   "windows": "none"
   }
  ]
 }
