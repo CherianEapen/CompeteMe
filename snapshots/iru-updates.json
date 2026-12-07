@@ -2,12 +2,39 @@
  "id": "iru-updates",
  "vendor": "Iru",
  "kind": "rss",
- "fetchedAt": "2026-12-01T03:22:45.571Z",
+ "fetchedAt": "2026-12-07T04:30:06.398Z",
  "meta": {
   "url": "https://www.iru.com/updates/rss.xml",
   "entries": 50
  },
  "items": [
+  {
+   "key": "https://www.iru.com/updates/2026/12/01/review-duplicate-synced-users-and-groups/",
+   "title": "Review Duplicate Synced Users and Groups, plus Provisioning Updates",
+   "date": "2026-12-04",
+   "url": "https://www.iru.com/updates/2026/12/01/review-duplicate-synced-users-and-groups/",
+   "text": "When directory sync finds a user or group that already exists in Iru, you now decide what happens with that record. This release also expands the inbound System for Cross-domain Identity Management (SCIM) user list, adds a failing provisioning flag to each application if needed, and syncs Cost Center from Google Workspace.",
+   "hash": "eb8e4228e10b1ad8047c312678bbd7439f20477894098b3e34062ad7cc1feb87",
+   "windows": "none"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/12/02/windows-endpoint-agent-1-27-8/",
+   "title": "Windows Endpoint Agent 1.27.8",
+   "date": "2026-12-02",
+   "url": "https://www.iru.com/updates/2026/12/02/windows-endpoint-agent-1-27-8/",
+   "text": "We've released Windows Endpoint Agent 1.27.8. App inventory now includes 32-bit apps installed per user and reports a consistent architecture for every app, so you can see which apps run natively on Arm-based Windows devices.",
+   "hash": "056c8c52e2f7b371edf48c9f84b3380313c327d67a4882584bab7a0f3c944581",
+   "windows": "high"
+  },
+  {
+   "key": "https://www.iru.com/updates/2026/12/01/iru-agent-for-mac-release-5.2.12-5406",
+   "title": "Iru Agent for Mac Release 5.2.12 (5406)",
+   "date": "2026-12-01",
+   "url": "https://www.iru.com/updates/2026/12/01/iru-agent-for-mac-release-5.2.12-5406",
+   "text": "We’ve released Iru Agent for Mac 5.2.12 (5406). This update will be released to all tenants over the coming days.",
+   "hash": "b4f29804604c6eb081ba793551a81b010223cd245c7750d81137faf450527a06",
+   "windows": "none"
+  },
   {
    "key": "https://www.iru.com/updates/2026/11/30/300-sso-app-templates",
    "title": "Iru Workforce Identity Supports More Than 300 Application Templates",
@@ -18,10 +45,10 @@
    "windows": "none"
   },
   {
-   "key": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+   "key": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru",
    "title": "What's New in Iru | AI Governance and Essential Eight",
    "date": "2026-11-27",
-   "url": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru-ai-governance-and-essential-eight",
+   "url": "https://www.iru.com/updates/2026/11/27/whats-new-in-iru",
    "text": "Highlights we cover this week in What's New in Iru:",
    "hash": "503c16df8734716a99bd825d3c32c00d3f7dbd99918b287b80fb68c07ec9145a",
    "windows": "none"
@@ -429,33 +456,6 @@
    "url": "https://www.iru.com/updates/2026/10/16/upgrade-your-android-enterprise-integration-to-a-managed-google-domain",
    "text": "Admins can now upgrade an Android Enterprise integration from a managed Google Play account to their organization's managed Google domain, directly from the Iru web app and without re-enrolling any devices.",
    "hash": "be3e25d5659df8802907eb4491dc4611b0817f4e0df9eca2023a8242d1dc8879",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/16/recommended-privacy-permissions-for-mac",
-   "title": "Recommended privacy permissions for Mac",
-   "date": "2026-10-14",
-   "url": "https://www.iru.com/updates/2026/10/16/recommended-privacy-permissions-for-mac",
-   "text": "The Privacy Library Item's Recommended privacy permissions area now supports Mac, in addition to iPhone and iPad. Admins can recommend app permissions for macOS apps and website permissions for Safari, so end users see a single consent prompt listing everything an app or site needs instead of being prompted one permission at a time. The user can select Allow to grant every recommended permission at once, or Not Now, in which case the app continues to prompt for individual permissions as it normally would.\nSupported Mac app permissions include Bluetooth, Camera, Dictation, Local Network, Location, and Microphone. Mac apps are identified by bundle ID and code requirement, and a recommendation applies only when the installed app's code signature matches. Website rules use the same specific and wildcard domains as iPhone and iPad. This requires Macs on macOS 27 or later.\nFor more details, see Configure the Privacy Library Item.",
-   "hash": "0bdddeaa0016497058dc527b7d9e0dc36aa0e886740eb40ec005c8beab04dce6",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/13/iru-agent-for-mac-release-5.2.7-5400",
-   "title": "Iru Agent for Mac Release 5.2.7 (5400)",
-   "date": "2026-10-13",
-   "url": "https://www.iru.com/updates/2026/10/13/iru-agent-for-mac-release-5.2.7-5400",
-   "text": "We’ve released Iru Agent for Mac 5.2.7 (5400).",
-   "hash": "ffd2c4e5cdaf598f550397c1482803720a2cfbf14cfab1142606324a1d3879e2",
-   "windows": "none"
-  },
-  {
-   "key": "https://www.iru.com/updates/2026/10/09/whats-new-in-iru",
-   "title": "What's New in Iru | October 9th",
-   "date": "2026-10-09",
-   "url": "https://www.iru.com/updates/2026/10/09/whats-new-in-iru",
-   "text": "Highlights we cover this week in What's New in Iru:",
-   "hash": "ac0976741808e0ad92034eeeffdef2fde9ae7b63b8ebce78205724f02ef49ca2",
    "windows": "none"
   }
  ]

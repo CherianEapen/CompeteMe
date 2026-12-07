@@ -1,0 +1,222 @@
+{
+  "title": "MobiControl Competitor Update — week ending 7 Dec 2026",
+  "periodStart": "2026-12-01",
+  "periodEnd": "2026-12-07",
+  "generatedAt": "2026-12-07",
+  "execSummary": [
+    "A quiet week after Ignite, with one sharp contrast on Windows application inventory. Iru's new Windows agent reports the architecture of every installed application so administrators can see which apps run natively on Arm-based Windows devices, and now picks up 32-bit apps installed per user. In the same week Miradore published a known issue stating its Windows 11 Applications list has not updated since late September because of a change or defect in the Windows application inventory interface.",
+    "Scalefusion added secret input parameters to scripts on Windows, macOS and Linux: values are entered in the upload wizard rather than hardcoded, delivered securely to devices, and hidden from dashboard administrators. Script-based management is where credentials usually leak, so this is a well-aimed change.",
+    "42Gears extended Shared Device Mode with NFC badge and QR code sign-in backed by PIN or FIDO2 security keys, with Entra ID, PingFederate or its own SureIdP as the identity provider. Note this new section covers Android shared devices; their Windows Shared Device Mode from November is a separate implementation.",
+    "Microsoft shipped nothing for Windows — the only release-note item is an Apple Company Portal change. Jamf and Ivanti were unchanged, and JumpCloud shipped administrative minor work.",
+    "ManageEngine again reported a large batch of new rows that contained nothing recent. That source has now produced three successive false batches, so it was repaired this week rather than only annotated; the fix is verified and the vendor has in fact published nothing since 27 November."
+  ],
+  "topSignals": [
+    {
+      "headline": "Iru reports application architecture for Arm-based Windows devices",
+      "vendor": "Iru",
+      "whyItMatters": "Administrators can see which installed applications run natively on Arm versus emulated, plus 32-bit apps installed per user. As Copilot+ and other Arm Windows hardware spreads, 'will our app estate run natively' becomes a real migration question that inventory has to answer.",
+      "urgency": "watch"
+    },
+    {
+      "headline": "Miradore's Windows 11 application inventory has been broken since late September",
+      "vendor": "Miradore",
+      "whyItMatters": "Publicly documented as a known issue caused by a change or defect in the Windows application inventory interface. Ten weeks of stale application data is a concrete, citable gap — and a reminder to check MobiControl against the same underlying Windows interface change.",
+      "urgency": "respond"
+    },
+    {
+      "headline": "Scalefusion adds secret input parameters to Windows scripts",
+      "vendor": "Scalefusion",
+      "whyItMatters": "Credentials are supplied through the upload wizard instead of being hardcoded, hidden from dashboard administrators and protected if a script leaks. Hardcoded secrets in management scripts are a common audit finding.",
+      "urgency": "watch"
+    },
+    {
+      "headline": "42Gears adds NFC badge and FIDO2 sign-in to Shared Device Mode",
+      "vendor": "42Gears",
+      "whyItMatters": "Tap-a-badge then PIN or security key, with Entra ID or PingFederate as the identity provider, is the frontline shift-change workflow. Android today, but it extends the shared-device and identity stack they built around Windows in November.",
+      "urgency": "watch"
+    }
+  ],
+  "vendors": [
+    {
+      "vendor": "Iru",
+      "summary": "Four updates. One Windows agent release that is more substantial than its length suggests; the rest is identity and directory work.",
+      "items": [
+        {
+          "title": "Windows Endpoint Agent 1.27.8: per-user 32-bit apps and app architecture reporting",
+          "date": "2026-12-02",
+          "url": "https://www.iru.com/updates/2026/12/02/windows-endpoint-agent-1.27.8",
+          "platforms": ["Windows"],
+          "windowsRelevance": "high",
+          "whatChanged": "Application inventory now includes 32-bit applications installed per user, and reports a consistent architecture for every application so administrators can see which apps run natively on Arm-based Windows devices.",
+          "soWhatForMobiControl": "Two separate things worth checking. Per-user installed applications are a long-standing blind spot in Windows inventory — anything installed under a user profile rather than machine-wide is easy to miss, and it matters for licence and vulnerability reporting. The Arm architecture reporting is forward-looking: organisations evaluating Arm-based Windows hardware need to know which of their applications are native, and the inventory tool is where that question gets answered. Worth confirming whether MobiControl's Windows inventory distinguishes per-user installs and reports application architecture."
+        },
+        {
+          "title": "Directory sync duplicate handling and provisioning updates",
+          "date": "2026-12-04",
+          "url": "https://www.iru.com/updates/2026/12/04/review-duplicate-synced-users-and-groups",
+          "platforms": ["Windows", "macOS"],
+          "windowsRelevance": "none",
+          "whatChanged": "When directory sync finds a user or group that already exists in Iru, administrators now choose what happens to that record. The inbound SCIM user list was expanded, a failing-provisioning flag was added per application, and Cost Center now syncs.",
+          "soWhatForMobiControl": "None directly. Continues Iru's shift of investment toward Workforce Identity noted over the last three reports — its Windows device work has slowed while identity has accelerated."
+        }
+      ]
+    },
+    {
+      "vendor": "Miradore",
+      "summary": "Two releases, one of which is a known-issue disclosure that matters more than the feature work.",
+      "items": [
+        {
+          "title": "Known issue: Windows 11 Applications list not updating since late September",
+          "date": null,
+          "url": "https://www.miradore.com/knowledge/releases/known-issue-windows-11-applications-list-not-updating/",
+          "platforms": ["Windows"],
+          "windowsRelevance": "high",
+          "whatChanged": "On many Windows 11 devices the Applications list in Miradore stopped updating in late September 2026, which Miradore attributes to a change or defect in the Windows application inventory interface. The Applications tab of affected device pages is therefore stale.",
+          "soWhatForMobiControl": "Act on this twice. First, defensively: Miradore blames a change in the Windows application inventory interface itself, not their own code. If that is accurate, any product reading the same interface could be affected, and it is worth confirming MobiControl's Windows application inventory has not degraded since late September. Second, competitively: a documented ten-week gap in application inventory is a serious reliability data point in any evaluation where Miradore is the incumbent or the low-cost option — and it should be cited from their own disclosure, not characterised beyond it."
+        },
+        {
+          "title": "Dialogs replace wizards for unenroll, retire and Google Play actions",
+          "date": null,
+          "url": "https://www.miradore.com/knowledge/releases/new-dialogs-for-remote-actions/",
+          "platforms": ["Windows", "Android"],
+          "windowsRelevance": "low",
+          "whatChanged": "Step-by-step wizards replaced with dialogs for Unenroll device, Retire, and the Managed Google Play account and work profile actions. Functionality unchanged.",
+          "soWhatForMobiControl": "None. Continued UI modernisation, the same pattern Miradore has been running since September."
+        }
+      ]
+    },
+    {
+      "vendor": "Scalefusion",
+      "summary": "Release of 30 Nov: Dashboard v68.10.0, Windows Deployer v4.1.2.0, Linux agent v5.4.0, macOS agent v6.7.12.",
+      "items": [
+        {
+          "title": "Secret input parameters for scripts on Windows, macOS and Linux",
+          "date": "2026-12-02",
+          "url": "https://help.scalefusion.com/docs/scalefusion-november-30th-2026-release-notes",
+          "platforms": ["Windows", "macOS", "Linux"],
+          "windowsRelevance": "high",
+          "whatChanged": "Scripts can reference parameters using the format %$script.parameterName%, with values entered in the upload wizard rather than written into the script. Values are delivered securely to devices, cannot be viewed by dashboard administrators, and remain protected if a script is inadvertently leaked. This complements existing support for injecting custom properties into scripts and reading script output back into properties.",
+          "soWhatForMobiControl": "Worth a direct comparison. Running scripts on Windows endpoints is core UEM functionality, and hardcoded credentials inside those scripts are a recurring audit and penetration-test finding. Separating the secret from the script, and hiding it from console operators, is the correct design and is easy to demonstrate. If MobiControl has no equivalent for its Windows scripts, this is a small, well-scoped gap rather than a strategic one — which usually makes it worth closing."
+        },
+        {
+          "title": "Linux application deployment and new developer APIs",
+          "date": "2026-12-02",
+          "url": "https://help.scalefusion.com/docs/scalefusion-november-30th-2026-release-notes",
+          "platforms": ["Linux", "macOS", "iOS"],
+          "windowsRelevance": "none",
+          "whatChanged": "Enterprise application deployment to Linux devices supporting .deb, .rpm and .zst packages. New APIs for custom payload configurations on iOS, macOS and tvOS covering both MDM and DDM payload types, for listing all user and device custom property keys including script bindings, and a v2 endpoint for creating custom properties.",
+          "soWhatForMobiControl": "No Windows exposure. The Linux application deployment continues the platform-breadth race noted since October, now at four vendors. The custom-property APIs are the more interesting half — exposing property keys and their script bindings is what makes a UEM scriptable by other systems."
+        }
+      ]
+    },
+    {
+      "vendor": "42Gears",
+      "summary": "Twelve new documentation pages and twenty changed. The substantial addition is a Shared Device Mode authentication section under SureIdP; the Windows pages that changed are enrollment and policy maintenance.",
+      "items": [
+        {
+          "title": "Shared Device Mode sign-in with NFC badge or QR code, plus FIDO2",
+          "date": "2026-11-30",
+          "url": "https://docs.42gears.com/suremdm/system-settings/system-settings/account-settings/sureidp/shared-device-nfc-qr-auth/nfc-qr-code-authentication",
+          "platforms": ["Android"],
+          "windowsRelevance": "none",
+          "whatChanged": "Six new pages covering Shared Device Mode authentication on shared Android devices. Users identify themselves with an NFC badge or QR code, authenticate against a configured identity provider on first login, then set a six-digit PIN for faster subsequent access, with user-specific profiles and SSO-enabled applications applied automatically. Four combinations are supported: NFC tap or QR scan, each with PIN or a registered FIDO2 security key, including NFC-enabled FIDO2 smart badges. Identity provider options documented are SureIdP itself, Microsoft Entra ID, and PingFederate, with MSAL-based SSO. Where Entra ID is the provider, fast re-authentication covers shift starts, screen unlocks and reboots, and a Forgot PIN reset routes back through Entra for identity verification.",
+          "soWhatForMobiControl": "Android today, so no immediate Windows parity question — but this is the frontline workflow in healthcare, retail and warehousing, and it is the natural companion to the Windows Shared Device Mode 42Gears shipped in November. Taken together they are assembling a complete shift-worker story: shared device, badge tap, per-user profile, SSO, fast re-auth — with their own identity product underneath and enterprise IdPs supported alongside it. Worth understanding how MobiControl's shared-device and badge-authentication story compares across both platforms, because this is being built as a cross-platform package rather than a Windows feature."
+        },
+        {
+          "title": "Windows enrollment, agent settings and application policy pages revised",
+          "date": "2026-12-04",
+          "url": "https://docs.42gears.com/suremdm/windows-jobs-and-profiles/profiles-for-windows/application-policy",
+          "platforms": ["Windows"],
+          "windowsRelevance": "high",
+          "whatChanged": "Revisions to the Windows application policy page, Windows agent settings, and all three Windows enrollment settings pages covering Autopilot, Entra-joined and Entra-registered flows. Separately, the SureAccess documentation was reorganised into per-platform guides with a combined macOS and Windows guide, and a page added for installing a SureAccess back-end node.",
+          "soWhatForMobiControl": "Maintenance rather than new capability, but the SureAccess back-end node page is worth noting — a self-hosted component suggests customers deploying SureAccess at scale or with on-premise requirements, consistent with 42Gears being one of the few competitors with a genuine on-premise offering."
+        }
+      ]
+    },
+    {
+      "vendor": "Microsoft Intune",
+      "summary": "One release-note section, Apple only. No Windows items and no blog posts in the week after Ignite.",
+      "items": [
+        {
+          "title": "Declarative VPP and line-of-business apps in iOS Company Portal",
+          "date": "2026-11-30",
+          "url": "https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-30-2026",
+          "platforms": ["iOS"],
+          "windowsRelevance": "none",
+          "whatChanged": "The iOS/iPadOS Company Portal supports apps managed through declarative device management and assigned as Available, covering both volume-purchased and line-of-business apps, provided Company Portal itself is configured as a DDM-managed app.",
+          "soWhatForMobiControl": "None. Noted only to record that Microsoft shipped nothing for Windows this week; the Ignite announcements covered in the last report are the substance of this period."
+        }
+      ]
+    },
+    {
+      "vendor": "JumpCloud",
+      "summary": "Two administrative entries.",
+      "items": [
+        {
+          "title": "Email template control and PAM Jump Server hardening",
+          "date": "2026-12-03",
+          "url": "https://jumpcloud.com/support/release-notes-2026#december-3rd-2026",
+          "platforms": ["Windows", "macOS", "Linux"],
+          "windowsRelevance": "low",
+          "whatChanged": "The Reset Password button can be shown or hidden in password expiration warning, expiration and reset emails, with the accompanying instruction sentence removed when disabled. PAM Jump Server v29 removes password sign-in over SSH to the Jump Server and includes security fixes across Jump Server modules.",
+          "soWhatForMobiControl": "None. The ability to suppress a reset link in automated emails is a small anti-phishing measure — organisations that train users never to click links in password emails need the vendor's own emails to comply."
+        }
+      ]
+    },
+    {
+      "vendor": "Hexnode",
+      "summary": "No product releases. Ten blog posts, weighted toward patch operations this week.",
+      "items": [
+        {
+          "title": "Patch targeting and third-party catalogue content",
+          "date": "2026-12-04",
+          "url": "https://www.hexnode.com/blogs/which-devices-need-a-patch/",
+          "platforms": ["Windows", "macOS"],
+          "windowsRelevance": "low",
+          "whatChanged": "Posts on determining which devices actually need an available patch, what to look for in a third-party patch catalogue, diagnosing missed macOS updates, asset tag automation for endpoint inventory, custom polygonal geofences, instant debugging in endpoint troubleshooting, Android Enterprise container deactivation, 5G network slicing on iOS, and content containerisation.",
+          "soWhatForMobiControl": "No product change. The third-party patch catalogue post is the one to note — catalogue breadth for non-Microsoft applications is a recurring evaluation question on Windows, and writing a buyer's guide for it usually precedes competing on it."
+        }
+      ]
+    },
+    {
+      "vendor": "ManageEngine",
+      "summary": "Nothing published since 27 November. The 128 rows the fetcher reported were an artefact of the source's row window, now fixed.",
+      "items": []
+    }
+  ],
+  "crossPlatformSignals": [
+    {
+      "vendor": "Scalefusion",
+      "signal": "Shipped a Windows Deployer component at v4.1.2.0 alongside the main Windows MDM agent.",
+      "implication": "A separate deployment component suggests provisioning work distinct from ongoing management. Worth watching whether this develops into imaging or bare-metal provisioning, which Ivanti and ManageEngine both offer and MobiControl does not."
+    },
+    {
+      "vendor": "42Gears",
+      "signal": "Added a page for installing a SureAccess back-end node, and reorganised SureAccess documentation into per-platform guides.",
+      "implication": "Self-hostable components for their zero-trust access product, consistent with 42Gears being one of the few tracked competitors with a true on-premise deployment. Relevant to deals with data-residency requirements."
+    },
+    {
+      "vendor": "Iru",
+      "signal": "Directory sync now lets administrators decide what happens when a synced user or group already exists, and flags failing provisioning per application.",
+      "implication": "Duplicate handling and provisioning failure visibility are unglamorous but they are what makes identity sync trustworthy at scale."
+    }
+  ],
+  "noChange": ["Jamf", "Ivanti"],
+  "sourceStatus": [
+    { "source": "intune-whats-new", "status": "ok", "note": "1 new section (Week of 30 Nov), Apple-only content" },
+    { "source": "intune-blog", "status": "no-change", "note": "no posts in the week following Ignite" },
+    { "source": "iru-updates", "status": "ok", "note": "4 new, all genuinely dated in period" },
+    { "source": "hexnode-whats-new", "status": "no-change" },
+    { "source": "hexnode-blog", "status": "ok", "note": "10 new posts" },
+    { "source": "miradore-releases", "status": "ok", "note": "2 new pages, one a known-issue disclosure" },
+    { "source": "42gears-press", "status": "no-change" },
+    { "source": "42gears-docs", "status": "ok", "note": "12 new and 20 changed; the new pages are a Shared Device Mode authentication section and a SureAccess documentation reorganisation" },
+    { "source": "jamf-pro-release-notes", "status": "no-change", "note": "still Jamf Pro 11.34.1" },
+    { "source": "scalefusion-release-notes", "status": "ok", "note": "1 new release (30 Nov, Dashboard v68.10.0)" },
+    { "source": "scalefusion-product-updates", "status": "no-change" },
+    { "source": "ivanti-quarterly-releases", "status": "no-change", "note": "expected — Ivanti publishes quarterly and Q4 landed last period" },
+    { "source": "jumpcloud-release-notes", "status": "ok", "note": "2 new entries" },
+    { "source": "manageengine-endpoint-central", "status": "ok", "note": "Reported 128 new and 128 removed with nothing dated after 27 Nov — the third successive false batch. Root cause found and fixed this week: membership was decided by position in a re-ordered file rather than by date. The source now keeps rows dated within 180 days; re-verified against the live feed, it returns 147 rows and zero new. The repair causes one expected round of removals next run" }
+  ],
+  "methodology": "Fourteen sources fetched by the scheduled run on 7 Dec 2026 and compared against the 1 Dec snapshots; all were reachable and none errored. One correction worth recording: the new 42Gears NFC and QR authentication documentation covers shared Android devices, not Windows — their Windows Shared Device Mode, reported on 10 November, is a separate implementation, and the two should not be conflated. ManageEngine's reported batch of 128 new rows was verified as a source artefact rather than vendor activity by checking build numbers and publication dates, and the source was repaired rather than annotated again; nothing from that batch is reported as news. Miradore and Jamf release pages carry no publication dates. As in previous weeks the scheduled run fetched successfully but stopped before its analysis step, so this report was written in-session from that run's preserved diff, with the fetched data unmodified."
+}

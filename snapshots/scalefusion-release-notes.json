@@ -2,14 +2,23 @@
  "id": "scalefusion-release-notes",
  "vendor": "Scalefusion",
  "kind": "d360-index",
- "fetchedAt": "2026-12-01T03:22:48.228Z",
+ "fetchedAt": "2026-12-07T04:30:08.676Z",
  "meta": {
   "url": "https://help.scalefusion.com/docs/latest-release-notes-year-2026",
-  "articleModifiedAt": "2026-12-01T03:22:45.2043469Z",
+  "articleModifiedAt": "2026-12-07T04:30:07.8028477Z",
   "articleTitle": "Latest Release Notes: Year 2026",
-  "fetched": 0
+  "fetched": 1
  },
  "items": [
+  {
+   "key": "Scalefusion November 30th, 2026 Release Notes",
+   "title": "Scalefusion November 30th, 2026 Release Notes",
+   "date": "2026-12-02",
+   "url": "https://help.scalefusion.com/docs/scalefusion-november-30th-2026-release-notes",
+   "text": "Version Information\nScalefusion Dashboard: v68.10.0\nScalefusion Bluetooth Manager: v5.3.0\nScalefusion macOS MDM Agent: v6.7.12\nScalefusion Windows Deployer: v4.1.2.0\nScalefusion Linux MDM Agent: v5.4.0\nRelease Notes\nApplication Management for Linux\nScalefusion now supports deploying enterprise applications to Linux devices. IT Administrators can upload and deploy the following package types:\na. .deb: Debian/Ubuntu family\nb. .rpm: Fedora/SUSE/Alma family\nc. .zst: Arch/Manjaro family\nSecuring Input Parameters in Scripts\nScalefusion already lets you inject custom properties into scripts and read script output into custom properties. Admins can now also use Input Parameters to avoid hardcoding sensitive data in scripts. This is available for macOS, Linux, and Windows scripts.\na. Add a parameter to a script using the format %$script.parameterName%, where $script. is a fixed identifier and parameterName is the parameter's name, such as userName or password.\nb. After uploading the script, Admins enter the parameter values in the upload wizard.\nc. These values are securely delivered to devices.\nAs a result, Dashboard Admins cannot view sensitive data in scripts, and the data remains protected even if a script is inadvertently leaked.\nNew Developer APIs\nNew APIs are now available for the following:\na. Custom Payload Configurations: Allows third-party systems to read, create, update, delete, and publish custom payload configurations for iOS, macOS, and tvOS. Both MDM and DDM type custom payloads are supported.\nb. Listing of User and Device Properties: Retrieves all custom property keys defined at the user and device level, including information about script bindings.\nc. v2 Custom Properties Create API: A new endpoint to create custom properties at the device or user level.\nd. User Custom Properties: A new endpoint to retrieve and update user-level custom properties.\nPlain Text Logging for macOS\nIT Admins can now enable plain text logging for all Scalefusion macOS apps by turning it on from Utilities. Once it is turned on or off, the logs collected on the device up to that point are rotated. This utility is intended for advanced enterprises, or enterprises where compliance requires plain text logging.\nScalefusion Bluetooth Manager for Android\nScalefusion Bluetooth Manager has been revamped to use modern APIs and protocols, making it compatible with the latest OS. Highlights include:\na. Redesigned UI: A completely redesigned and responsive interface.\nb. BLE Scanning: Supports scanning for Bluetooth Low Energy (BLE) devices in addition to classic Bluetooth devices.\nc. Dark Theme: Supports Dark theme along with other available theme options.\nd. Dedicated Paired Devices Section: Displays paired Bluetooth devices separately from discovered devices.\ne. Battery Information: Displays the battery level on the device details screen when supported by the Bluetooth device.\nf. Settings Screen: Provides app-level preferences, such as scan duration and theme, where permitted.\ng. Silent Bluetooth Toggle: Supports silently enabling or disabling Bluetooth through Scalefusion wherever possible. Silent toggling is supported on Samsung Knox, Zebra, Sunmi, and Wingman v7.8 (73), where applicable. On Android 12 and above, apps may need to open system Bluetooth settings because of OS restrictions.\nScalefusion Windows MDM Deployer\nIn addition to generating auto-enrollment-capable Scalefusion .exe files, you can now generate auto-enrollment MSIs using an Enrollment Code or Serial#.\nGeneral Enhancements\na. Bulk Factory Reset: Admins can now factory reset devices in bulk from the console once the option is enabled in Utilities.\nb. Delete Custom Roles: A custom role can now be deleted if it is not associated with any Admins.\nc. PIN/Password for Profile Deletion: Deleting a profile now requires Admins to enter their PIN/Password in the console to confirm the action.\nTeam\nTeam Scalefusion",
+   "hash": "620b6d23687171e8a03946220480b58fab33acd162de8b3a9d0bce5953afa3ed",
+   "windows": "medium"
+  },
   {
    "key": "Scalefusion October 23rd, 2026 Release Notes",
    "title": "Scalefusion October 23rd, 2026 Release Notes",

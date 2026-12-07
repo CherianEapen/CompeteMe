@@ -2,12 +2,21 @@
  "id": "intune-whats-new",
  "vendor": "Microsoft Intune",
  "kind": "html-sections",
- "fetchedAt": "2026-12-01T03:22:45.294Z",
+ "fetchedAt": "2026-12-07T04:30:06.095Z",
  "meta": {
   "url": "https://learn.microsoft.com/en-us/intune/whats-new/",
-  "headings": 25
+  "headings": 26
  },
  "items": [
+  {
+   "key": "Week of November 30, 2026",
+   "title": "Week of November 30, 2026",
+   "date": "2026-11-30",
+   "url": "https://learn.microsoft.com/en-us/intune/whats-new/#week-of-november-30-2026",
+   "text": "App management\nInstall available declarative VPP and LOB apps in Company Portal\nThe iOS/iPadOS Company Portal app now supports apps managed through declarative device management (DDM) and assigned as Available for enrolled devices, including both Apple volume-purchased (VPP) apps and line-of-business (LOB) apps. Admins can assign these apps to user groups so users can choose and install them from the Apps tab on their enrolled iPhone or iPad.\nImportant\nThe iOS/iPadOS Company Portal app itself must be configured as a DDM-managed app to display available DDM app assignments. This requirement applies to both VPP and line-of-business (LOB) apps.\nFor more information, see Manage Apple volume-purchased apps and Add an iOS/iPadOS line-of-business app.\nApplies to:\niOS/iPadOS",
+   "hash": "8d71ba29c705c30ff55dbf7455ae925add9f4765454af2e2803dea5829aef849",
+   "windows": "none"
+  },
   {
    "key": "Week of November 16, 2026 (Service release 2611)",
    "title": "Week of November 16, 2026 (Service release 2611)",
@@ -52,15 +61,6 @@
    "text": "Advanced capabilities (formerly \"Microsoft Intune Suite\")\nNew Remote Help for Windows version available\nRemote Help for Windows version 5.2.1210.0 is now available. This release includes stability and observability improvements.\nApplies to:\nWindows",
    "hash": "71c552e2c469604c4663488d858938d6e56b0d2d6692fccae413acca4454a496",
    "windows": "medium"
-  },
-  {
-   "key": "Week of October 5, 2026",
-   "title": "Week of October 5, 2026",
-   "date": "2026-10-05",
-   "url": "https://learn.microsoft.com/en-us/intune/whats-new/#week-of-october-5-2026",
-   "text": "Device security\nIntune security baseline for Windows 11, version 26H2\nThe Windows security baseline for Windows 11, version 26H2 is now available in Microsoft Intune. This baseline reflects current Microsoft security recommendations and is the latest available Windows security baseline in Intune.\nThe Windows 11, version 26H2 security baseline includes new settings, updated default values, and revised security guidance. Existing security baseline profiles don't automatically update to the new version.\nTo use the Windows 11, version 26H2 security baseline, Intune admins can create a new baseline profile or update an existing profile to the latest version. Review the settings before moving from a previous baseline version, especially if existing profiles include customizations.\nThe Configure NetBIOS settings policy isn't included in this baseline release because it's currently supported only on Windows Insider builds. We plan to add the setting in a future baseline update after it becomes available for supported, in-market Windows versions and through the Intune Settings Catalog. This change will be communicated when available.\nFor a detailed breakdown of setting changes, see the Windows blog post Windows 11, version 26H2 security baseline.\nTo view the default configuration of the Intune baseline for Windows 11, version 26H2, see Windows MDM baseline settings.\nApplies to:\nWindows 11",
-   "hash": "1b45486c1ce16e4335efff31b0288bdb5c3031522b342756e36100d5013f3a22",
-   "windows": "high"
   }
  ]
 }

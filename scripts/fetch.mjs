@@ -322,22 +322,34 @@ async function csv(src, ctx) {
   };
   if (ci.text < 0) throw new Error(`CSV has no "${f.text || "ReleaseNotes"}" column; header = ${header.join(",")}`);
   const rowInclude = Object.entries(src.rowInclude || {}).map(([name, re]) => [col(name), new RegExp(re, "i")]);
+  // Which rows are kept must depend on the rows themselves, not on their position in the
+  // file. ManageEngine re-publishes and re-orders this CSV, so a positional maxRows cap let
+  // different rows occupy the window each time: three weeks running it reported 70-134 rows
+  // as new, with matching removals and nothing actually recent. maxAgeDays makes membership
+  // date-determined and therefore stable across re-orderings; maxRows stays only as a guard.
+  const cutoff = src.maxAgeDays ? daysAgoIso(src.maxAgeDays) : null;
   const items = [];
+  let tooOld = 0;
   for (const r of rows) {
     if (rowInclude.some(([i, re]) => i >= 0 && !re.test(r[i] || ""))) continue;
     const note = normalizeWs(r[ci.text]);
     if (!note) continue;
+    const date = parseDate(r[ci.date]);
+    // When a window is configured, undated rows are dropped too. In this feed the Date
+    // column is populated for recent entries and empty for historical ones, so "no date"
+    // means old -- keeping them pulled a thousand ancient rows back into the snapshot.
+    if (cutoff && (!date || date < cutoff)) { tooOld++; continue; }
     const build = (r[ci.build] || "").trim(), type = (r[ci.type] || "").trim(), product = (r[ci.product] || "").trim();
     items.push({
       key: `${build}|${shortHash(note)}`,
       title: [build, type, product].filter(Boolean).join(" · "),
-      date: parseDate(r[ci.date]),
+      date,
       url: src.pageUrl || finalUrl,
       text: `${note}\nType: ${type}; Products: ${product}`,
     });
     if (src.maxRows && items.length >= src.maxRows) break;
   }
-  return { items: dedupeByKey(items), meta: { url: finalUrl, rows: rows.length, kept: items.length } };
+  return { items: dedupeByKey(items), meta: { url: finalUrl, rows: rows.length, kept: items.length, droppedAsOlderThan: cutoff, tooOld } };
 }
 
 /** RFC 4180-style CSV parser: quoted fields may contain commas, quotes ("") and newlines. */

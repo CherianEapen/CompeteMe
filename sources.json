@@ -146,7 +146,8 @@
     "rowInclude": {
       "Product": "(^|:)(DC|All)(:|$)"
     },
-    "maxRows": 400,
-    "note": "Endpoint Central's 'Hotfix Readme' page is a shell that renders this CSV (Build Number, Type, Product, ReleaseNotes, EndpointSecurity, Date; newest first). Rows tagged DC (Endpoint Central) or All are kept; MSP/PMP/VMP-only rows are dropped. The static whats-new.html page is stale (2023)."
+    "maxRows": 1200,
+    "note": "Endpoint Central's Hotfix Readme page is a shell that renders this CSV (Build Number, Type, Product, ReleaseNotes, EndpointSecurity, Date). Rows tagged DC (Endpoint Central) or All are kept. maxAgeDays (not a positional cap) decides membership: ManageEngine re-publishes and re-orders the file, so a top-N window let different rows occupy it each run and produced three successive false batches of 70-134 \"new\" rows. maxRows is now only a guard.",
+    "maxAgeDays": 180
   }
 ]

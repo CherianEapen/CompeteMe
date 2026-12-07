@@ -2,12 +2,30 @@
  "id": "jumpcloud-release-notes",
  "vendor": "JumpCloud",
  "kind": "html-sections",
- "fetchedAt": "2026-12-01T03:22:49.564Z",
+ "fetchedAt": "2026-12-07T04:30:11.153Z",
  "meta": {
   "url": "https://jumpcloud.com/support/release-notes-2026",
-  "headings": 84
+  "headings": 86
  },
  "items": [
+  {
+   "key": "December 3rd, 2026",
+   "title": "December 3rd, 2026",
+   "date": "2026-12-03",
+   "url": "https://jumpcloud.com/support/release-notes-2026#december-3rd-2026",
+   "text": "Enhancement: Hide the Reset Password button in relevant emails\nFeature: Admin Portal\nYou can now show or hide the Reset Password button in Password Expiration Warning, Password Expiration, and Password Reset emails. Use Reset Password Button in Email Content to enable or disable the button for the selected email. The button is enabled by default.\nWhen you disable it, JumpCloud removes the Reset Password button from the email and removes the sentence that tells users to click the button. Update the Message field with reset instructions for your users.\nSee Showing or Hiding the Reset Password Button in Customize Email Templates to learn more.",
+   "hash": "32d84d7b4ac5ffc697debd11335667d80aa262fb33f76109c4f56873c02e25d4",
+   "windows": "none"
+  },
+  {
+   "key": "December 1, 2026",
+   "title": "December 1, 2026",
+   "date": "2026-12-01",
+   "url": "https://jumpcloud.com/support/release-notes-2026#december-1-2026",
+   "text": "Enhancement: PAM Jump Server v29\nFeature: Privileged Access Management (PAM)\nBastion sign-in: PAM Jump Server v29 removes password sign-in over SSH to the Jump Server.\nSecurity updates: The release includes security fixes across Jump Server modules.\nSee Update PAM Jump Server for upgrade instructions.\nNovember",
+   "hash": "4aedf118013e5bc785c8ddeb40f3d231b97558bdc08993495132e4c0fb965e2d",
+   "windows": "none"
+  },
   {
    "key": "November 30, 2026",
    "title": "November 30, 2026",
@@ -97,24 +115,6 @@
    "text": "New: Access Certification\nFeature: Access Certification\nWe are excited to introduce JumpCloud Access Certification, our powerful Identity Governance and Administration (IGA) solution built to make periodic access reviews completely effortless, audit-ready, and secure.\nKey Highlights & Features:\nFlexible Review Campaigns: Launch one-time or recurring review campaigns tailored for Single Sign-On (SSO) applications or directory user groups with just a few clicks.\nMulti-Stage Review Workflows: Establish multi-step approval chains involving Administrators, Managers, Resource Owners, or designated User Groups to ensure thorough access validation.\nAutomated Remediation: Eliminate manual follow-ups! Set automated policies to immediately revoke access or suspend inactive identities the moment a decision is finalized or when review deadlines expire.\nCentralized Admin Queue: Keep admins focused with a consolidated dashboard tracking all pending review and remediation tasks in real time.\nAudit-Ready Reporting & Sign-off: Export frozen, tamper-proof campaign snapshots in CSV, JSON, or PDF formats—complete with formal administrator sign-off flows and SHA-256 document hashing for effortless compliance audits.\nSee Manage Access Certification and Users: Access Certification Campaigns to learn more.\nNew: User Level Windows Custom Registry Keys Policy\nFeature: Policy Management\nManage specific Windows registry values for an assigned user’s profile when JumpCloud doesn’t offer an equivalent built-in policy. Assign it to users or user groups; the Agent applies settings under HKEY_CURRENT_USER when that user signs in. No MDM enrollment or device restart required.\nSee Create a User Level Windows Custom Registry Keys Policy to learn more.\nNew: User Level Custom Windows MDM (OMA URI) Policy\nFeature: Policy Management\nConfigure custom MDM settings for a user’s profile on Windows devices when JumpCloud doesn’t offer an equivalent built-in policy. Assign it to users or user groups on MDM-enrolled Windows devices.\nSee Create a User Level Custom Windows MDM (OMA URI) Policy to learn more.\nEnhancement: Device Lock for Apple MDM\nFeature: Device Management\nWe’ve enhanced the Device Lock MDM command for macOS, iOS, and iPadOS, letting you secure Apple devices with automatic PIN generation and escrow, improved lock status visibility, and support for Lock Screen content.\nAutomatic PIN escrow (macOS): JumpCloud generates and stores the lock PIN when you lock a Mac, and you can retrieve it later from the Admin Portal under Highlights > Device Lock > View PIN.\nLock Screen contact details: Optionally show a message and phone number on the Lock Screen for Mac computers, iPhone, and iPad.\nmacOS Lock Status: Track whether a Mac is locked or unlocked from the Devices list using the macOS Lock Status column.\niOS and iPadOS unlock: Per Apple MDM framework, iOS and iPadOS devices unlock with the existing device passcode. JumpCloud does not generate or store a PIN for them.\nSee MDM Commands to learn more.\nOctober",
    "hash": "6aeb126613c4117c1216841eb2ab373a78cce0a10181b932bebc31be619403f6",
    "windows": "high"
-  },
-  {
-   "key": "October 30th, 2026",
-   "title": "October 30th, 2026",
-   "date": "2026-10-30",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-30th-2026",
-   "text": "Enhancement: Workflows Support in the JumpCloud MCP Server for Admins\nFeature: Workflows\nYou can now create, modify, duplicate, and troubleshoot JumpCloud Workflows from a connected MCP-enabled AI client using natural language. Inspect workflow definitions and run history, manually trigger workflows where supported, and review per-node outcomes and error details in the same conversation.\nWorkflows tools are available through your existing JumpCloud MCP Server connection, with no additional connection or credentials required.\nSee Get Started: Workflows and Get Started: JumpCloud MCP Server for Admins to learn more.\nEnhancement: Expanded Workflow Template Library\nFeature: Workflows\nThe Workflows template library now includes additional ready-to-use templates for high-demand IT automation scenarios. Start from a validated pattern instead of a blank canvas, then customize triggers, conditions, and actions to match your environment.\nNew templates include:\nAuto-Suspend Users on Inactivity Alert: Automatically suspend users when an inactivity alert fires.\nAuto-Block Newly Discovered Generative AI Apps: Block newly discovered generative AI applications as they appear in your environment.\nMac Enrollment - Auto-Revoke Admin Privileges: Revoke local admin privileges when a Mac enrolls with JumpCloud.\nSensitive Software Install Detection - Email Notification: Notify admins by email when sensitive software is installed on a device.\nUser Group Added - Send Member Email: Email a user when they are added to a group.\nUser Activated - Add to Pre-Hire Holding Group If Before Start Date: Place activated users into a pre-hire holding group when their start date is still in the future.\nAgent Enrollment - Add Device Custom Attribute: Set a custom attribute on a device when the JumpCloud agent enrolls.\nBrowse and use these templates from the Workflow Builder template library in the Admin Portal.\nSee Creating Workflows and Use Workflow Templates to learn more.\nEnhancement: OAuth 2.0 Support for Workflow Connectors\nFeature: Workflows\nWorkflow connectors now support OAuth 2.0 authentication, including Client Credentials and Authorization Code with PKCE. Admins can authorize connectors directly from the Admin Portal, with credentials stored in Secrets Manager and access tokens refreshed automatically during workflow runs.\nSee Manage Connectors in Settings to learn more.",
-   "hash": "6c6c8aa31e77887b7ba1671411c71c0f1da71684d8f2fe84f033868d357bf3cc",
-   "windows": "none"
-  },
-  {
-   "key": "October 26th, 2026",
-   "title": "October 26th, 2026",
-   "date": "2026-10-26",
-   "url": "https://jumpcloud.com/support/release-notes-2026#october-26th-2026",
-   "text": "New: SIEM integration\nFeature: Directory Insights\nWe are excited to introduce SIEM Integration in Directory Insights, giving IT Admins a supported and SIEM-agnostic way to continuously ingest JumpCloud identity events into external Security Information and Event Management (SIEM) platforms, as well as export historical event logs for compliance and investigation.\nKey Features:\nContinuous Events API Pull: Ingest JumpCloud identity events into your SIEM collector using an existing API key, supporting RAW and OCSF-normalized formats.\nHistorical Data Export UI: Run asynchronous export jobs for up to 7-day windows across a 13-month retention lookback directly from Directory Insights.\nExport Schema & Format Options: Choose RAW or OCSF schemas delivered as JSON or CSV files with email notification upon completion.\nPublic Event Catalog: Access public support documentation for field definitions, JumpCloud-to-OCSF mappings, and sample payloads.\nSee SIEM Integration in Directory Insights to learn more.",
-   "hash": "87ea8086c96ba56589bc089505d8c682522ab07302f0725318941aa3bac52a1a",
-   "windows": "medium"
   }
  ]
 }
